@@ -22,14 +22,13 @@ Run from the project root:
     python scripts/04_parse_rewrites.py
 """
 
+import argparse
 import csv
 import re
 import statistics
 from pathlib import Path
 
 ORIGINALS = Path("data/validation/validation_originals.csv")
-RAW_DIR = Path("data/validation/rewrites_raw")
-OUT = Path("data/validation/validation_pairs.csv")
 
 ID_PATTERN = re.compile(r"ID:\s*(\d{4}\.\d{4,5})")
 
@@ -48,13 +47,19 @@ def parse_raw_file(path):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--raw-dir", default="data/validation/rewrites_raw_muse")
+    parser.add_argument("--out", default="data/validation/validation_pairs.csv")
+    args = parser.parse_args()
+    raw_dir = Path(args.raw_dir)
+    out = Path(args.out)
     with ORIGINALS.open(newline="", encoding="utf-8") as f:
         originals = {row["id"]: row for row in csv.DictReader(f)}
     print(f"Originals: {len(originals)}")
 
     rewrites = {}
     duplicates = []
-    for path in sorted(RAW_DIR.glob("batch_*.txt")):
+    for path in sorted(raw_dir.glob("batch_*.txt")):
         preamble, pairs = parse_raw_file(path)
         print(f"{path.name}: {len(pairs)} rewrites"
               + (f"  (preamble: {preamble[:60]!r})" if preamble else ""))
@@ -101,11 +106,11 @@ def main():
         short = sum(1 for r in ratios if r < 0.7)
         print(f"Rewrites shorter than 70% of original: {short} of {len(ratios)}")
 
-    with OUT.open("w", newline="", encoding="utf-8") as f:
+    with out.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         writer.writeheader()
         writer.writerows(rows)
-    print(f"\nSaved {len(rows)} pairs to {OUT}")
+    print(f"\nSaved {len(rows)} pairs to {out}")
 
 
 if __name__ == "__main__":
