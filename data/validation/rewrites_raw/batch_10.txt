@@ -1,0 +1,173 @@
+ID: 2102.06319
+In stochastic homogenization, the Bourgain–Spencer conjecture posits that the ensemble-averaged solution of a random-coefficient divergence-form linear elliptic equation is intrinsically captured by higher-order homogenized equations with four times the accuracy of the almost-sure solution. Prior rigorous proofs assumed a small ellipticity ratio; we give the first non-perturbative advance, proving half the conjectured optimal accuracy while noting the full conjecture remains open and may fail generally. We build a corrector theory where a bounded number of correctors are strongly stationary random fields, whereas twice as many exist as Schwartz-like distributions on probability space, focusing on Gaussian coefficients via Malliavin calculus.
+
+ID: 2104.09075
+Distributed training accelerates deep neural network (DNN) convergence and eases memory limits for large models or high-dimensional inputs, making model and hybrid parallelism increasingly vital. Analyzing compute, communication, and memory trade-offs for convolutional neural networks (CNNs), we construct an oracle utility to identify scalability bottlenecks across parallelism schemes. Evaluated on six parallelization strategies, four CNNs, and 2D/3D datasets up to 1024 GPUs, the oracle reaches ~86.74% average accuracy against empirical benchmarks and up to 97.57% for data parallelism.
+
+ID: 2107.09641
+Bounded sine-Wiener (SW) noise is increasingly used in stochastic modeling, though many of its properties remain open. Examining SW noise and its integral as the parameter 
+𝐷
+→
+∞
+D→∞, we find that despite differing from Gaussian white noise, its integral shares key traits with the Wiener process, motivating an intensity measure analogous to the diffusion coefficient. Applying SW noise to a 1D double-well potential and the Maier–Stein system, we find mean first exit times follow the Arrhenius law as for Gaussian noise, with quasi-potentials and exit-location distributions closely matching the Gaussian case.
+
+ID: 2105.14271
+Multipath TCP (MPTCP) pools bandwidth across wireless, wireline, and data-center links, but existing variants—such as LIA, OLIA, and BALIA—separate congestion control and packet scheduling using fixed parameters. We propose DQL-MPTCP, a deep Q-learning framework with policy gradients for joint congestion control and scheduling, supported by stability analysis for system design. Integrating a recurrent neural network with long short-term memory and prioritized experience replay tracks subflow dynamics and adapts rapidly; emulations show DQL-MPTCP outperforms LIA, OLIA, and BALIA under time-varying conditions with dynamic path exploration and exploitation.
+
+ID: 2104.08252
+Although artificial neural networks (ANNs) commonly use fixed topologies, topology and weight evolving ANNs (TWEANNs) search topologies and weights via genetic algorithms but often yield inefficient networks and slow runtimes on large problems. We introduce Artificial Life Form (ALF), a TWEANN featuring (1) speciation by structural and semantic similarity for stronger candidates, (2) dynamic adaptation of candidate solutions to improve convergence, and (3) fitness-aware genetic reproduction to raise optimization success. Large-scale machine-learning experiments show faster training and more efficient evolved ANNs.
+
+ID: 2102.10055
+Convolutional neural networks (CNNs) are vulnerable to small adversarial perturbations, whereas Capsule Networks (CapsNets) show stronger white-box robustness and support adversarial detection via class-conditional reconstruction. Studying output-capsule attacks on CapsNets, we find adversarial inputs disrupt primary-capsule votes and that standard multi-step CNN attacks are costly due to routing. We propose a direct vote attack bypassing routing for efficiency and integrate it into a detection-aware attack that evades reconstruction-based defenses, achieving strong empirical attack performance on CapsNets.
+
+ID: 2102.12627
+Rather than presenting a working implementation, this paper outlines a conceptual representation—GLOM—uniting ideas from transformers, neural fields, contrastive learning, distillation, and capsules. GLOM addresses how a fixed-architecture network can parse each image into a distinct part-whole hierarchy by forming islands of identical vectors for parse-tree nodes, potentially improving representation interpretability in vision and language if realized.
+
+ID: 2103.16112
+JAXA's Martian Moons Exploration (MMX) mission carries the Circum-Martian Dust Monitor (CMDM), a 650 g, 
+1
+ m
+2
+1 m 
+2
+  dust detector. Using the IMEX model of inner-Solar-System cometary meteoroid streams for 2024–2028, we predict encounters with 12 streams at fluxes 
+≥
+10
+−
+3
+ m
+−
+2
+day
+−
+1
+≥10 
+−3
+  m 
+−2
+ day 
+−1
+  for 
+∼
+100
+𝜇
+m
+∼100μm to 1 cm particles over 
+∼
+90
+ days
+∼90 days total—peaking at 
+0.15
+ m
+−
+2
+day
+−
+1
+0.15 m 
+−2
+ day 
+−1
+  for 114P/Wiseman–Skiff in October 2026—alongside detectable Martian meteors and impact-hazard insights for large crewed-mission structures.
+
+ID: 2107.01942
+Estimating multivariate extremal risk aids environmental planning and structural engineering. We introduce estimation methods for bivariate extremal return curves—extending return levels to two dimensions—using bivariate extreme-value models capable of representing both principal extremal dependence regimes. We develop validation and uncertainty-quantification tools, compare curve estimators in simulations, and apply the approach to two metocean datasets with generally favorable diagnostics.
+
+ID: 2106.14103
+Physics-informed neural networks (PINNs) enable data-free PDE modeling and inverse analysis, yet fully connected PINNs face low-dimensional spatiotemporal limits and rely on penalty tuning for soft initial/boundary conditions (I/BCs). We propose PhyCRNet and PhyCRNet-s, physics-informed convolutional-recurrent architectures using an encoder-decoder convolutional LSTM for spatial features and temporal dynamics, training on discretized PDE residuals with hard-encoded I/BCs (such as periodic padding) and autoregressive/residual time-marching connections. Tests on 2D Burgers, 
+𝜆
+λ–
+𝜔
+ω, and FitzHugh–Nagumo PDEs show improved accuracy, extrapolation, and generalization over baselines.
+
+ID: 2107.10136
+A recent quantum interpretation treats photon wave nature as preserving inherent correlation determinacy within quantum mechanics. We experimentally demonstrate wave-like correlation behavior for coherence de Broglie waves (CBWs) using sub-Poisson coherent photon pairs from an attenuated laser, matching analytical and numerical predictions and pointing toward deterministic, macroscopic quantum metrology, sensing, and communications beyond particle-based quantum limits.
+
+ID: 2104.03608
+DNA-mediated self-assembly arranges colloidal nanoparticles via Watson–Crick pairing with thermal reversibility. Using laser heating absorbed by gold nanoparticles to dissociate DNA-assembled networks, we tune network optical transmittance dynamically: green laser irradiation raises total transmittance by ~30% over unirradiated samples, shifting optical microscopy appearance from opaque to transparent before reversible re-assembly once irradiation stops.
+
+ID: 2103.13883
+We study batch reinforcement learning (RL) with general value-function approximation under minimal assumptions, analyzing Bellman error as an optimality-gap surrogate via (local) Rademacher complexity. Under double sampling, empirical risk minimization excess risk is bounded by function-class Rademacher complexity; under single sampling, sample-efficient minimization requires extra assumptions, with completeness bounding FQI and minimax excess risk via Rademacher complexity, and local Rademacher complexity yielding fast statistical rates across finite, linear, kernel, and sparse-linear function classes.
+
+ID: 2102.11365
+We study ultralimits of pointed metric measure spaces, including unbounded spaces with infinite mass, proving existence under mild conditions and consistency with pointed measured Gromov–Hausdorff convergence. We define a weaker pointed measured Gromov–Hausdorff convergence, prove an ultralimit-based Gromov compactness theorem showing it matches pointed measured Gromov convergence a posteriori, and identify direct and inverse limits in the category of pointed metric measure spaces.
+
+ID: 2105.03183
+Many barred spiral galaxies display central peanut or X-shaped structures, yet whether bars rotate with a single pattern speed and how pattern-speed decay proceeds remain open. In an N-body collisionless stellar-disc simulation of a long bar with a prominent edge- and face-on 3D peanut, the 
+𝑚
+=
+2
+m=2 Fourier mode shows three peaks with distinct Tremaine–Weinberg pattern speeds: a slower inner peanut core that decays faster (4.5 Gyr) than the outer bar (~12.5 Gyr), producing systematic density and velocity-dispersion offsets between inner and outer regions.
+
+ID: 2106.08781
+We analyze coronal magnetic energy and helicity budgets across ten flare-productive solar active regions (ARs) around large flares (
+≥
+≥ GOES M1.0) to relate magnetic parameters to CME-associated versus confined flares, using time-series 3D nonlinear force-free extrapolations and finite-volume vector potentials. Extensive energy and helicity totals vary widely without clear eruptivity links, whereas intensive proxies—free-energy ratio 
+𝐸
+F
+/
+𝐸
+E 
+F
+​
+ /E, helicity ratio 
+∣
+𝐻
+J
+∣
+/
+∣
+𝐻
+V
+∣
+∣H 
+J
+​
+ ∣/∣H 
+V
+​
+ ∣, and normalized current-carrying helicity 
+∣
+𝐻
+J
+∣
+/
+𝜙
+′
+2
+∣H 
+J
+​
+ ∣/ϕ 
+′2
+ —differ noticeably between CME and confined events, often showing pre-flare signatures linked to subsequent CME production.
+
+ID: 2107.03792
+Cognitive radars adapt transmit parameters via environmental interaction to support downstream tasks. We apply deep reinforcement learning (RL) to radar gain control paired concurrently with a YOLOv3 object detector, introducing a synthetic Grand Theft Auto V radar-environment dataset for flexible parameter simulation and active learning.
+
+ID: 2103.11895
+Deep learning models for glaucoma detection and vertical cup-disc ratio (VCDR) estimation often lack interpretability. Evaluating models on fundus images under optic-nerve-head (ONH) cropping (10%–60% radius) and inverse periphery cropping, full-image models achieve 0.94 AUC (95% CI: 0.92–0.96) for glaucoma and 
+𝑅
+2
+=
+77
+%
+R 
+2
+ =77% (0.77–0.79) for VCDR, while models without the ONH still reach 0.88 AUC (0.85–0.90) and 37% 
+𝑅
+2
+R 
+2
+  (0.35–0.40) at 60% ONH crop—evidencing glaucoma cues outside the ONH.
+
+ID: 2105.01099
+We survey reinforcement learning for ridesharing optimization—covering matching, repositioning, ride-pooling, routing, and dynamic pricing—noting recent growth alongside ongoing challenges in model complexity, multi-agent coordination, and joint multi-lever optimization, and summarizing datasets, open simulators, and research opportunities.
+
+ID: 2106.06836
+We model vehicular networks by treating road layouts as random 1D subsets of 
+𝑅
+2
+R 
+2
+  defining a Cox point process of independent 1D Poisson vehicle processes per street, capturing finite or infinite streets of varied lengths, orientations, and intersections/T-junctions. We analyze reception reliability from a distance at intersections, T-junctions, and general locations, and establish reliability equivalence—including rotational variants—among Poisson stick, Poisson line, and Poisson lilypond vehicular network models.

@@ -1,0 +1,228 @@
+ID: 2107.08387
+Mastering complex board games challenges both humans and artificial intelligence researchers, with humans typically progressing from smaller to larger boards, whereas most board-game neural frameworks lack incremental learning and automatic scaling. Viewing the board as a graph, we integrate a graph neural network into AlphaZero with further improvements to create ScalableAlphaZero, which learns incrementally on small boards and scales to larger ones across board games and sizes without domain knowledge. On Othello, training ScalableAlphaZero on small boards for just three days defeats a standard AlphaZero model trained on the large board for 30 days.
+
+ID: 2102.04039
+We previously observed ferromagnetism via a large hysteretic anomalous Hall effect in twisted bilayer graphene (tBLG), subsequently confirmed as a Chern insulator by quantized Hall resistance and low longitudinal resistance. Tilting the sample in an external magnetic field reveals strong ferromagnetic anisotropy; because negligible spin-orbit coupling in graphene points away from a spin origin, this favors orbital ferromagnetism—a candidate for purely orbital magnetism. In-plane fields above 5 T suppress out-of-plane magnetization, indicating a transition to a new phase.
+
+ID: 2105.09173
+We study thermodynamics and Joule–Thomson expansion of Reissner–Nordström–Anti-de Sitter black holes surrounded by a cloud of strings and quintessence, treating the cosmological constant as thermodynamic pressure and its conjugate as volume. Examining the Joule–Thomson coefficient, inversion curves, isenthalpic curves, and the 
+𝑇
+𝑖
+min
+⁡
+/
+𝑇
+𝑐
+T 
+i
+min
+​
+ /T 
+c
+​
+  ratio for 
+𝜔
+=
+−
+1
+ω=−1 and 
+𝜔
+=
+−
+2
+/
+3
+ω=−2/3, we find the Joule–Thomson sign indicates heating or cooling, its sign-change point matches zero Hawking temperature, the inversion curve separates cooling (positive isenthalpic slope above) and heating regions with cooling–heating criticality sensitive to charge 
+𝑄
+Q, and we compute 
+𝑇
+𝑖
+min
+⁡
+/
+𝑇
+𝑐
+T 
+i
+min
+​
+ /T 
+c
+​
+  separately for a string cloud alone, quintessence alone, and both combined.
+
+ID: 2106.15727
+Molecular simulations assess how electric fields affect SPC/E water across diverse thermodynamic states. Fields around 
+0.1
+ V/
+A
+˚
+0.1 V/ 
+A
+˚
+  and higher alter the grand-canonical partition function, shifting vapor–liquid coexistence chemical potential by up to 20%, raising critical temperature by nearly 7% at 
+0.2
+ V/
+A
+˚
+0.2 V/ 
+A
+˚
+ , lowering vapor pressure, and increasing vaporization entropy by up to 35% due to larger density jumps and enhanced structural order. Analyzing compressed and supercritical water yields the Zeno line and ideal-enthalpy curve, and rescaling by critical parameters collapses phase behavior across fields up to 
+0.2
+ V/
+A
+˚
+0.2 V/ 
+A
+˚
+ .
+
+ID: 2104.01460
+We review challenges in Lifshitz theory for Casimir forces between metallic and dielectric plates and proposed resolutions. Using standard dielectric functions, Lifshitz Casimir entropy violates the Nernst heat theorem for both ideal-crystal metals and dielectrics—termed the Casimir puzzle and Casimir conundrum—and conflicts with precision force measurements. Summarizing theory, experiments, and remedies, we highlight spatially nonlocal Drude-like response functions that incorporate conduction-electron relaxation and align with thermodynamics and experiments via off-mass-shell quantum-fluctuation response, alongside emerging research directions.
+
+ID: 2104.06093
+Protein reaction–diffusion waves regulate cell migration, division, and vesicular transport, where curvature-inducing proteins couple membrane shape and reaction–diffusion dynamics yet mechanochemical feedback on wave behavior remains underexplored. Simulating a dynamically triangulated membrane coupled to a curvature-extended Brusselator model, we find mechanochemical feedback converts propagating waves into stationary or spiral patterns and makes wave speed correlate positively or negatively with local curvature depending on spontaneous curvature and bending rigidity, while driving vesicle shape self-oscillations matching reconstituted Min-protein liposome experiments in Escherichia coli division.
+
+ID: 2103.15377
+Density functional theory (DFT) aids hydrogen-storage material screening but lacks dispersion forces, leaving van der Waals (vdW) effects on adsorption unclear. Applying diffusion Monte Carlo (DMC) for the first time to 
+H
+2
+H 
+2
+​
+  adsorption on a 
+(
+5
+,
+5
+)
+(5,5) armchair silicon-carbide nanotube (
+H
+2
+H 
+2
+​
+ -SiCNT) and benchmarking DFT exchange-correlation functionals, we find vdW-corrected DFT matches DMC whereas local and semilocal functionals significantly overbind or underbind. Full DFT structural optimization and charge-density analysis reveal a non-negligible vdW contribution of 
+∼
+1
+ kcal/mol
+∼1 kcal/mol per 
+H
+2
+H 
+2
+​
+ —9–29% of ideal hydrogen-storage adsorption energy.
+
+ID: 2106.05892
+Schooling fish form large rotating clusters—such as balls, tori, and rings—whose scale and adaptability we model using an agent-based framework that bounds each agent's interaction count (interaction capacity). Adding autonomous control of attraction reproduces rotating balls, tori, and rings over an order of magnitude wider than interaction range, yields a phase diagram including polarized schools and swarms, and matches experimental scaling between group size and projected area—showing giant rotating clusters emerge at low interaction capacity without long-range forces or intrinsic fish chirality.
+
+ID: 2104.14138
+We study reinforcement learning with progressive rewards—rewards that grow over time—which can hinder value-based deep RL agents when early low-reward stages must be crossed to reach high-reward regions. We introduce Spectral DQN, decomposing rewards by frequency so high frequencies activate only for large rewards and training losses balance across small- and large-reward regimes. Spectral DQN advances substantially on two extreme reward-progressivity tasks and remains competitive across six standard Atari games (outperforming baselines in three and trailing in one), indicating broader utility beyond progressive rewards.
+
+ID: 2106.00875
+We study the complexity of polynomial-time explicit constructions of 
+𝑛
+n-sized pseudorandom objects, giving strong evidence that 
+𝐴
+𝑃
+𝐸
+𝑃
+𝑃
+APEPP (Kleinberg et al.) captures probabilistic-method constructions by placing several such tasks in 
+𝐴
+𝑃
+𝐸
+𝑃
+𝑃
+APEPP. Reinterpreting Jeřábek's bounded-arithmetic result as a search reduction, we show high-circuit-complexity truth-table construction is 
+𝐴
+𝑃
+𝐸
+𝑃
+𝑃
+APEPP-complete under 
+𝑃
+𝑁
+𝑃
+P 
+NP
+  reductions, implying Shannon's hard-Boolean-function proof is a universal derandomization target and yielding 
+𝐸
+𝑋
+𝑃
+𝑁
+𝑃
+EXP 
+NP
+  circuit-complexity equivalences between 
+2
+𝑛
+Ω
+(
+1
+)
+2 
+n 
+Ω(1)
+ 
+  and 
+2
+𝑛
+/
+(
+2
+𝑛
+)
+2 
+n
+ /(2n), plus direct polynomial-time reductions to hard truth tables for 
+𝐴
+𝑃
+𝐸
+𝑃
+𝑃
+APEPP problems.
+
+ID: 2103.16829
+High-resolution map representations for information-gain exploration can grow stale as new data arrives in large spaces, causing frequent replanning that lowers efficiency. We propose a 3D topological planning framework using a sparse graph built from convex-polyhedron geometry decompositions to guide high-level exploration steps and maintain consistent maneuvers. In simulations, our approach increases space coverage and improves exploration efficiency by over 40% compared with state-of-the-art methods, and we validate real-world applicability via a field experiment.
+
+ID: 2106.09985
+We present a Bayesian framework for hyperspectral unmixing modeling pixels as abundance-weighted linear combinations of endmembers with a spike-and-slab abundance prior for sparsity and an Ising prior for spatial support correlation. Approximating posteriors via expectation propagation (EP) cuts computation relative to Monte Carlo sampling while supplying uncertainty estimates and enabling parallel factor updates suited to GPUs, and pairing EP with expectation maximization (EM) for latent abundances refines endmembers in semi-supervised unmixing, outperforming state-of-the-art linear methods on synthetic and real hyperspectral data.
+
+ID: 2106.03300
+Constructing learning objectives often requires aggregating multiple values, as in sample-level aggregate losses or label-level multi-label losses. We introduce sum of ranked range (SoRR)—aggregating contiguous slices of sorted values—and solve SoRR minimization via the difference-of-convex algorithm (DCA). Instantiating SoRR as AoRR (sample-level aggregate loss for binary/multiclass classification) and TKML (label-level loss for multilabel/multiclass classification), and combining them for robustness against sample and label outliers, we show strong empirical performance on synthetic and real datasets.
+
+ID: 2103.09577
+High-dimensional shape classification grows harder with dimension; ray-based classification (RBC) identifies convex geometries from boundary intersections along one-dimensional rays, validated in prior synthetic 2D/3D and experimental studies. We derive angular bounds on the required ray count for arbitrary convex shapes: a 2D lower bound in terms of length, diameter, and exterior angles, and a generalized bound for convex polytopes in 
+𝑅
+𝑁
+R 
+N
+  using dihedral angles and polygonal-face geometry, enabling compact high-dimensional shape estimation with fewer measurements than volumetric or surface methods.
+
+ID: 2105.05755
+In noisy chaotic scattering, trajectories from identical initial states can diverge into different asymptotics, limiting predictability and making deterministic tools like exit basins and uncertainty exponents incomplete. Adopting a probabilistic view, we define probability basins, uncertainty basins, and a noise-sensitivity exponent to quantify and characterize unpredictability in noisy chaotic scattering.
+
+ID: 2105.05396
+We present 5 and 8 GHz VLBA and EVN observations (up to 0.6 mas resolution) of eight Fanaroff–Riley type 0 radio galaxies (FR 0s). All eight show compact 0.3–10 pc structures—six two-sided, two one-sided, and J1025+1022 showing an X-shaped jet possibly from central-engine restart/reorientation or inner-jet curvature—with proper motions across 22 components spanning 
+−
+0.08
+𝑐
+−0.08c to 
+0.51
+𝑐
+0.51c. Flat spectra, modest flux variability, slow proper motions, and two-sided morphology suggest pc-scale FR 0 jets are mildly relativistic with low Lorentz factors and wider viewing angles.
+
+ID: 2104.08988
+Biological forms—such as undulating leaves or petals, gut coils, and brain folds—arise at the intersection of biology, physics, and mathematics, raising questions of prediction and design. Reviewing low-dimensional morphogenesis through analysis, geometry, and mechanics, we connect metric frustration to the Nash embedding problem and examine curvature-driven thin elastic films—including small-thickness, high-curvature asymptotics—while highlighting open mathematical problems and opportunities to engineer soft surfaces for science and engineering.
+
+ID: 2106.00322
+Least-squares estimators trained on limited target data can generalize poorly, motivating supervised domain adaptation with labeled source data from a nearby distribution. We construct moment-robust least-squares experts—solvable via convex optimization for Kullback–Leibler or Wasserstein divergence moment conditions—and combine them via the Bernstein online aggregation algorithm over sequential target test inputs, outperforming non-robust interpolations of empirical least-squares estimators on real-data experiments.
+
+ID: 2107.14166
+Election polling applies statistical sampling—famously exemplified by Gallup's 1936 forecast over the Literary Digest despite 2.4 million responses from 10 million mailings—and has grown into a major global enterprise. Reviewing US presidential polls (notably misses in 1948 and 2016 and narrower accuracy in 2020) alongside the 2016 UK Referendum and 2014/2019 Indian Lok Sabha elections, we attribute errors to non-random sampling in 1948 and non-response and polling or media biases in recent elections.
+
+ID: 2103.09913
+Gravitational-wave observations from LIGO/Virgo probe strong, nonlinear gravity, including dynamical Chern–Simons gravity where a scalar field couples to a parity-violating curvature term and alters spinning black holes. Studying linear gravito-scalar perturbations of spinning black holes to leading order in spin, we derive perturbed field equations, compute and tabulate quasinormal mode frequencies via direct integration across dominant and higher multipoles, find strong evidence of linear mode stability, and fit frequencies in terms of spin and coupling to aid ringdown validation and gravitational-wave tests.

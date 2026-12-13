@@ -1,0 +1,279 @@
+ID: 2106.07208
+Bass and Pardoux (1987) derived a reverse ergodic theorem for a sub-probability transition function from the Krein–Rutman theorem, a key step in proving uniqueness of reflecting Brownian motion in cones by Kwon and Williams (1991) and Taylor and Williams (1993). Using a different approach, we establish an analogous reverse ergodic theorem for a family of inhomogeneous sub-probability transition functions, enabling proofs of existence and uniqueness for a diffusion process with varying oblique reflection in a domain containing a single singular point locally approximated by a smooth cone under natural, verifiable geometric conditions.
+
+ID: 2107.11266
+We establish model completeness for the theory of addition and the Frobenius map on certain subrings of rational functions in positive characteristic. Specifically, for a prime 
+𝑝
+p, prime field 
+𝐹
+𝑝
+F 
+p
+​
+ , field 
+𝐹
+F algebraic over 
+𝐹
+𝑝
+F 
+p
+​
+ , and variable 
+𝑧
+z, rings 
+𝑅
+R generated over 
+𝐹
+[
+𝑧
+]
+F[z] by adjoining inverses of finitely many irreducible polynomials in 
+𝐹
+[
+𝑧
+]
+F[z] (such as 
+𝐹
+𝑝
+[
+𝑧
+,
+1
+/
+𝑧
+]
+F 
+p
+​
+ [z,1/z])—equipped with addition, the Frobenius map 
+𝑥
+↦
+𝑥
+𝑝
+x↦x 
+p
+ , the predicate "
+∈
+𝐹
+∈F", and symbols generating 
+𝐹
+𝑝
+[
+𝑧
+]
+F 
+p
+​
+ [z]—are model complete, meaning every formula is equivalent to an existential formula, and first-order sentences over 
+𝑅
+R constructively translate into first-order sentences over 
+𝐹
+F.
+
+ID: 2102.07057
+End-to-end graph neural network (GNN) models on knowledge graphs (KGs) improve recommendation, yet existing approaches model relations coarsely, failing to capture fine-grained user-item intents or relational dependencies across multi-hop paths. We introduce the Knowledge Graph-based Intent Network (KGIN), modeling each intent as an attentive combination of KG relations while encouraging intent independence for greater expressiveness and interpretability, alongside a GNN aggregation scheme that recursively integrates relational path sequences into user and item representations. Experiments on three benchmarks show KGIN outperforms KGAT, KGNN-LS, and CKAN while providing interpretable explanations via influential intents and paths; code is available at https://github.com/huangtinglin/Knowledge_Graph_based_Intent_Network.
+
+ID: 2101.11481
+A long-standing open question regarding the Kuratowski measure of noncompactness 
+𝛼
+α on a metric space 
+𝑀
+M asks whether every bounded subset 
+𝐵
+⊂
+𝑀
+B⊂M admits a countable subset 
+𝐵
+0
+⊂
+𝐵
+B 
+0
+​
+ ⊂B with 
+𝛼
+(
+𝐵
+0
+)
+=
+𝛼
+(
+𝐵
+)
+α(B 
+0
+​
+ )=α(B). We answer this affirmatively by showing that every nonempty subset 
+𝐵
+B of a Banach space contains a countable subset 
+𝐵
+0
+⊂
+𝐵
+B 
+0
+​
+ ⊂B in which 
+𝐵
+B is strongly finitely representable, and that for some free ultrafilter 
+𝑈
+U, 
+𝐵
+B embeds affinely and isometrically into the ultrapower 
+[
+c
+o
+(
+𝐵
+0
+)
+]
+𝑈
+[co(B 
+0
+​
+ )] 
+U
+​
+  of 
+c
+o
+(
+𝐵
+0
+)
+co(B 
+0
+​
+ ).
+
+ID: 2105.10720
+Navigating large virtual environments within a constrained physical walking space typically requires auxiliary hardware to preserve locomotion and rendering quality. We propose an algorithmic method enabling unbounded virtual navigation inside a limited physical area using only a standard head-mounted display (HMD) without extra hardware. Validated via a Virtual Art Gallery prototype and user study assessing locomotion ease, the algorithm generates unbounded paths under predefined conditions and generalizes to other virtual environments.
+
+ID: 2103.08464
+As semiconductor scaling nears physical limits, specialized hardware architectures have emerged to solve Quadratic Unconstrained Binary Optimization (QUBO) or Ising spin-glass problems through digital-logic accelerators or analog solvers. Mapping a tractable class of linear equations onto a hard constraint-satisfaction instance (3-regular 3-XORSAT / Ising spin glass) with a golf-course energy landscape, we perform scaling and prefactor benchmarks across Fujitsu's Digital Annealer Unit (DAU), the D-Wave Advantage quantum annealer, a Virtual MemComputing Machine, Toshiba's Simulated Bifurcation Machine (SBM), Bernaschi et al.'s SATonGPU, and parallel tempering. SATonGPU and DAU exhibit the smallest scaling exponents, with SATonGPU holding a slight scaling edge and by far the smallest prefactor due to massive parallelism, clarifying the strengths and limits of dedicated optimization hardware on this problem class.
+
+ID: 2103.10175
+Emerging energy technologies require updated electricity grid regulation and operation—such as revised tariffs and local energy markets—to accommodate growing numbers of active end-users while remaining compatible with existing retail frameworks. We propose a local peer-to-peer market paired with a Dynamic Network Usage Tariff (DNUT) operating alongside the retail market, assigning transaction-specific network charges based on physical grid impacts including nodal voltage deviations, branch current flows, and system losses. Market simulations on the IEEE European low-voltage test feeder show that properly tuned DNUT components generate end-user surplus while maintaining secure grid operation.
+
+ID: 2101.06918
+We derive an exact steady analytical solution to the incompressible Navier–Stokes equations for arbitrary viscosity in arbitrary spatial dimension 
+𝑑
+d, describing a 
+(
+𝑑
+−
+1
+)
+(d−1)-dimensional vortex sheet with an asymmetric normal vorticity profile governed by Hermite polynomials 
+𝐻
+𝜇
+(
+𝑧
+)
+H 
+μ
+​
+ (z) analytically continued to negative fractional index 
+𝜇
+=
+−
+𝑑
+/
+(
+𝑑
+−
+1
+)
+μ=−d/(d−1). The solution reduces to constant vorticity for 
+𝑑
+=
+2
+d=2 and localizes around a hyperplane for 
+𝑑
+≥
+3
+d≥3 with Gaussian decay on one side and power-law decay on the other. Scaling velocity to maintain finite dissipation as viscosity 
+𝜈
+→
+0
+ν→0, the viscous layer thickness 
+𝑤
+w shrinks as 
+𝜈
+3
+/
+5
+ν 
+3/5
+  for 
+𝑑
+>
+3
+d>3, acquiring logarithmic factors in 
+𝑑
+=
+3
+d=3.
+
+ID: 2106.02151
+Mobility-as-a-Service (MaaS) operates as a two-sided market where travelers and transportation service providers (TSPs) interact via a digital platform. We formulate a modeling and optimization framework for two-sided MaaS regulation using a name-your-own-price (NYOP) auction in which travelers submit purchase bids and TSPs submit sell bids, modeled as a single-leader multi-follower game (SLMFG) where the profit-maximizing MaaS regulator leads cost-minimizing travelers and profit-maximizing TSPs. Incorporating cross-group network effects yields mixed-integer linear (without network effects) and mixed-integer quadratic (with network effects) bilevel programs, which we solve via customized strong-duality branch-and-bound algorithms that substantially outperform benchmarks on large-scale mobility simulations and yield practical regulatory insights.
+
+ID: 2106.15698
+We investigate how affective indicators extracted from macroeconomic news explain and forecast sovereign bond yield spreads in Italy and Spain using the Global Database of Events, Language and Tone (GDELT). Negative news emotions enhance yield-spread forecasting during distressed periods even after controlling for negative word counts, with intense emotions such as panic informing short-horizon spread changes and milder emotions such as distress informing longer horizons, while emotional spillovers from Italian political turmoil propagate into Spanish news and affect Spain's bond market.
+
+ID: 2104.12955
+We irradiated 4T1-luc cells with either ultra-high-dose-rate FLASH protons or conventional-dose-rate gamma rays and administered three subcutaneous vaccinations—with or without a manganese (Mn) immunoadjuvant—to mice, followed one week later by contralateral challenge with untreated 4T1-luc cells. Nearly all vaccinated mice rejected tumor growth (1/17 developed tumors) compared with universal tumor growth in unvaccinated controls (18/18), providing an early demonstration of high-efficiency systemic antitumor vaccination against disseminated progression with implications for in situ vaccination and combined radiotherapy.
+
+ID: 2106.11557
+The nonlinear crystal BGGSe combines relatively low dispersion with a high damage threshold, making it promising for ultrabroadband frequency mixing and ultrashort pulse generation. Using a 2.6 mm crystal, we generate 21 pJ pulses at 100 MHz spanning 5.8 to 
+8.5
+ 
+𝜇
+m
+8.5 μm, and direct electro-optic sampling of the carrier-envelope-phase-stable electric field measures a 91 fs duration—under four optical cycles—demonstrating BGGSe's potential for ultrashort pulses and mid-infrared spectroscopy.
+
+ID: 2106.12802
+Monte Carlo rendering produces photorealistic images but requires high per-pixel ray counts for global illumination, incurring heavy computation. We accelerate Monte Carlo rendering via a hybrid pipeline that generates a low-resolution, high-sample-rate (LRHS) image and a high-resolution, low-sample-rate (HRLS) image and fuses them with a deep convolutional neural network framed as HRLS-guided super-resolution of LRHS, leveraging HRLS high-frequency details that standard super-resolution cannot recover from LRHS alone. Experiments on our BCR dataset and the Gharbi dataset show substantially faster runtimes than state-of-the-art Monte Carlo denoisers while maintaining high image quality (https://github.com/hqqxyy/msspl).
+
+ID: 2104.09409
+Fractional-order dynamical networks model processes with long-term memory and coupled spatiotemporal dependencies, such as networked control systems and EEG- or BOLD-based neurophysiological networks. We study minimum-energy state estimation for discrete-time fractional-order dynamical networks (DT-FODNs) subject to unknown, bounded deterministic additive disturbances in state and output equations. We derive the estimator, prove exponential input-to-state stability of the estimation error with respect to disturbances and an approximation-accuracy-dependent signal, and demonstrate the method on real neurophysiological network data.
+
+ID: 2103.12322
+Image classifiers rely on both causal and context-dependent features, which Grad-CAM visualizes together without distinction. Formalizing context features as those contrasting the predicted class against alternative classes, we apply a set-theoretic decomposition to isolate causal features from Grad-CAM on COVID-19 CT scans. Compared with standard Grad-CAM, extracted causal regions require 15% fewer bits under Huffman coding while raising classification accuracy by 3% on average, transfer across networks, and highlight the non-human-interpretable nature of learned causal cues.
+
+ID: 2107.05176
+We address zero-shot compositional learning (ZSCL) of attribute–object concepts by proposing the Episode-based Cross-Attention (EpiCA) network, which integrates cross-attention with episodic training. EpiCA uses cross-attention and gated pooling to build contextualized visual and concept representations for multimodal relevance scoring, while a two-phase episodic training scheme—including a transductive phase leveraging unlabeled test samples—alleviates data scarcity, outperforming recent methods across both conventional and generalized ZSCL benchmarks.
+
+ID: 2106.05630
+Symbolic music understanding—spanning tasks such as genre, emotion, and style classification from MIDI rather than audio—is constrained by limited training data, and directly applying NLP pre-training yields modest gains due to richer musical structure (bars, positions) and attributes (tempo, instrument, pitch). We build a corpus exceeding one million symbolic songs and introduce MusicBERT, a pre-trained model incorporating OctupleMIDI encoding and bar-level masking, achieving strong gains and validated design choices across melody completion, accompaniment suggestion, genre classification, and style classification.
+
+ID: 2105.14075
+While holdout, cross-validation, and conformal methods offer distribution-free predictive inference, distribution-free inference on the regression function 
+𝐸
+[
+𝑌
+∣
+𝑋
+]
+E[Y∣X] is harder: confidence intervals have non-vanishing width for continuous features 
+𝑋
+X even asymptotically, whereas inference is trivial when 
+𝑋
+X takes finitely many values. Analyzing intermediate regimes between finite and continuous support, we show that vanishing-width confidence intervals for 
+𝐸
+[
+𝑌
+∣
+𝑋
+]
+E[Y∣X] are achievable if and only if the effective support size of 
+𝑋
+X grows slower than the square of the sample size.
+
+ID: 2101.02973
+We present a 250-line MATLAB implementation for topology optimization with linearized buckling criteria, supporting stiffness, volume, and buckling load factors (BLFs) as objectives or constraints via Kreisselmeier–Steinhauser aggregation into a single smooth function, solved with MMA-like sequential approximations and a tailored optimality-criteria (OC) update. Vectorizing stress-stiffness matrix assembly and BLF sensitivity analysis—combined with efficiency strategies from Ferrari and Sigmund (2020)—removes buckling setup bottlenecks to run sizable problems on a laptop, illustrated on structural design examples with proposed extensions.
+
+ID: 2107.00049
+Observing the Unruh effect is hindered because, at achievable accelerations, thermal effects primarily excite low-frequency field modes whose density of states is suppressed in free space. Analyzing an Unruh–DeWitt detector coupled to a massless scalar field inside a long cylindrical cavity—whose mode density exhibits sharp geometric resonances—we show that small accelerations near cavity resonances produce substantial excitation and de-excitation rates, allowing acceleration-induced emission to far exceed inertial emission and trading extreme acceleration requirements for precise cavity fabrication in laboratory tests.
