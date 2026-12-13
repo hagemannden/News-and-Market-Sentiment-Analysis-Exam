@@ -1,0 +1,389 @@
+You will rewrite 20 scientific abstracts, one by one. For each abstract, apply this instruction: Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract.
+
+Return the rewrites in the same order, each preceded by its ID on its own line in the format ### ID: <id>. Do not add any other text.
+
+
+### ID: 2107.02543
+The dynamic hand gesture recognition task has seen studies on various
+unimodal and multimodal methods. Previously, researchers have explored depth
+and 2D-skeleton-based multimodal fusion CRNNs (Convolutional Recurrent Neural
+Networks) but have had limitations in getting expected recognition results. In
+this paper, we revisit this approach to hand gesture recognition and suggest
+several improvements. We observe that raw depth images possess low contrast in
+the hand regions of interest (ROI). They do not highlight important fine
+details, such as finger orientation, overlap between the finger and palm, or
+overlap between multiple fingers. We thus propose quantizing the depth values
+into several discrete regions, to create a higher contrast between several key
+parts of the hand. In addition, we suggest several ways to tackle the high
+variance problem in existing multimodal fusion CRNN architectures. We evaluate
+our method on two benchmarks: the DHG-14/28 dataset and the SHREC'17 track
+dataset. Our approach shows a significant improvement in accuracy and parameter
+efficiency over previous similar multimodal methods, with a comparable result
+to the state-of-the-art.
+
+
+### ID: 2104.00352
+This paper proposes a fully decentralized federated learning (FL) scheme for
+Internet of Everything (IoE) devices that are connected via multi-hop networks.
+Because FL algorithms hardly converge the parameters of machine learning (ML)
+models, this paper focuses on the convergence of ML models in function spaces.
+Considering that the representative loss functions of ML tasks e.g, mean
+squared error (MSE) and Kullback-Leibler (KL) divergence, are convex
+functionals, algorithms that directly update functions in function spaces could
+converge to the optimal solution. The key concept of this paper is to tailor a
+consensus-based optimization algorithm to work in the function space and
+achieve the global optimum in a distributed manner. This paper first analyzes
+the convergence of the proposed algorithm in a function space, which is
+referred to as a meta-algorithm, and shows that the spectral graph theory can
+be applied to the function space in a manner similar to that of numerical
+vectors. Then, consensus-based multi-hop federated distillation (CMFD) is
+developed for a neural network (NN) to implement the meta-algorithm. CMFD
+leverages knowledge distillation to realize function aggregation among adjacent
+devices without parameter averaging. An advantage of CMFD is that it works even
+with different NN models among the distributed learners. Although CMFD does not
+perfectly reflect the behavior of the meta-algorithm, the discussion of the
+meta-algorithm's convergence property promotes an intuitive understanding of
+CMFD, and simulation evaluations show that NN models converge using CMFD for
+several tasks. The simulation results also show that CMFD achieves higher
+accuracy than parameter aggregation for weakly connected networks, and CMFD is
+more stable than parameter aggregation methods.
+
+
+### ID: 2104.07754
+Let $(M,g)$ be a smooth compact Riemann surface with the multicomponent
+boundary
+$\Gamma=\Gamma_0\cup\Gamma_1\cup\dots\cup\Gamma_m=:\Gamma_0\cup\tilde\Gamma$.
+Let $u=u^f$ obey $\Delta u=0$ in $M$, $u|_{\Gamma_0}=f,\,\,u|_{\tilde\Gamma}=0$
+(the grounded holes) and $v=v^h$ obey $\Delta v=0$ in $M$,
+$v|_{\Gamma_0}=h,\,\,\partial_\nu v|_{\tilde\Gamma}=0$ (the isolated holes).
+Let $\Lambda_{g}^{\rm gr}: f\mapsto\partial_\nu u^f|_{\Gamma_{0}}$ and
+$\Lambda_{g}^{\rm is}: h\mapsto\partial_\nu v^h|_{\Gamma_{0}}$ be the
+corresponding DN-maps. The EIT problem is to determine $M$ from
+$\Lambda_{g}^{\rm gr}$ or $\Lambda_{g}^{\rm is}$.
+  To solve it, an algebraic version of the BC-method is applied. The main
+instrument is the algebra of holomorphic functions on the ma\-ni\-fold
+${\mathbb M}$, which is obtained by gluing two examples of $M$ along
+$\tilde{\Gamma}$. We show that this algebra is determined by $\Lambda_{g}^{\rm
+gr}$ (or $\Lambda_{g}^{\rm is}$) up to isometric isomorphism. Its Gelfand
+spectrum (the set of characters) plays the role of the material for
+constructing a relevant copy $(M',g',\Gamma_{0}')$ of $(M,g,\Gamma_{0})$. This
+copy is conformally equivalent to the original, provides
+$\Gamma_{0}'=\Gamma_{0},\,\,\Lambda_{g'}^{\rm gr}=\Lambda_{g}^{\rm
+gr},\,\,\Lambda_{g'}^{\rm is}=\Lambda_{g}^{\rm is}$, and thus solves the
+problem.
+
+
+### ID: 2104.11386
+The use of visual analytics tools has gained popularity in various domains,
+helping users discover meaningful information from complex and large data sets.
+Users often face difficulty in disseminating the knowledge discovered without
+clear recall of their exploration paths and analysis processes. We introduce a
+visual analysis tool that allows analysts to record reusable and guided
+analytics from their interaction logs. To capture the analysis process, we use
+a decision tree whose node embeds visualizations and guide to define a visual
+analysis task. The tool enables analysts to formalize analysis strategies,
+build best practices, and guide novices through systematic workflows.
+
+
+### ID: 2106.12285
+While structural colors are ubiquitous in nature, saturated reds are
+mysteriously absent. Hence, a longstanding problem is in fabricating
+nanostructured surfaces that exhibit reflectance approaching the theoretical
+limit. This limit is termed the Schrodinger red and demands sharp spectral
+transitions from "stopband" to a high reflectance "passband" with total
+suppression of higher-order resonances at blue and green wavelengths. Current
+approaches based on metallic or dielectric nanoantennas are insufficient to
+simultaneously meet these conditions. Here, for the 1st time, we designed and
+fabricated tall Si nanoantenna arrays on quartz substrate to support two
+partially overlapping y polarized quasi bound-state-in-the-continuum (q-BIC)
+modes in the red wavelengths with sharp spectral edges. These structures
+produce possibly the most saturated and brightest reds with ~80% reflectance,
+exceeding the red vertex in sRGB and even the cadmium red pigment. We employed
+a gradient descent algorithm with structures supporting q BIC as the starting
+point. Although the current design is polarization dependent, the proposed
+paradigm has enabled us to achieve the elusive structural red and the design
+principle could be generalized to Schrodinger's pixels of other colors. The
+design is suitable for scale up using other nanofabrication techniques for
+larger area applications, such as red pixels in displays, decorative coatings,
+and miniaturized spectrometers with high wavelength selectivity.
+
+
+### ID: 2105.12678
+We proposes a platform which can generate hardware/software description based
+on flexible in-struction set architectures (ISAs). The platform takes advantage
+of the flexibility of field pro-grammable gate array (FPGA) to design many
+micro control units (MCUs) based on different ISAs. The platform can generate
+many ISAs, MCUs, and Assemblers according to a pre-defined ISA and user
+applications. Although the MCU performance is not optimized, the FPGA shows a
+great potential on resource reduction and enough performance at very low system
+clock rate. The flexible ISA has shown great importance for the design targeted
+to specific purpose. We also show a case study of the proposed flexible
+ISA-based FPGA-MCU. It can control many specifi-cally designed hardware IPs and
+a customized multi-task OS with tasks. Not only the case works correctly, but
+also the proposed FPGA-MCU of the case is flexible with reduced FPGA resources,
+low cost, and within time constraints.
+
+
+### ID: 2103.10497
+Given a family $\mathcal F$ of $k$-element sets, $S_1,\ldots,S_r\in\mathcal
+F$ form an {\em $r$-sunflower} if $S_i \cap S_j =S_{i'} \cap S_{j'}$ for all $i
+\neq j$ and $i' \neq j'$. According to a famous conjecture of Erd\H os and Rado
+(1960), there is a constant $c=c(r)$ such that if $|\mathcal F|\ge c^k$, then
+$\mathcal F$ contains an $r$-sunflower.
+  We come close to proving this conjecture for families of bounded {\em
+Vapnik-Chervonenkis dimension}, VC-dim$(\mathcal F)\le d$. In this case, we
+show that $r$-sunflowers exist under the slightly stronger assumption
+$|\mathcal F|\ge2^{10k(dr)^{2\log^{*} k}}$. Here, $\log^*$ denotes the iterated
+logarithm function.
+  We also verify the Erd\H os-Rado conjecture for families $\mathcal F$ of
+bounded {\em Littlestone dimension} and for some geometrically defined set
+systems.
+
+
+### ID: 2102.03078
+The ground state energy of integrable asymptotically free theories can be
+conjecturally computed by using the Bethe ansatz, once the theory has been
+coupled to an external potential through a conserved charge. This leads to a
+precise prediction for the perturbative expansion of the energy. We provide a
+non-trivial test of this prediction in the non-linear sigma model and its
+supersymmetric extension, by calculating analytically the associated Feynman
+diagrams at next-to-leading order in the $1/N$ expansion, and at all loops. By
+investigating the large order behaviour of the diagrams, we locate the position
+of the renormalons of the theory and we obtain an analytic expression for the
+large $N$ trans-series associated to each. As a spin-off of our calculation, we
+provide a direct derivation of the beta function of these theories, at
+next-to-leading order in the $1/N$ expansion.
+
+
+### ID: 2103.14624
+Randomization-based Machine Learning methods for prediction are currently a
+hot topic in Artificial Intelligence, due to their excellent performance in
+many prediction problems, with a bounded computation time. The application of
+randomization-based approaches to renewable energy prediction problems has been
+massive in the last few years, including many different types of
+randomization-based approaches, their hybridization with other techniques and
+also the description of new versions of classical randomization-based
+algorithms, including deep and ensemble approaches. In this paper we review the
+most important characteristics of randomization-based machine learning
+approaches and their application to renewable energy prediction problems. We
+describe the most important methods and algorithms of this family of modeling
+methods, and perform a critical literature review, examining prediction
+problems related to solar, wind, marine/ocean and hydro-power renewable
+sources. We support our critical analysis with an extensive experimental study,
+comprising real-world problems related to solar, wind and hydro-power energy,
+where randomization-based algorithms are found to achieve superior results at a
+significantly lower computational cost than other modeling counterparts. We end
+our survey with a prospect of the most important challenges and research
+directions that remain open this field, along with an outlook motivating
+further research efforts in this exciting research field.
+
+
+### ID: 2104.07565
+Energy levels are investigated for two charged particles possessing an
+attractive, momentum-independent, zero-range interaction in a uniform magnetic
+field. A transcendental equation governs the spectrum, which is characterized
+by a collective Landau-level quantum number incorporating both center-of-mass
+and relative degrees of freedom. Results are obtained for a system of one
+charged and one neutral particle, with the interaction chosen to produce a
+bound state in vanishing magnetic field. Beyond deriving the weak-field
+expansion of the energy levels, we focus on non-perturbative aspects. In the
+strong-field limit, or equivalently for a system in the unitary limit, a single
+bound level with universal binding energy exists. By contrast, excited states
+are resonances that disappear into the continuum as the magnetic field is
+raised beyond critical values. A hyperbola is derived that approximates the
+number of bound levels as a function of the field strength remarkably well.
+
+
+### ID: 2103.14948
+Recent worldwide events shed light on the need of human-centered systems
+engineering in the healthcare domain. These systems must be prepared to evolve
+quickly but safely, according to unpredicted environments and ever-changing
+pathogens that spread ruthlessly. Such scenarios suffocate hospitals'
+infrastructure and disable healthcare systems that are not prepared to deal
+with unpredicted environments without costly re-engineering. In the face of
+these challenges, we offer the SA-BSN -- Self-Adaptive Body Sensor Network --
+prototype to explore the rather dynamic patient's health status monitoring. The
+exemplar is focused on self-adaptation and comes with scenarios that hinder an
+interplay between system reliability and battery consumption that is available
+after each execution. Also, we provide: (i) a noise injection mechanism, (ii)
+file-based patient profiles' configuration, (iii) six healthcare sensor
+simulations, and (iv) an extensible/reusable controller implementation for
+self-adaptation. The artifact is implemented in ROS (Robot Operating System),
+which embraces principles such as ease of use and relies on an active open
+source community support.
+
+
+### ID: 2104.14506
+Artificial Intelligence (AI) has made leapfrogs in development across all the
+industrial sectors especially when deep learning has been introduced. Deep
+learning helps to learn the behaviour of an entity through methods of
+recognising and interpreting patterns. Despite its limitless potential, the
+mystery is how deep learning algorithms make a decision in the first place.
+Explainable AI (XAI) is the key to unlocking AI and the black-box for deep
+learning. XAI is an AI model that is programmed to explain its goals, logic,
+and decision making so that the end users can understand. The end users can be
+domain experts, regulatory agencies, managers and executive board members, data
+scientists, users that use AI, with or without awareness, or someone who is
+affected by the decisions of an AI model. Chest CT has emerged as a valuable
+tool for the clinical diagnostic and treatment management of the lung diseases
+associated with COVID-19. AI can support rapid evaluation of CT scans to
+differentiate COVID-19 findings from other lung diseases. However, how these AI
+tools or deep learning algorithms reach such a decision and which are the most
+influential features derived from these neural networks with typically deep
+layers are not clear. The aim of this study is to propose and develop XAI
+strategies for COVID-19 classification models with an investigation of
+comparison. The results demonstrate promising quantification and qualitative
+visualisations that can further enhance the clinician's understanding and
+decision making with more granular information from the results given by the
+learned XAI models.
+
+
+### ID: 2105.00960
+We associate root polytopes to directed graphs and study them by using ribbon
+structures. Most attention is paid to what we call the semi-balanced case,
+i.e., when each cycle has the same number of edges pointing in the two
+directions. Given a ribbon structure, we identify a natural class of spanning
+trees and show that, in the semi-balanced case, they induce a shellable
+dissection of the root polytope into maximal simplices. This allows for a
+computation of the $h^*$-vector of the polytope and for showing some properties
+of this new graph invariant, such as a product formula and that in the planar
+case, the $h^*$-vector is equivalent to the greedoid polynomial of the dual
+graph. We obtain a general recursion relation as well. We also work out the
+case of layer-complete directed graphs, where our method recovers a previously
+known triangulation. Indeed our dissection is often but not always a
+triangulation; we address this with a series of examples.
+
+
+### ID: 2103.04051
+As a green and secure wireless transmission method, secure spatial modulation
+(SM) is becoming a hot research area. Its basic idea is to exploit both the
+index of activated transmit antenna and amplitude phase modulation signal to
+carry messages, improve security, and save energy. In this paper, we review its
+crucial challenges: transmit antenna selection (TAS), artificial noise (AN)
+projection, power allocation (PA) and joint detection at the desired receiver.
+As the size of signal constellation tends to medium-scale or large-scale, the
+complexity of traditional maximum likelihood detector becomes prohibitive. To
+reduce this complexity, a low-complexity maximum likelihood (ML) detector is
+proposed. To further enhance the secrecy rate (SR) performance, a
+deep-neural-network (DNN) PA strategy is proposed. Simulation results show that
+the proposed low-complexity ML detector, with a lower-complexity, has the same
+bit error rate performance as the joint ML method while the proposed DNN method
+strikes a good balance between complexity and SR performance.
+
+
+### ID: 2106.13094
+We report on the characterisation of the dust activity and dynamical
+evolution of two faint active asteroids, P/2019 A4, and P/2021 A5, observed
+with the 10.4m GTC using both imaging and spectroscopy. Asteroid P/2019 A4
+activity is found to be linked to an impulsive event occurring some $\pm$10
+days around perihelion, probably due to a collision or a rotational disruption.
+Its orbit is stable over 100 Myr timescales. Dust tail models reveal a
+short-term burst producing (2.0$\pm$0.7)$\times$10$^6$ kg of dust for maximum
+particle radius rmax=1 cm. The spectrum of P/2019 A4 is featureless, and
+slightly redder than the Sun. P/2021 A5 was active $\sim$50 days after
+perihelion, lasting $\sim$5 to $\sim$60 days, and ejecting
+(8$\pm$2)$\times$10$^6$ kg of dust for rmax=1 cm. The orbital simulations show
+that a few percent of dynamical clones of P/2021 A5 are unstable on 20-50 Myr
+timescales. Thus, P/2021 A5 might be an implanted object from the JFC region or
+beyond. These facts point to water ice sublimation as the activation mechanism.
+This object also displays a featureless spectrum, but slightly bluer than the
+Sun. Nuclei sizes are estimated in the few hundred meters range for both
+asteroids. Particle ejection speeds ($\sim$0.2 m/s) are consistent with escape
+speeds from those small-sized objects.
+
+
+### ID: 2102.03510
+Functor lifting along a fibration is used for several different purposes in
+computer science. In the theory of coalgebras, it is used to define coinductive
+predicates, such as simulation preorder and bisimilarity. Codensity lifting is
+a scheme to obtain a functor lifting along a fibration. It generalizes a few
+previous lifting schemes including the Kantorovich lifting. In this paper, we
+seek a property of functor lifting called fiberedness. Hinted by a known result
+for Kantorovich lifting, we identify a sufficient condition for a codensity
+lifting to be fibered. We see that this condition applies to many examples that
+have been studied. As an application, we derive some results on
+bisimilarity-like notions.
+
+
+### ID: 2106.08887
+Anomalous diffusion, which shows a deviation of transport dynamics from the
+framework of standard Brownian motion, is involved in the evolution of various
+physical, chemical, biological, and economic systems. The study of such random
+processes is of fundamental importance in unveiling the physical properties of
+random walkers and complex systems. However, classical methods to characterize
+anomalous diffusion are often disqualified for individual short trajectories,
+leading to the launch of the Anomalous Diffusion (AnDi) Challenge. This
+challenge aims at objectively assessing and comparing new approaches for single
+trajectory characterization, with respect to three different aspects: the
+inference of the anomalous diffusion exponent; the classification of the
+diffusion model; and the segmentation of trajectories. In this article, to
+address the inference and classification tasks in the challenge, we develop a
+WaveNet-based deep neural network (WADNet) by combining a modified WaveNet
+encoder with long short-term memory networks, without any prior knowledge of
+anomalous diffusion. As the performance of our model has surpassed the current
+1st places in the challenge leaderboard on both two tasks for all dimensions (6
+subtasks), WADNet could be the part of state-of-the-art techniques to decode
+the AnDi database. Our method presents a benchmark for future research, and
+could accelerate the development of a versatile tool for the characterization
+of anomalous diffusion.
+
+
+### ID: 2102.06150
+Simultaneous Localization and Mapping (SLAM) is one of the key robotics tasks
+as it tackles simultaneous mapping of the unknown environment defined by
+multiple landmark positions and localization of the unknown pose (i.e.,
+attitude and position) of the robot in three-dimensional (3D) space. The true
+SLAM problem is modeled on the Lie group of $\mathbb{SLAM}_{n}\left(3\right)$,
+and its true dynamics rely on angular and translational velocities. This paper
+proposes a novel geometric nonlinear stochastic estimator algorithm for SLAM on
+$\mathbb{SLAM}_{n}\left(3\right)$ that precisely mimics the nonlinear motion
+dynamics of the true SLAM problem. Unlike existing solutions, the proposed
+stochastic filter takes into account unknown constant bias and noise attached
+to the velocity measurements. The proposed nonlinear stochastic estimator on
+manifold is guaranteed to produce good results provided with the measurements
+of angular velocities, translational velocities, landmarks, and inertial
+measurement unit (IMU). Simulation and experimental results reflect the ability
+of the proposed filter to successfully estimate the six-degrees-of-freedom (6
+DoF) robot's pose and landmark positions. Keywords: Simultaneous Localization
+and Mapping, nonlinear stochastic observer for SLAM, stochastic differential
+equations, pose estimator, position, attitude, Brownian motion process,
+inertial measurement unit, landmarks, features, SDE, SO(3), SE(3), SLAM.
+
+
+### ID: 2105.08105
+Functional Dependencies (FDs) define attribute relationships based on
+syntactic equality, and, when usedin data cleaning, they erroneously label
+syntactically different but semantically equivalent values as errors. We
+explore dependency-based data cleaning with Ontology Functional
+Dependencies(OFDs), which express semantic attribute relationships such as
+synonyms and is-a hierarchies defined by an ontology. We study the theoretical
+foundations for OFDs, including sound and complete axioms and a linear-time
+inference procedure. We then propose an algorithm for discovering OFDs (exact
+ones and ones that hold with some exceptions) from data that uses the axioms to
+prune the search space. Towards enabling OFDs as data quality rules in
+practice, we study the problem of finding minimal repairs to a relation and
+ontology with respect to a set of OFDs. We demonstrate the effectiveness of our
+techniques on real datasets, and show that OFDs can significantly reduce the
+number of false positive errors in data cleaning techniques that rely on
+traditional FDs.
+
+
+### ID: 2103.03585
+Active Brownian particles display self-propelled movement, which can be
+modelled as arising from a one-body force. Although their interparticle
+interactions are purely repulsive, for strong self propulsion the swimmers
+phase separate into dilute and dense phases. We describe in detail a recent
+theory (Phys. Rev. E 100, 052604 (2019); Phys. Rev. Lett. 128, 26802 (2019))
+for such motility induced phase-separation. Starting from the continuity
+equation and the force density balance, the description is based on four
+superadiabatic contributions to the internal force density. Here the
+superadiabatic forces are due to the flow in the system and they act on top of
+the adiabatic forces that arise from the equilibrium free energy. Phase
+coexistence is described by bulk state functions and agrees quantitatively with
+Brownian dynamics simulation results from the literature. We describe in detail
+all analytical steps to fully resolve the spatial and orientational dependence
+of the one-body density and current. The decomposition into angular Fourier
+series leads to coupling of total density, polarization and all higher modes.
+We describe the power functional approach, including the kinematic dependence
+of the superadiabatic force fields and the quiet life effect that pushes
+particles from fast to slow regions, and hence induces the phase separation.

@@ -1,0 +1,400 @@
+You will rewrite 20 scientific abstracts, one by one. For each abstract, apply this instruction: Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract.
+
+Return the rewrites in the same order, each preceded by its ID on its own line in the format ### ID: <id>. Do not add any other text.
+
+
+### ID: 2106.03695
+We apply methods of machine-learning, such as neural networks, manifold
+learning and image processing, in order to study 2-dimensional amoebae in
+algebraic geometry and string theory. With the help of embedding manifold
+projection, we recover complicated conditions obtained from so-called
+lopsidedness. For certain cases it could even reach $\sim99\%$ accuracy, in
+particular for the lopsided amoeba of $F_0$ with positive coefficients which we
+place primary focus. Using weights and biases, we also find good approximations
+to determine the genus for an amoeba at lower computational cost. In general,
+the models could easily predict the genus with over $90\%$ accuracies. With
+similar techniques, we also investigate the membership problem, and image
+processing of the amoebae directly.
+
+
+### ID: 2103.14346
+A detailed study of direct laser-driven electron acceleration in paraxial
+Laguerre-Gaussian modes corresponding to helical beams $\text{LG}_{0m}$ with
+azimuthal modes $m=\left\{1,2,3,4,5\right\}$ is presented. Due to the
+difference between the ponderomotive force of the fundamental Gaussian beam
+$\text{LG}_{00}$ and helical beams $\text{LG}_{0m}$ we found that the optimal
+beam waist leading to the most energetic electrons at full width at half
+maximum is more than twice smaller for the latter and corresponds to a few
+wavelengths $\Delta w_0=\left\{6,11,19\right\}\lambda_0$ for laser powers of
+$P_0 = \left\{0.1,1,10\right\}$ PW. We also found that for azimuthal modes
+$m\geq 3$ the optimal waist should be smaller than $\Delta w_0 < 19 \lambda_0$.
+Using these optimal values we have observed that the average kinetic energy
+gain of electrons is about an order of magnitude larger in helical beams
+compared to the fundamental Gaussian beam. This average energy gain increases
+with the azimuthal index $m$ leading to collimated electrons of a few $100$ MeV
+energy in the direction of the laser propagation.
+
+
+### ID: 2101.03188
+Directing a jet of humid air to impinge on a surface that is cooled below the
+dew point results in micro-sized water droplets. Lord Rayleigh discussed the
+phenomenon called such behavior Breath Figures (BF). Historically, utilizing
+dew as a water source was investigated by several scientists dating back to
+Aristotle. However, due to the degrading effects of air as a non-condensable
+gas (NCG) such efforts are limited to small scale water production systems.
+Recently, the concept of BF has been utilized extensively in the generation of
+micro-scale polymer patterns as a self-assembly process. However, the
+generation of BF on surfaces while being impinged by a humid air jet has not
+been quantified. In this work, we illustrate that a BF spot generated on a
+cooled surface is a manifestation of a recovery concentration. The concept is
+analogous to the concept of adiabatic-wall temperature defined for heat
+transfer applications. Upon closer examination of the vapor concentration
+distribution on a cooled impinged surface, we found that the distribution
+exhibits distinct regimes depending on the radial location from the center of
+the impingement region. The first regime is confined within the impingement
+region, whereas the second regime lies beyond this radial location including
+the wall jet region. Scaling analysis as well as numerical solution of the
+former regime shows that the maximum concentration on the surface is equivalent
+to its counterpart of a free unbounded jet with similar geometrical conditions.
+Additionally, the scaling analysis of the latter regime reveals that the jet
+speed and standoff distance are not important in determining the recovery
+concentration. However, the recovery concentration is found to vary
+monotonically with the radial location. Our conclusions are of great importance
+in optimizing jet impingement where condensation phase change is prevalent.
+
+
+### ID: 2106.00789
+Multiphase flows are characterized by sharp moving interfaces, separating
+different fluids or phases. In many cases the dynamics of the interface
+determines the behavior of the flow. In a coarse, or reduced order model, it
+may therefore be important to retain a sharp interface for the resolved scales.
+Here, a process to coarsen or filter fully resolved numerical solutions for
+incompressible multiphase flows while retaining a sharp interface is examined.
+The different phases are identified by an index function that takes different
+values in each phase and is coarsened by solving a constant coefficient
+diffusion equation, while tracking the interface contour. Small flows scales of
+one phase, left behind when the interface is moved, are embedded in the other
+phase by solving another diffusion equation with a modified diffusion
+coefficient that is zero at the interface location to prevent diffusion across
+the interface, plus a pressure like equation to enforce incompressibility of
+the coarse velocity field. Examples of different levels of coarsening are
+shown. A simulation of a coarse model, where small scales are treated as a
+homogeneous mixture, results in a solution that is similar to the filtered
+fully resolved field for the early time Rayleigh-Taylor instability.
+
+
+### ID: 2107.08180
+Metasurface-mediated bound states in the continuum (BIC) provides a versatile
+platform for light manipulation at subwavelength dimension with diverging
+radiative quality factor and extreme optical localization. In this work, we
+employ magnetic dipole quasi-BIC resonance in asymmetric silicon nanobar
+metasurfaces to realize giant Goos-H\"anchen (GH) shift enhancement by more
+than three orders of wavelength. In sharp contrast to GH shift based on the
+Brewster dip or transmission-type resonance, the maximum GH shift here is
+located at the reflection peak with unity reflectance, which can be
+conveniently detected in the experiment. By adjusting the asymmetric parameter
+of metasurfaces, the $Q$-factor and GH shift can be modulated accordingly. More
+interestingly, it is found that GH shift exhibits an inverse quadratic
+dependence on the asymmetric parameter. Furthermore, we design an
+ultrasensitive environmental refractive index sensor based on the quasi-BIC
+enhanced GH shift, with a maximum sensitivity of 1.5$\times$10$^{7}$
+$\mu$m/RIU. Our work not only reveals the essential role of BIC in engineering
+the basic optical phenomena, but also suggests the way for pushing the
+performance limits of optical communication devices, information storage,
+wavelength division de/multiplexers, and ultrasensitive sensors.
+
+
+### ID: 2105.08587
+With rapid advances in computing systems, there is an increasing demand for
+more effective and efficient access control (AC) approaches. Recently,
+Attribute Based Access Control (ABAC) approaches have been shown to be
+promising in fulfilling the AC needs of such emerging complex computing
+environments. An ABAC model grants access to a requester based on attributes of
+entities in a system and an authorization policy; however, its generality and
+flexibility come with a higher cost. Further, increasing complexities of
+organizational systems and the need for federated accesses to their resources
+make the task of AC enforcement and management much more challenging. In this
+paper, we propose an adaptive ABAC policy learning approach to automate the
+authorization management task. We model ABAC policy learning as a reinforcement
+learning problem. In particular, we propose a contextual bandit system, in
+which an authorization engine adapts an ABAC model through a feedback control
+loop; it relies on interacting with users/administrators of the system to
+receive their feedback that assists the model in making authorization
+decisions. We propose four methods for initializing the learning model and a
+planning approach based on attribute value hierarchy to accelerate the learning
+process. We focus on developing an adaptive ABAC policy learning model for a
+home IoT environment as a running example. We evaluate our proposed approach
+over real and synthetic data. We consider both complete and sparse datasets in
+our evaluations. Our experimental results show that the proposed approach
+achieves performance that is comparable to ones based on supervised learning in
+many scenarios and even outperforms them in several situations.
+
+
+### ID: 2101.06435
+Photoluminescence (PL) is a light-matter quantum interaction associated with
+the chemical potential of light formulated by the Generalized Planck's law.
+Without knowing the inherent temperature dependence of chemical potential, the
+Generalized Planck's law is insufficient to characterize PL(T). Recent
+experiments showed that PL at low temperatures conserves the emitted photon
+rate, accompanied by a blue-shift and transition to thermal emission at a
+higher temperature. Here, we theoretically study temperature-dependent PL by
+including phononic interactions in a detailed balance analysis. Our solution
+validates recent experiments and predicts important relations, including i) An
+inherent relation between emissivity and the quantum efficiency of a system,
+ii) A universal point defined by the pump and the temperature where the
+emission rate is fixed to any material, iii) A new phonon-induced quenching
+mechanism, and iv) Thermalization of the photon spectrum. These findings are
+relevant to and important for all photonic fields where the temperature is
+dominant.
+
+
+### ID: 2103.12535
+We present NNrepair, a constraint-based technique for repairing neural
+network classifiers. The technique aims to fix the logic of the network at an
+intermediate layer or at the last layer. NNrepair first uses fault localization
+to find potentially faulty network parameters (such as the weights) and then
+performs repair using constraint solving to apply small modifications to the
+parameters to remedy the defects. We present novel strategies to enable precise
+yet efficient repair such as inferring correctness specifications to act as
+oracles for intermediate layer repair, and generation of experts for each
+class. We demonstrate the technique in the context of three different
+scenarios: (1) Improving the overall accuracy of a model, (2) Fixing security
+vulnerabilities caused by poisoning of training data and (3) Improving the
+robustness of the network against adversarial attacks. Our evaluation on MNIST
+and CIFAR-10 models shows that NNrepair can improve the accuracy by 45.56
+percentage points on poisoned data and 10.40 percentage points on adversarial
+data. NNrepair also provides small improvement in the overall accuracy of
+models, without requiring new data or re-training.
+
+
+### ID: 2105.06279
+Direct nuclear reactions with radioactive ion beams represent an extremely
+powerful tool to extend the study of fundamental nuclear properties far from
+stability. These measurements require pure and dense targets to cope with the
+low beam intensities. The $^3$He cryogenic target HeCTOr has been designed to
+perform direct nuclear reactions in inverse kinematics. The high density of
+$^3$He scattering centers, of the order of 10$^{20}$ atoms/cm$^2$, makes it
+particularly suited for experiments where low-intensity radioactive beams are
+involved. The target was employed in a first in-beam experiment, where it was
+coupled to state-of-the-art gamma-ray and particle detectors. It showed
+excellent stability in gas temperature and density over time. Relevant
+experimental quantities, such as total target thickness, energy resolution and
+gamma-ray absorption, were determined through dedicated Geant4 simulations and
+found to be in good agreement with experimental data.
+
+
+### ID: 2102.06342
+In this study, we perform a two-dimensional axisymmetric simulation to assess
+the flow characteristics and understand the film cooling process in a dual bell
+nozzle. The secondary stream with low temperature is injected at three
+different axial locations on the nozzle wall, and the simulations are carried
+out to emphasize the impact of injection location (secondary flow) on film
+cooling of the dual bell nozzle. The cooling effect is demonstrated through the
+temperature and pressure distributions on the nozzle wall or, in-turn, the
+separation point movement. Downstream of the injection point, the Mach number
+and temperature profiles document the mixing of the main flow and secondary
+flow. The inflection region is observed to be the most promising location for
+the injection of the secondary flow. We have further investigated the effect of
+Mach number of the secondary stream. The current study demonstrates that one
+can control the separation point in a dual bell nozzle with the help of
+secondary injection (Mach number) so that an optimum amount of thrust can be
+achieved.
+
+
+### ID: 2103.05167
+Previous researchers have considered sentiment analysis as a document
+classification task, in which input documents are classified into predefined
+sentiment classes. Although there are sentences in a document that support
+important evidences for sentiment analysis and sentences that do not, they have
+treated the document as a bag of sentences. In other words, they have not
+considered the importance of each sentence in the document. To effectively
+determine polarity of a document, each sentence in the document should be dealt
+with different degrees of importance. To address this problem, we propose a
+document-level sentence classification model based on deep neural networks, in
+which the importance degrees of sentences in documents are automatically
+determined through gate mechanisms. To verify our new sentiment analysis model,
+we conducted experiments using the sentiment datasets in the four different
+domains such as movie reviews, hotel reviews, restaurant reviews, and music
+reviews. In the experiments, the proposed model outperformed previous
+state-of-the-art models that do not consider importance differences of
+sentences in a document. The experimental results show that the importance of
+sentences should be considered in a document-level sentiment classification
+task.
+
+
+### ID: 2107.09092
+Fusing satellite imagery acquired with different sensors has been a
+long-standing challenge of Earth observation, particularly across different
+modalities such as optical and Synthetic Aperture Radar (SAR) images. Here, we
+explore the joint analysis of imagery from different sensors in the light of
+representation learning: we propose to learn a joint embedding of multiple
+satellite sensors within a deep neural network. Our application problem is the
+monitoring of lake ice on Alpine lakes. To reach the temporal resolution
+requirement of the Swiss Global Climate Observing System (GCOS) office, we
+combine three image sources: Sentinel-1 SAR (S1-SAR), Terra MODIS, and
+Suomi-NPP VIIRS. The large gaps between the optical and SAR domains and between
+the sensor resolutions make this a challenging instance of the sensor fusion
+problem. Our approach can be classified as a late fusion that is learned in a
+data-driven manner. The proposed network architecture has separate encoding
+branches for each image sensor, which feed into a single latent embedding.
+I.e., a common feature representation shared by all inputs, such that
+subsequent processing steps deliver comparable output irrespective of which
+sort of input image was used. By fusing satellite data, we map lake ice at a
+temporal resolution of < 1.5 days. The network produces spatially explicit lake
+ice maps with pixel-wise accuracies > 91% (respectively, mIoU scores > 60%) and
+generalises well across different lakes and winters. Moreover, it sets a new
+state-of-the-art for determining the important ice-on and ice-off dates for the
+target lakes, in many cases meeting the GCOS requirement.
+
+
+### ID: 2106.15932
+We develop a fixed-point extension of quantitative equational logic and give
+semantics in one-bounded complete quantitative algebras. Unlike previous
+related work about fixed-points in metric spaces, we are working with the
+notion of approximate equality rather than exact equality. The result is a
+novel theory of fixed points which can not only provide solutions to the
+traditional fixed-point equations but we can also define the rate of
+convergence to the fixed point. We show that such a theory is the quantitative
+analogue of a Conway theory and also of an iteration theory; and it reflects
+the metric coinduction principle. We study the Bellman equation for a Markov
+decision process as an illustrative example.
+
+
+### ID: 2103.09652
+Important phenomena such as magnetostriction, magnetocaloric, and
+magnetoelectric effects arise from, or could be enhanced by, the coupling of
+magnetic and structural degrees of freedom. The coupling of spin and lattice
+also influence transport and structural properties in magnetic materials in
+particular around phase transitions. In this paper we propose a method for
+screening materials for a strong magneto-structural coupling by assessing the
+effect of the local magnetic configuration on the atomic forces using density
+functional theory (DFT). We have employed the disordered local moment approach
+in a supercell formulation to probe different magnetic local configurations and
+their forces and performed a high-throughput search on binary and ternary
+compounds available in the Crystallographic Open Database. We identify a list
+of materials with a strong spin-lattice coupling out of which several are
+already known to display magneto-lattice coupling-phenomena like Fe3O4 and CrN.
+Others, such as Mn2CrO4 and CaFe7O11 have been less studied and are yet to
+reveal their potentials in experiments and applications.
+
+
+### ID: 2106.09042
+Orbital eccentricity is one of the most robust discriminators for
+distinguishing between dynamical and isolated formation scenarios of binary
+black hole mergers using gravitational-wave observatories such as LIGO and
+Virgo. Using state-of-the-art cluster models, we show how selection effects
+impact the detectable distribution of eccentric mergers from clusters. We show
+that the observation (or lack thereof) of eccentric binary black hole mergers
+can significantly constrain the fraction of detectable systems that originate
+from dynamical environments, such as dense star clusters. After roughly 150
+observations, observing no eccentric binary signals would indicate that
+clusters cannot make up the majority of the merging binary black hole
+population in the local universe (95% credibility). However, if dense star
+clusters dominate the rate of eccentric mergers and a single system is
+confirmed to be measurably eccentric in the first and second gravitational-wave
+transient catalogs, clusters must account for at least 14% of detectable binary
+black hole mergers. The constraints on the fraction of detectable systems from
+dense star clusters become significantly tighter as the number of eccentric
+observations grows and will be constrained to within 0.5 dex once 10 eccentric
+binary black holes are observed.
+
+
+### ID: 2102.11203
+One of the central problems in machine learning is domain adaptation. Unlike
+past theoretical work, we consider a new model for subpopulation shift in the
+input or representation space. In this work, we propose a provably effective
+framework for domain adaptation based on label propagation. In our analysis, we
+use a simple but realistic expansion assumption, proposed in
+\citet{wei2021theoretical}. Using a teacher classifier trained on the source
+domain, our algorithm not only propagates to the target domain but also
+improves upon the teacher. By leveraging existing generalization bounds, we
+also obtain end-to-end finite-sample guarantees on the entire algorithm. In
+addition, we extend our theoretical framework to a more general setting of
+source-to-target transfer based on a third unlabeled dataset, which can be
+easily applied in various learning scenarios. Inspired by our theory, we adapt
+consistency-based semi-supervised learning methods to domain adaptation
+settings and gain significant improvements.
+
+
+### ID: 2102.01095
+Hot Jupiters are predicted to have hot, clear daysides and cooler, cloudy
+nightsides. Recently, an asymmetric signature of iron absorption has been
+resolved in the transmission spectrum of WASP-76b using ESPRESSO on ESO's Very
+large Telescope. This feature is interpreted as being due to condensation of
+iron on the nightside, resulting in a different absorption signature from the
+evening than from the morning limb of the planet. It represents the first time
+that a chemical gradient has been observed across the surface of a single
+exoplanet. In this work, we confirm the presence of the asymmetric iron feature
+using archival HARPS data of four transits. The detection shows that such
+features can also be resolved by observing multiple transits on smaller
+telescopes. By increasing the number of planets where these condensation
+features are detected, we can make chemical comparisons between exoplanets and
+map condensation across a range of parameters for the first time.
+
+
+### ID: 2102.05333
+Most works in IRS-assisted systems have ignored the impact of the inevitable
+residual hardware impairments (HWIs) at both the transceiver hardware and the
+IRS while any relevant works have addressed only simple scenarios, e.g., with
+single-antenna network nodes and/or without taking the randomness of phase
+noise at the IRS into account. In this work, we aim at filling up this gap by
+considering a general IRS-assisted multi-user (MU) multiple-input single-output
+(MISO) system with imperfect CSI and correlated Rayleigh fading. In parallel,
+we present a general computationally efficient methodology for IRS reflect
+beamforming (RB) optimization. Specifically, we introduce an advantageous
+channel estimation (CE) method for such systems accounting for the HWIs.
+Moreover, we derive the uplink achievable spectral efficiency (SE) with
+maximal-ratio combining (MRC) receiver, displaying three significant advantages
+being: 1) its closed-form expression, 2) its dependence only on large-scale
+statistics, and 3) its low training overhead. Notably, by exploiting the first
+two benefits, we achieve to perform optimization with respect to the reflect
+beamforming matrix (RBM) that can take place only at every several coherence
+intervals, and thus, reduces significantly the computational cost compared to
+other methods which require frequent phase optimization. Among the insightful
+observations, we highlight that uncorrelated Rayleigh fading does not allow
+optimization of the SE, which makes the application of an IRS ineffective.
+Also, in the case that the phase drifts, describing the distortion of the
+phases in the RBM, are uniformly distributed, the presence of an IRS provides
+no advantage. The analytical results outperform previous works and are verified
+by Monte-Carlo (MC) simulations.
+
+
+### ID: 2106.11148
+Aspect Sentiment Triplet Extraction (ASTE) aims to recognize targets, their
+sentiment polarities and opinions explaining the sentiment from a sentence.
+ASTE could be naturally divided into 3 atom subtasks, namely target detection,
+opinion detection and sentiment classification. We argue that the proper
+subtask combination, compositional feature extraction for target-opinion pairs,
+and interaction between subtasks would be the key to success. Prior work,
+however, may fail on `one-to-many' or `many-to-one' situations or derive
+non-existent sentiment triplets due to defective subtask formulation,
+sub-optimal feature representation or the lack of subtask interaction. In this
+paper, we divide ASTE into target-opinion joint detection and sentiment
+classification subtasks, which is in line with human cognition, and
+correspondingly utilize sequence encoder and table encoder to handle them.
+Table encoder extracts sentiment at token-pair level, so that the compositional
+feature between targets and opinions can be easily captured. To establish
+explicit interaction between subtasks, we utilize the table representation to
+guide the sequence encoding, and inject the sequence features back into the
+table encoder. Experiments show that our model outperforms state-of-the-art
+methods on six popular ASTE datasets.
+
+
+### ID: 2105.09158
+Recent advances in fluorescence microscopy techniques and tissue clearing,
+labeling, and staining provide unprecedented opportunities to investigate brain
+structure and function. These experiments' images make it possible to catalog
+brain cell types and define their location, morphology, and connectivity in a
+native context, leading to a better understanding of normal development and
+disease etiology. Consistent annotation of metadata is needed to provide the
+context necessary to understand, reuse, and integrate these data. This report
+describes an effort to establish metadata standards for 3D microscopy datasets
+for use by the Brain Research through Advancing Innovative Neurotechnologies
+(BRAIN) Initiative and the neuroscience research community. These standards
+were built on existing efforts and developed with input from the brain
+microscopy community to promote adoption. The resulting Essential Metadata for
+3D BRAIN Microscopy includes 91 fields organized into seven categories:
+Contributors, Funders, Publication, Instrument, Dataset, Specimen, and Image.
+Adoption of these metadata standards will ensure that investigators receive
+credit for their work, promote data reuse, facilitate downstream analysis of
+shared data, and encourage collaboration.

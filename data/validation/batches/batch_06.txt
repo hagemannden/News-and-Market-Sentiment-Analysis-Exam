@@ -1,0 +1,339 @@
+You will rewrite 20 scientific abstracts, one by one. For each abstract, apply this instruction: Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract.
+
+Return the rewrites in the same order, each preceded by its ID on its own line in the format ### ID: <id>. Do not add any other text.
+
+
+### ID: 2105.07228
+Kernel based methods yield approximation models that are flexible, efficient
+and powerful. In particular, they utilize fixed feature maps of the data, being
+often associated to strong analytical results that prove their accuracy. On the
+other hand, the recent success of machine learning methods has been driven by
+deep neural networks (NNs). They achieve a significant accuracy on very
+high-dimensional data, in that they are able to learn also efficient data
+representations or data-based feature maps. In this paper, we leverage a recent
+deep kernel representer theorem to connect the two approaches and understand
+their interplay. In particular, we show that the use of special types of
+kernels yield models reminiscent of neural networks that are founded in the
+same theoretical framework of classical kernel methods, while enjoying many
+computational properties of deep neural networks. Especially the introduced
+Structured Deep Kernel Networks (SDKNs) can be viewed as neural networks with
+optimizable activation functions obeying a representer theorem. Analytic
+properties show their universal approximation properties in different
+asymptotic regimes of unbounded number of centers, width and depth. Especially
+in the case of unbounded depth, the constructions is asymptotically better than
+corresponding constructions for ReLU neural networks, which is made possible by
+the flexibility of kernel approximation
+
+
+### ID: 2101.06669
+Let $R$ be a $G$-graded ring. In this article, we introduce two new concepts
+on graded rings, namely, weakly graded rings and invertible graded rings, and
+we discuss the relations between these concepts and several properties of
+graded rings. Also, we study the concept of weakly crossed products and study
+some properties defined on weakly crossed product and give the relationship
+between this new concept and several properties of graded rings. Moreover, in
+this article, we give a generalization for the concept of graded essential
+submodules, and introduce the concept of graded semi-uniform modules which is a
+generalization for the concept of graded uniform modules.
+
+
+### ID: 2105.07541
+The instability of mixing in the Kuramoto model of coupled phase oscillators
+is the key to understanding a range of spatiotemporal patterns, which feature
+prominently in collective dynamics of systems ranging from neuronal networks,
+to coupled lasers, to power grids. In this paper, we describe a codimension-2
+bifurcation of mixing whose unfolding, in addition to the classical scenario of
+the onset of synchronization, also explains the formation of clusters and
+chimeras. We use a combination of linear stability analysis and Penrose
+diagrams to identify and analyze a variety of spatiotemporal patterns including
+stationary and traveling coherent clusters and twisted states, as well as their
+combinations with regions of incoherent behavior called chimera states. The
+linear stability analysis is used to estimate of the velocity distribution
+within these structures. Penrose diagrams, on the other hand, predict
+accurately the basins of their existence. Furthermore, we show that network
+topology can endow chimera states with nontrivial spatial organization. In
+particular, we present twisted chimera states, whose coherent regions are
+organized as stationary or traveling twisted states. The analytical results are
+illustrated with numerical bifurcation diagrams computed for the Kuramoto model
+with uni-, bi-, and tri-modal frequency distributions and all-to-all and
+nonlocal nearest-neighbor connectivity.
+
+
+### ID: 2105.05951
+Semiconductor-superconductor hybrids are commonly used in research on
+topological quantum computation. Traditionally, top-down approaches involving
+dry or wet etching are used to define the device geometry. These often
+aggressive processes risk causing damage to material surfaces, giving rise to
+scattering sites particularly problematic for quantum applications. Here, we
+propose a method that maintains the flexibility and scalability of selective
+area grown nanowire networks while omitting the necessity of etching to create
+hybrid segments. Instead, it takes advantage of directional growth methods and
+uses bottom-up grown InP structures as shadowing objects to obtain selective
+metal deposition. The ability to lithographically define the position and area
+of these objects, and to grow a predefined height, ensures precise control of
+the shadowed region. We demonstrate the approach by growing InSb nanowire
+networks with well-defined Al and Pb islands. Cross-section cuts of the
+nanowires reveal a sharp, oxide-free interface between semiconductor and
+superconductor. By growing InP structures on both sides of in-plane nanowires,
+a combination of Pt and Pb can independently be shadow deposited, enabling a
+scalable and reproducible in-situ device fabrication. The
+semiconductor-superconductor nanostructures resulting from this approach are at
+the forefront of material development for Majorana based experiments.
+
+
+### ID: 2107.03471
+We present the design and experimental demonstration of an open-endcap radio
+frequency trap to confine ion crystals in the radial-two dimensional (2D)
+structural phase. The central axis of the trap is kept free of obstructions to
+allow for site-resolved imaging of ions in the 2D crystal plane, and the
+confining potentials are provided by four segmented blade electrodes. We
+discuss the design challenges, fabrication techniques, and voltage requirements
+for implementing this open-endcap trap. Finally, we validate its operation by
+confining up to 29 ions in a 2D triangular lattice, oriented such that both
+in-plane principal axes of the 2D crystal lie in the radial direction.
+
+
+### ID: 2104.05279
+Real-world imagery is often characterized by a significant imbalance of the
+number of images per class, leading to long-tailed distributions. An effective
+and simple approach to long-tailed visual recognition is to learn feature
+representations and a classifier separately, with instance and class-balanced
+sampling, respectively. In this work, we introduce a new framework, by making
+the key observation that a feature representation learned with instance
+sampling is far from optimal in a long-tailed setting. Our main contribution is
+a new training method, referred to as Class-Balanced Distillation (CBD), that
+leverages knowledge distillation to enhance feature representations. CBD allows
+the feature representation to evolve in the second training stage, guided by
+the teacher learned in the first stage. The second stage uses class-balanced
+sampling, in order to focus on under-represented classes. This framework can
+naturally accommodate the usage of multiple teachers, unlocking the information
+from an ensemble of models to enhance recognition capabilities. Our experiments
+show that the proposed technique consistently outperforms the state of the art
+on long-tailed recognition benchmarks such as ImageNet-LT, iNaturalist17 and
+iNaturalist18.
+
+
+### ID: 2104.05966
+In this paper, we study a class of fully nonlinear contracting curvature
+flows of closed, uniformly convex hypersurfaces in the Euclidean space $\mathbb
+R^{n+1}$ with the normal speed $\Phi$ given by $r^\alpha F^\beta$ or $u^\alpha
+F^\beta$, where $F$ is a monotone, symmetric, inverse-concave, homogeneous of
+degree one function of the principal curvatures, $r$ is the distance from the
+hypersurface to the origin and $u$ is the support function of hypersurface. If
+$\alpha\geq \beta+1$ when $\Phi=r^\alpha F^\beta$ or $\alpha> \beta+1$ when
+$\Phi=u^\alpha F^\beta$, we prove that the flow exists for all times and
+converges to the origin. After proper rescaling, we prove that the normalized
+flow converges exponentially in the $C^\infty$ topology to a sphere centered at
+the origin. Furthermore, for special inverse concave curvature function
+$F=K^{\frac{s}{n}}F_1^{1-s}(s\in(0, 1])$, where $K$ is Gauss curvature and
+$F_1$ is inverse-concave, we obtain the asymptotic convergence for the flow
+with $\Phi=u^\alpha F^\beta$ when $\alpha=\beta+1$. If $\alpha<\beta+1$, a
+counterexample is given for the above convergence when speed equals to
+$r^\alpha F^\beta$.
+
+
+### ID: 2106.06929
+Signaling pathways serve to communicate information about extracellular
+conditions into the cell, to both the nucleus and cytoplasmic processes to
+control cell responses. Genetic mutations in signaling network components are
+frequently associated with cancer and can result in cells acquiring an ability
+to divide and grow uncontrollably. Because signaling pathways play such a
+significant role in cancer initiation and advancement, their constituent
+proteins are attractive therapeutic targets. In this review, we discuss how
+signaling pathway modeling can assist with identifying effective drugs for
+treating diseases, such as cancer. An achievement that would facilitate the use
+of such models is their ability to identify controlling biochemical parameters
+in signaling pathways, such as molecular abundances and chemical reaction
+rates, because this would help determine effective points of attack by
+therapeutics.
+
+
+### ID: 2103.08962
+This paper develops a framework that models and optimizes the operations of
+complex on-orbit servicing infrastructures involving one or more servicers and
+orbital depots to provide multiple types of services to a fleet of
+geostationary satellites. The proposed method extends the state-of-the-art
+space logistics technique by addressing the unique challenges in on-orbit
+servicing applications, and integrate it with the Rolling Horizon decision
+making approach. The space logistics technique enables modeling of the on-orbit
+servicing logistical operations as a Mixed-Integer Linear Program whose optimal
+solutions can efficiently be found. The Rolling Horizon approach enables the
+assessment of the long-term value of an on-orbit servicing infrastructure by
+accounting for the uncertain service needs that arise over time among the
+geostationary satellites. Two case studies successfully demonstrate the
+effectiveness of the framework for (1) short-term operational scheduling and
+(2) long-term strategic decision making for on-orbit servicing architectures
+under diverse market conditions.
+
+
+### ID: 2106.00306
+Peacefulness is a principal dimension of well-being and is the way out of
+inequity and violence. Thus, its measurement has drawn the attention of
+researchers, policymakers, and peacekeepers. During the last years, novel
+digital data streams have drastically changed the research in this field. The
+current study exploits information extracted from a new digital database called
+Global Data on Events, Location, and Tone (GDELT) to capture peacefulness
+through the Global Peace Index (GPI). Applying predictive machine learning
+models, we demonstrate that news media attention from GDELT can be used as a
+proxy for measuring GPI at a monthly level. Additionally, we use explainable AI
+techniques to obtain the most important variables that drive the predictions.
+This analysis highlights each country's profile and provides explanations for
+the predictions, and particularly for the errors and the events that drive
+these errors. We believe that digital data exploited by researchers,
+policymakers, and peacekeepers, with data science tools as powerful as machine
+learning, could contribute to maximizing the societal benefits and minimizing
+the risks to peacefulness.
+
+
+### ID: 2103.10473
+We come back on the dynamical properties of k-essential cosmological models
+and show how the interesting phenomenological features of those models are
+related to the existence of boundaries in the phase surface. We focus our
+attention to the branching points where the energy density has an extremum and
+the effective speed of sound diverges. We discuss the behaviour of solutions of
+a general class of cosmological models exhibiting such curves and give two
+possible interpretations; the most interesting possibility regards the arrow of
+time that is reversed in trespassing the branching curve. This study teaches to
+us something new about general FLRW cosmologies where the fluids driving the
+cosmic evolution have equations of state that are multivalued functions of the
+energy density and other thermodynamical quantities.
+
+
+### ID: 2103.06493
+In the paper arXiv:1802.03250, a criterion for exponential mixing is
+established for a class of random dynamical systems. In that paper, the
+criterion is applied to PDEs perturbed by a noise localised in the Fourier
+space. In the present paper, we show that, in the case of the complex
+Ginzburg-Landau (CGL) equation, that criterion can be used to consider even
+more degenerate noise that is localised both in physical and Fourier spaces.
+This is achieved by checking that the linearised equation is almost surely
+approximately controllable. We also study the problem of controllability of the
+nonlinear CGL equation. Using Agrachev-Sarychev type arguments, we prove an
+approximate controllability property in the case of a control force which is
+again localised in physical and Fourier spaces.
+
+
+### ID: 2102.11367
+The low lying spectrum of the massless overlap Dirac operator coupled to
+abelian fields in three dimensions with three different measures are shown to
+exhibit two phases: a strong coupling gapped phase and a weak coupling gapless
+phase. The vanishing of the gap from the strong coupling side with a Maxwell
+and a conformal measure is governed by a Gaussian exponent. Contrary to this
+result, the vanishing of the gap from the strong coupling side with a compact
+Thirring measure is not consistent with a Gaussian exponent. The low lying
+spectrum with a non-compact Thirring measure does not exhibit a simple
+non-monotonic behavior as a function of the lattice size on the weak coupling
+side. Our combined analysis suggests exploring the possibility of a strongly
+coupled continuum theory starting from a compact lattice Thirring model where a
+compact U(1) gauge field with a single link action is coupled to even number of
+flavors of massless overlap Dirac fermions.
+
+
+### ID: 2103.15659
+In this note, we give a characterisation in terms of identities of the join
+of $\mathbf{V}$ with the variety of finite locally trivial semigroups
+$\mathbf{LI}$ for several well-known varieties of finite monoids $\mathbf{V}$
+by using classical algebraic-automata-theoretic techniques. To achieve this, we
+use the new notion of essentially-$\mathbf{V}$ stamps defined by Grosshans,
+McKenzie and Segoufin and show that it actually coincides with the join of
+$\mathbf{V}$ and $\mathbf{LI}$ precisely when some natural condition on the
+variety of languages corresponding to $\mathbf{V}$ is verified.This work is a
+kind of rediscovery of the work of J. C. Costa around 20 years ago from a
+rather different angle, since Costa's work relies on the use of advanced
+developments in profinite topology, whereas what is presented here essentially
+uses an algebraic, language-based approach.
+
+
+### ID: 2103.04790
+In this paper, we develop an exact reformulation and a deterministic
+approximation for distributionally robust joint chance-constrained programmings
+(DRCCPs) with a general class of convex uncertain constraints under data-driven
+Wasserstein ambiguity sets. It is known that robust chance constraints can be
+conservatively approximated by worst-case conditional value-at-risk (CVaR)
+constraints. It is shown that the proposed worst-case CVaR approximation model
+can be reformulated as an optimization problem involving biconvex constraints
+for joint DRCCP. We then derive a convex relaxation of this approximation model
+by constructing new decision variables which allows us to eliminate biconvex
+terms. Specifically, when the constraint function is affine in both the
+decision variable and the uncertainty, then the resulting approximation model
+is equivalent to a tractable mixed-integer convex reformulation for joint
+binary DRCCP. Numerical results illustrate the computational effectiveness and
+superiority of the proposed formulations.
+
+
+### ID: 2105.13913
+Generalized self-concordance is a key property present in the objective
+function of many important learning problems. We establish the convergence rate
+of a simple Frank-Wolfe variant that uses the open-loop step size strategy
+$\gamma_t = 2/(t+2)$, obtaining a $\mathcal{O}(1/t)$ convergence rate for this
+class of functions in terms of primal gap and Frank-Wolfe gap, where $t$ is the
+iteration count. This avoids the use of second-order information or the need to
+estimate local smoothness parameters of previous work. We also show improved
+convergence rates for various common cases, e.g., when the feasible region
+under consideration is uniformly convex or polyhedral.
+
+
+### ID: 2107.08201
+We study CP-Violation (CPV) in a Composite 2-Higgs Doublet Model (C2HDM)
+based on the global symmetry breaking $SO(6)/[SO(4)\times SO(2)]$, wherein the
+strong sector is modeled by a two-site moose structure. Non-trivial complex
+phases in the interactions involving fermions in both the elementary and strong
+sectors can induce CPV in the Higgs potential as well as the Yukawa coupling
+parameters. We compute both of the latter and analyse their dependence upon the
+aforementioned complex phases. Finally, we discuss physics observables which
+are distinctive of this model. Even in the simplest case with only one complex
+phase in the strong sector we can get significant CPV effects.
+
+
+### ID: 2103.09769
+The combination of non-trivial band topology and symmetry breaking phases
+gives rise to novel quantum states and phenomena such as topological
+superconductivity, quantum anomalous Hall effect and axion electrodynamics.
+Evidence of intertwined charge density wave (CDW) and superconducting order
+parameters has recently been observed in a novel kagome material AV3Sb5
+(A=K,Rb,Cs) that features a Z2 topological invariant in the electronic
+structure. However, the origin of the CDW and its intricate interplay with
+topological state has yet to be determined. Here, using hard x-ray scattering,
+we demonstrate a three-dimensional (3D) CDW with 2*2*2 superstructure in
+(Rb,Cs)V3Sb5. Unexpectedly, we find that the CDW fails to induce acoustic
+phonon anomalies at the CDW wavevector but yields a novel Raman mode which
+quickly damps into a broad continuum below the CDW transition temperature. Our
+observations exclude strong electron-phonon coupling driven CDW in AV3Sb5 and
+point to an unconventional and electronic-driven mechanism that couples the CDW
+and the topological band structure.
+
+
+### ID: 2102.02591
+Let $F$ be a totally real field and let $E/F$ be a CM quadratic extension. We
+construct a $p$-adic $L$-function attached to Hida families for the group ${\rm
+GL}_{2/F}\times {\rm Res}_{E/F}{\rm GL}_{1}$. It is characterised by an exact
+interpolation property for critical Rankin-Selberg $L$-values, at classical
+points corresponding to representations $\pi \boxtimes \chi$ with the weights
+of $\chi$ smaller than the weights of$\pi$.
+  Our $p$-adic $L$-function agrees with previous results of Hida when $E/F$
+splits above $p$ or $F=\mathbf{Q}$, and it is new otherwise. Exploring a method
+that should bear further fruits, we build it as a ratio of families of global
+and local Waldspurger zeta integrals, the latter constructed using the local
+Langlands correspondence in families. In an appendix of possibly independent
+recreational interest, we give a reality-TV-inspired proof of an identity
+concerning double factorials.
+
+
+### ID: 2103.04781
+Wheat is the main agricultural crop of Pakistan and is a staple food
+requirement of almost every Pakistani household making it the main strategic
+commodity of the country whose availability and affordability is the
+government's main priority. Wheat food availability can be vastly affected by
+multiple factors included but not limited to the production, consumption,
+financial crisis, inflation, or volatile market. The government ensures food
+security by particular policy and monitory arrangements, which keeps up
+purchase parity for the poor. Such arrangements can be made more effective if a
+dynamic analysis is carried out to estimate the future yield based on certain
+current factors. Future planning of commodity pricing is achievable by
+forecasting their future price anticipated by the current circumstances. This
+paper presents a wheat price forecasting methodology, which uses the price,
+weather, production, and consumption trends for wheat prices taken over the
+past few years and analyzes them with the help of advance neural networks
+architecture Long Short Term Memory (LSTM) networks. The proposed methodology
+presented significantly improved results versus other conventional machine
+learning and statistical time series analysis methods.

@@ -1,0 +1,403 @@
+You will rewrite 20 scientific abstracts, one by one. For each abstract, apply this instruction: Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract.
+
+Return the rewrites in the same order, each preceded by its ID on its own line in the format ### ID: <id>. Do not add any other text.
+
+
+### ID: 2107.14626
+Today we have a solid, if incomplete, physical picture of how inertia is
+created in the standard model. We know that most of the visible baryonic `mass'
+in the Universe is due to gluonic back-reaction on accelerated quarks, the
+latter of which attribute their own inertia to a coupling with the Higgs field
+-- a process that elegantly and self-consistently also assigns inertia to
+several other particles. But we have never had a physically viable explanation
+for the origin of rest-mass energy, in spite of many attempts at understanding
+it towards the end of the nineteenth century, culminating with Einstein's own
+landmark contribution in his Annus Mirabilis. Here, we introduce to this
+discussion some of the insights we have garnered from the latest cosmological
+observations and theoretical modeling to calculate our gravitational binding
+energy with that portion of the Universe to which we are causally connected,
+and demonstrate that this energy is indeed equal to mc^2 when the inertia m is
+viewed as a surrogate for gravitational mass.
+
+
+### ID: 2101.00185
+Substrates have strong effects on optoelectronic properties of
+two-dimensional (2D) materials, which have emerged as promising platforms for
+exotic physical phenomena and outstanding applications. To reliably interpret
+experimental results and predict such effects at 2D interfaces, theoretical
+methods accurately describing electron correlation and electron-hole
+interaction such as first-principles many-body perturbation theory are
+necessary. In our previous work [Phys. Rev. B 102, 205113(2020)], we developed
+the reciprocal-space linear interpolation method that can take into account the
+effects of substrate screening for arbitrarily lattice-mismatched interfaces at
+the GW level of approximation. In this work, we apply this method to examine
+the substrate effect on excitonic excitation and recombination of 2D materials
+by solving the Bethe-Salpeter equation. We predict the nonrigid shift of 1s and
+2s excitonic peaks due to substrate screening, in excellent agreements with
+experiments. We then reveal its underlying physical mechanism through 2D
+hydrogen model and the linear relation between quasiparticle gaps and exciton
+binding energies when varying the substrate screening. At the end, we calculate
+the exciton radiative lifetime of monolayer hexagonal boron nitride with
+various substrates at zero and room temperature, as well as the one of WS2
+where we obtain good agreement with experimental lifetime. Our work answers
+important questions of substrate effects on excitonic properties of 2D
+interfaces.
+
+
+### ID: 2105.04778
+A challenge for sensors used in ultraviolet-C (UV-C) decontamination
+protocols of N95 respirators is validation that the entire N95 surface receives
+the minimum acceptable dose. Photochromic indicators (PCIs) can accurately
+measure UV-C dose on nonplanar surfaces, but often saturate below doses
+required to decontaminate porous, multilayered textiles such as N95s. Here, we
+investigate the use of optical attenuators to extend PCI dynamic range while
+maintaining a near-ideal angular response - critical for accurate measurements
+when UV-C is uncollimated. Through an analytical model, we show that tuning
+attenuator refractive index, attenuation coefficient, and thickness can extend
+dynamic range, but compromises ideal angular response unless the attenuator is
+an ideal diffuser. To demonstrate this tradeoff empirically, we pair PCIs with
+model specular (floated borosilicate) and diffuse (polytetrafluoroethylene)
+attenuators, characterize the angular response, and evaluate on-N95 UV-C dose
+measurement accuracy of each PCI-attenuator stack in a UV-C decontamination
+system. While both borosilicate and polytetrafluoroethylene increase PCI
+dynamic range >4$\times$, both attenuators introduce angle-dependent
+transmittance, which causes location-dependent underestimation of UV-C dose.
+The PCI-borosilicate and PCI-polytetrafluoroethylene stacks underreport true
+on-N95 dose by 1) 14.7% and 3.6%, respectively, on a surface near-normal to the
+array of source lamps, and 2) 40.8% and 19.8%, respectively, on a steeply
+sloped location. Overall, we demonstrate that while planar optical attenuators
+can increase PCI dynamic range, verification of near-ideal angular response is
+critical for accurate UV-C dose measurement.
+
+
+### ID: 2106.08649
+This paper proposes a general enhancement to the Normalizing Flows (NF) used
+in neural vocoding. As a case study, we improve expressive speech vocoding with
+a revamped Parallel Wavenet (PW). Specifically, we propose to extend the affine
+transformation of PW to the more expressive invertible non-affine function. The
+greater expressiveness of the improved PW leads to better-perceived signal
+quality and naturalness in the waveform reconstruction and text-to-speech (TTS)
+tasks. We evaluate the model across different speaking styles on a
+multi-speaker, multi-lingual dataset. In the waveform reconstruction task, the
+proposed model closes the naturalness and signal quality gap from the original
+PW to recordings by $10\%$, and from other state-of-the-art neural vocoding
+systems by more than $60\%$. We also demonstrate improvements in objective
+metrics on the evaluation test set with L2 Spectral Distance and Cross-Entropy
+reduced by $3\%$ and $6\unicode{x2030}$ comparing to the affine PW.
+Furthermore, we extend the probability density distillation procedure proposed
+by the original PW paper, so that it works with any non-affine invertible and
+differentiable function.
+
+
+### ID: 2104.03521
+This paper introduces a multi-scale speech style modeling method for
+end-to-end expressive speech synthesis. The proposed method employs a
+multi-scale reference encoder to extract both the global-scale utterance-level
+and the local-scale quasi-phoneme-level style features of the target speech,
+which are then fed into the speech synthesis model as an extension to the input
+phoneme sequence. During training time, the multi-scale style model could be
+jointly trained with the speech synthesis model in an end-to-end fashion. By
+applying the proposed method to style transfer task, experimental results
+indicate that the controllability of the multi-scale speech style model and the
+expressiveness of the synthesized speech are greatly improved. Moreover, by
+assigning different reference speeches to extraction of style on each scale,
+the flexibility of the proposed method is further revealed.
+
+
+### ID: 2103.13599
+We study the fully nonlinear dynamics of black hole spontaneous
+scalarizations in Einstein-Maxwell scalar theory with coupling function
+$f(\phi)=e^{-b\phi^{2}}$, which can transform usual Reissner-Nordstr\"om
+Anti-de Sitter (RN-AdS) black holes into hairy black holes. Fixing the
+Arnowitt-Deser-Misner mass of the system, the initial scalar perturbation will
+destroy the original RN-AdS black hole and turn it into a hairy black hole
+provided that the constant $-b$ in the coupling function and the charge of the
+original black hole are sufficiently large, while the cosmological constant is
+small enough. In the scalarization process, we observe that the black hole
+irreducible mass initially increases exponentially, then it approaches to and
+finally saturates at a finite value. Choosing stronger coupling and larger
+black hole charge, we find that the black hole mass exponentially grows earlier
+and it takes a longer time for a hairy black hole to be developed and
+stabilized. We further examine phase structure properties in the scalarization
+process and confirm the observations in the non-linear dynamical study.
+
+
+### ID: 2105.14466
+The controlled covalent functionalization of semiconducting single-walled
+carbon nanotubes (SWCNTs) with luminescent sp$^{3}$ defects leads to additional
+narrow and tunable photoluminescence features in the near-infrared and even
+enables single-photon emission at room temperature, thus strongly expanding
+their application potential. However, the successful integration of
+sp$^{3}$-functionalized SWCNTs in optoelectronic devices with efficient defect
+state electroluminescence not only requires control over their emission
+properties but also a detailed understanding of the impact of functionalization
+on their electrical performance, especially in dense networks. Here, we
+demonstrate ambipolar, light-emitting field-effect transistors based on
+networks of pristine and functionalized polymer-sorted (6,5) SWCNTs. We
+investigate the influence of sp$^{3}$ defects on charge transport by employing
+electroluminescence and (charge-modulated) photoluminescence spectroscopy
+combined with temperature-dependent current-voltage measurements. We find that
+sp$^{3}$-functionalized SWCNTs actively participate in charge transport within
+the network as mobile carriers efficiently sample the sp$^{3}$ defects, which
+act as shallow trap states. While both hole and electron mobilities decrease
+with increasing degree of functionalization, the transistors remain fully
+operational, showing electroluminescence from the defect states that can be
+tuned by the defect density.
+
+
+### ID: 2102.00068
+Using VLTI/GRAVITY and SINFONI data, we investigate the sub-pc gas and dust
+structure around the nearby type 1 AGN hosted by NGC 3783. The K-band coverage
+of GRAVITY uniquely allows a simultaneous analysis of the size and kinematics
+of the broad line region (BLR), the size and structure of the near-IR continuum
+emitting hot dust, and the size of the coronal line region (CLR). We find the
+BLR probed through broad Br$\gamma$ emission is well described by a rotating,
+thick disk with a radial distribution of clouds peaking in the inner region. In
+our BLR model the physical mean radius of 16 light days is nearly twice the 10
+day time lag that would be measured, which matches very well the 10 day time
+lag that has been measured by reverberation mapping. We measure a hot dust FWHM
+size of 0.74 mas (0.14 pc) and further reconstruct an image of the hot dust
+which reveals a faint (5% of the total flux) offset cloud which we interpret as
+an accreting cloud heated by the central AGN. Finally, we directly measure the
+FWHM size of the nuclear CLR as traced by the [CaVIII] and narrow Br$\gamma$
+line. We find a FWHM size of 2.2 mas (0.4 pc), fully in line with the
+expectation of the CLR located between the BLR and narrow line region.
+Combining all of these measurements together with larger scale near-IR integral
+field unit and mid-IR interferometry data, we are able to comprehensively map
+the structure and dynamics of gas and dust from 0.01--100 pc.
+
+
+### ID: 2106.07183
+We present the extension of a modeling technique for Lagrangian tracer
+particles [B. Viggiano et al., J. Fluid Mech.(2020), vol. 900, A27] which
+accounts for the effects of particle inertia. Thereby, the particle velocity
+for several Stokes numbers is modeled directly by a multi-layered
+Ornstein-Uhlenbeck process and a comparison of key statistical quantities
+(second-order velocity structure function, acceleration correlation function,
+and root mean square acceleration) to expressions derived from Batchelor's
+model as well as to direct numerical simulations (DNS) is performed. In both
+approaches, Stokes' drag is treated by an approximate ``linear filter'' which
+replaces the particle position entering the fluid velocity field by the
+corresponding ideal tracer position. Effects of preferential concentration of
+inertial particles are taken into account in terms of an effective Stokes
+number that is determined from the zero crossing of the acceleration
+correlation function from DNS. This approximation thus allows the modeling of
+inertial particle statistics through stochastic methods and models for the
+Lagrangian velocity; the particle velocity is effectively decoupled from the
+particle position. In contrast to the ordinary filtering technique [Cencini et
+al., J. Turbul. (2006), 7, N36], our method captures the effects of
+preferential concentration of particles at low Stokes numbers which manifest
+themselves for instance by a sharp decrease of the acceleration variance for
+increasing Stokes numbers.
+
+
+### ID: 2107.02249
+We propose a spatially and temporally nonlocal exchange-correlation (xc)
+kernel for the spin-unpolarized fluid phase of ground-state jellium, for use in
+time-dependent density functional and linear response calculations. The kernel
+is constructed to satisfy known properties of the exact xc kernel, to
+accurately describe the correlation energies of bulk jellium, and to satisfy
+frequency-moment sum rules at a wide range of bulk jellium densities, including
+those low densities that display strong correlation and symmetry breaking.
+These effects are easier to understand in the simple jellium model than in real
+systems. All exact constraints satisfied by the recent MCP07 kernel [A.
+Ruzsinszky, et al., Phys. Rev. B 101, 245135 (2020)] are maintained in the new
+revised MCP07 (rMCP07) kernel, while others are added. The revision
+$f_\mathrm{xc}^\mathrm{rMCP07}(q,\omega)$ differs from MCP07 only for non-zero
+frequencies $\omega$. Only at densities much lower than those of real bulk
+metals is the frequency dependence of the kernel important for the correlation
+energy of jellium. As the wavevector $q$ tends to zero, the kernel has a $-4\pi
+\alpha(\omega)/q^2$ divergence whose frequency-dependent ultranonlocality
+coefficient $\alpha(\omega)$ vanishes in jellium, and is predicted by rMCP07 to
+be extremely small for the real metals Al and Na.}
+
+
+### ID: 2106.10049
+A moplex is a natural graph structure that arises when lifting Dirac's
+classical theorem from chordal graphs to general graphs. While every
+non-complete graph has at least two moplexes, little is known about structural
+properties of graphs with a bounded number of moplexes. The study of these
+graphs is, in part, motivated by the parallel between moplexes in general
+graphs and simplicial modules in chordal graphs: unlike in the moplex setting,
+properties of chordal graphs with a bounded number of simplicial modules are
+well understood. For instance, chordal graphs having at most two simplicial
+modules are interval.
+  In this work, we initiate an investigation of $k$-moplex graphs, which are
+defined as graphs containing at most $k$ moplexes. Of particular interest is
+the smallest nontrivial case $k=2$, which forms a counterpart to the class of
+interval graphs. As our main structural result, we show that, when restricted
+to connected graphs, the class of $2$-moplex graphs is sandwiched between the
+classes of proper interval graphs and cocomparability graphs; moreover, both
+inclusions are tight for hereditary classes. From a complexity theoretic
+viewpoint, this leads to the natural question of whether the presence of at
+most two moplexes guarantees a sufficient amount of structure to efficiently
+solve problems that are known to be intractable on cocomparability graphs, but
+not on proper interval graphs. We develop new reductions that answer this
+question negatively for two prominent problems fitting this profile, namely
+Graph Isomorphism and Max-Cut. On the other hand, we prove that every connected
+$2$-moplex graph contains a Hamiltonian path, generalising the same property of
+connected proper interval graphs.
+
+
+### ID: 2104.02552
+We study the notion of a causal time-evolution of a conserved nonlocal
+physical quantity in a globally hyperbolic spacetime $\mathcal{M}$. The role of
+the `global time' is played by a chosen Cauchy temporal function $\mathcal{T}$,
+whereas the instantaneous configurations of the nonlocal quantity are modeled
+by probability measures $\mu_t$ supported on the corresponding time slices
+$\mathcal{T}^{-1}(t)$. We show that the causality of such an evolution can be
+expressed in three equivalent ways: (i) via the causal precedence relation
+$\preceq$ extended to probability measures, (ii) with the help of a probability
+measure $\sigma$ on the space of future-directed continuous causal curves
+endowed with the compact-open topology and (iii) through a causal vector field
+$X$ of $L^\infty_{\textrm{loc}}$-regularity, with which the map $t \mapsto
+\mu_t$ satisfies the continuity equation in the distributional sense. In the
+course of the proof we find that the compact-open topology is sensitive to the
+differential properties of the causal curves, being equal to the topology
+induced from a suitable $H^1_{\textrm{loc}}$-Sobolev space. This enables us to
+construct $X$ as a vector field in a sense `tangent' to $\sigma$. In addition,
+we discuss the general covariance of descriptions (i)-(iii), unraveling the
+geometrical, observer-independent notions behind them.
+
+
+### ID: 2101.07077
+A decision tree looks like a simple computational graph without cycles, where
+only the leaf nodes specify the output values and the non-terminals specify
+their tests or split conditions. From the numerical perspective, we express
+decision trees in the language of computational graph. We explicitly
+parameterize the test phase, traversal phase and prediction phase of decision
+trees based on the bitvectors of non-terminal nodes. As shown later, the
+decision tree is a shallow binary network in some sense. Especially, we
+introduce the bitvector matrix to implement the tree traversal in numerical
+approach, where the core is to convert the logical `AND' operation to
+arithmetic operations. And we apply this numerical representation to extend and
+unify diverse decision trees in concept.
+
+
+### ID: 2103.02201
+The paradigm of learning-from-observation (LfO) enables a robot to learn how
+to perform actions by observing human-demonstrated actions. Previous research
+in LfO have mainly focused on the industrial domain which only consist of the
+observable physical constraints between a manipulating tool and the robot's
+working environment. In order to extend this paradigm to the household domain
+which consists non-observable constraints derived from a human's common sense;
+we introduce the idea of semantic constraints. The semantic constraints are
+represented similar to the physical constraints by defining a contact with an
+imaginary semantic environment. We thoroughly investigate the necessary and
+sufficient set of contact state and state transitions to understand the
+different types of physical and semantic constraints. We then apply our
+constraint representation to analyze various actions in top hit household
+YouTube videos and real home cooking recordings. We further categorize the
+frequently appearing constraint patterns into physical, semantic, and
+multistage task groups and verify that these groups are not only necessary but
+a sufficient set for covering standard household actions. Finally, we conduct a
+preliminary experiment using textual input to explore the possibilities of
+combining verbal and visual input for recognizing the task groups. Our results
+provide promising directions for incorporating common sense in the literature
+of robot teaching.
+
+
+### ID: 2101.11316
+We study the weak convergence of $\beta$- and $\beta'$-Delaunay tessellations
+in $\mathbb{R}^{d-1}$ that were introduced in part I of this paper, as
+$\beta\to\infty$. The limiting stationary simplicial random tessellation, which
+is called the Gaussian-Delaunay tessellation, is characterized in terms of a
+space-time paraboloid hull process in $\mathbb{R}^{d-1}\times\mathbb{R}$. The
+latter object has previously appeared in the analysis of the number of shocks
+in the solution of the inviscid Burgers' equation and the description of the
+local asymptotic geometry of Gaussian random polytopes. In this paper it is
+used to define a new stationary random simplicial tessellation in
+$\mathbb{R}^{d-1}$. As for the $\beta$- and $\beta'$-Delaunay tessellation, the
+distribution of volume-power weighted typical cells in the Gaussian-Delaunay
+tessellation is explicitly identified, establishing thereby a new bridge to
+Gaussian random simplices. Also major geometric characteristics of these cells
+such as volume moments, expected angle sums and also the cell intensities of
+the Gaussian-Delaunay tessellation are investigated.
+
+
+### ID: 2104.00567
+Text-to-image synthesis (T2I) aims to generate photo-realistic images which
+are semantically consistent with the text descriptions. Existing methods are
+usually built upon conditional generative adversarial networks (GANs) and
+initialize an image from noise with sentence embedding, and then refine the
+features with fine-grained word embedding iteratively. A close inspection of
+their generated images reveals a major limitation: even though the generated
+image holistically matches the description, individual image regions or parts
+of somethings are often not recognizable or consistent with words in the
+sentence, e.g. "a white crown". To address this problem, we propose a novel
+framework Semantic-Spatial Aware GAN for synthesizing images from input text.
+Concretely, we introduce a simple and effective Semantic-Spatial Aware block,
+which (1) learns semantic-adaptive transformation conditioned on text to
+effectively fuse text features and image features, and (2) learns a semantic
+mask in a weakly-supervised way that depends on the current text-image fusion
+process in order to guide the transformation spatially. Experiments on the
+challenging COCO and CUB bird datasets demonstrate the advantage of our method
+over the recent state-of-the-art approaches, regarding both visual fidelity and
+alignment with input text description.
+
+
+### ID: 2104.10714
+A deformation of pure Yang-Mill theory by a phantom field similar to the
+Faddeev-Popov ghost is considered. In this theory an {\em Ersatz}-supersymmetry
+is identified which results in cancellation of quantum corrections up to
+two-loop order. A quadruplet built from two complex fields in the adjoint --
+the Faddeev-Popov ghost $c^a$ and the phantom $\Phi^a$, all with the wrong
+statistics -- balances four gauge fields $a_\mu^a$. At this level, the
+instanton measure and the $\beta$ function is fully determined by
+quasiclassics. In a simple $\phi^4$ theory with a phantom added I identify a
+strictly conserved {\em Ersatz}-supercurrent. In the latter theory unitarity of
+amplitudes persists despite the presence of the phantom. In deformed Yang-Mills
+it is likely (although not proven) to persist too in all amplitudes with only
+gluon external legs. It remains to be seen whether this construction is just a
+device facilitating some loop calculations or broader applications can be
+found.
+
+
+### ID: 2101.03590
+In this paper, we propose normalizing flows (NF) as a novel probability
+density function (PDF) turbulence model (NF-PDF model) for the
+Reynolds-averaged Navier-Stokes (RANS) equations. We propose to use normalizing
+flows in two different ways: firstly, as a direct model for the Reynolds stress
+tensor, and secondly as a second-moment closure model, i.e. for modeling the
+pressure-strain and dissipation tensor in the Reynolds stress transport
+equation. In classical PDF closure models, a stochastic differential equation
+has to be modeled and solved to obtain samples of turbulent quantities. The
+NF-PDF closure model allows for direct sampling from the underlying probability
+density functions of fluctuating turbulent quantities, such that
+ensemble-averaged quantities can then be computed. To illustrate this approach
+we demonstrate an application for the canonical case of homogeneous shear
+turbulence. Training data are extracted from high-fidelity direct numerical
+simulations (DNS).
+
+
+### ID: 2101.05591
+With the growing demands of consumer electronic products, the computational
+requirements are increasing exponentially. Due to the applications'
+computational needs, the computer architects are trying to pack as many cores
+as possible on a single die for accelerated execution of the application
+program codes. In a multiprocessor system-on-chip (MPSoC), striking a balance
+among the number of cores, memory subsystems, and network-on-chip parameters is
+essential to attain the desired performance. In this paper, we present
+ANDROMEDA, a RISC-V based framework that allows us to explore the different
+configurations of an MPSoC and observe the performance penalties and gains. We
+emulate the various configurations of MPSoC on the Synopsys HAPS-80D Dual FPGA
+platform. Using STREAM, matrix multiply, and N-body simulations as benchmarks,
+we demonstrate our framework's efficacy in quickly identifying the right
+parameters for efficient execution of these benchmarks.
+
+
+### ID: 2104.07902
+A Latin square has six conjugate Latin squares obtained by uniformly
+permuting its (row, column, symbol) triples. We say that a Latin square has
+conjugate symmetry if at least two of its six conjugates are equal. We
+enumerate Latin squares with conjugate symmetry and classify them according to
+several common notions of equivalence. We also do similar enumerations under
+additional hypotheses, such as assuming the Latin square is reduced, diagonal,
+idempotent or unipotent.
+  Our data corrected an error in earlier literature and suggested several
+patterns that we then found proofs for, including (1) The number of isomorphism
+classes of semisymmetric idempotent Latin squares of order $n$ equals the
+number of isomorphism classes of semisymmetric unipotent Latin squares of order
+$n+1$, and (2) Suppose $A$ and $B$ are totally symmetric Latin squares of order
+$n\not\equiv0\bmod3$. If $A$ and $B$ are paratopic then $A$ and $B$ are
+isomorphic.
