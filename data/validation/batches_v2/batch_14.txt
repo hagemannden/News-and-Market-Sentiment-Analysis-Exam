@@ -1,0 +1,402 @@
+You will rewrite 20 scientific abstracts, one by one.
+For each abstract, apply this instruction:
+
+"Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract."
+
+IMPORTANT LENGTH REQUIREMENT:
+This is a rewrite, NOT a summary. Do not shorten, condense or omit
+information. Each abstract header states the original word count and
+the allowed word-count range for your rewrite (90-110% of the
+original). Your rewrite MUST fall inside that range. If your first
+draft is too short, expand the phrasing - explain the same content in
+fuller sentences - without adding new claims, results or references.
+Keep every number, result and technical term from the original.
+
+Return the 20 rewrites in the same order, each preceded by its ID
+line exactly as given, and no other text.
+
+
+### ID: 2105.04604 (original: 234 words; your rewrite must be 210-258 words)
+Motivated by the Strong Cosmic Censorship Conjecture in the presence of
+matter, we study the Einstein equations coupled with a charged/massive scalar
+field with spherically symmetric characteristic data relaxing to a
+Reissner-Nordstr\"om event horizon. Contrary to the vacuum case, the relaxation
+rate is conjectured to be slow (non-integrable), opening the possibility that
+the matter fields and the metric coefficients blow up in amplitude at the
+Cauchy horizon, not just in energy. We show that whether this blow-up in
+amplitude occurs or not depends on a novel oscillation condition on the event
+horizon which determines whether or not a resonance is excited dynamically. If
+the oscillation condition is satisfied, then the resonance is not excited and
+we show boundedness and continuous extendibility of the matter fields and the
+metric across the Cauchy horizon. If the oscillation condition is violated,
+then by the combined effect of slow decay and the resonance being excited, we
+show that the massive uncharged scalar field blows up in amplitude. In our
+companion paper, we show that in the latter case a novel null contraction
+singularity forms at the Cauchy horizon, across which the metric is not
+continuously extendible in the usual sense. Heuristic arguments in the physics
+literature indicate that the oscillation condition should be satisfied
+generically on the event horizon. If these heuristics are true, then our result
+falsifies the $C^0$-formulation of Strong Cosmic Censorship by means of
+oscillations.
+
+### ID: 2107.07501 (original: 171 words; your rewrite must be 153-189 words)
+The current dominant paradigm for robotic manipulation involves two separate
+stages: manipulator design and control. Because the robot's morphology and how
+it can be controlled are intimately linked, joint optimization of design and
+control can significantly improve performance. Existing methods for
+co-optimization are limited and fail to explore a rich space of designs. The
+primary reason is the trade-off between the complexity of designs that is
+necessary for contact-rich tasks against the practical constraints of
+manufacturing, optimization, contact handling, etc. We overcome several of
+these challenges by building an end-to-end differentiable framework for
+contact-aware robot design. The two key components of this framework are: a
+novel deformation-based parameterization that allows for the design of
+articulated rigid robots with arbitrary, complex geometry, and a differentiable
+rigid body simulator that can handle contact-rich scenarios and computes
+analytical gradients for a full spectrum of kinematic and dynamic parameters.
+On multiple manipulation tasks, our framework outperforms existing methods that
+either only optimize for control or for design using alternate representations
+or co-optimize using gradient-free methods.
+
+### ID: 2103.15016 (original: 171 words; your rewrite must be 153-189 words)
+We use the Hyper Suprime-Cam Subaru Strategic Program S19A shape catalog to
+construct weak lensing shear-selected cluster samples. From aperture mass maps
+covering $\sim 510$~deg$^2$ created using a truncated Gaussian filter, we
+construct a catalog of 187 shear-selected clusters that correspond to mass map
+peaks with the signal-to-noise ratio larger than 4.7. Most of the
+shear-selected clusters have counterparts in optically-selected clusters, from
+which we estimate the purity of the catalog to be higher than 95\%. The sample
+can be expanded to 418 shear-selected clusters with the same signal-to-noise
+ratio cut by optimizing the shape of the filter function and by combining weak
+lensing mass maps created with several different background galaxy selections.
+We argue that dilution and obscuration effects of cluster member galaxies can
+be mitigated by using background source galaxy samples and adopting the filter
+function with its inner boundary larger than about $2'$. The large samples of
+shear-selected clusters that are selected without relying on any baryonic
+tracer are useful for detailed studies of cluster astrophysics and cosmology.
+
+### ID: 2103.05606 (original: 143 words; your rewrite must be 128-158 words)
+We present NeX, a new approach to novel view synthesis based on enhancements
+of multiplane image (MPI) that can reproduce next-level view-dependent effects
+-- in real time. Unlike traditional MPI that uses a set of simple RGB$\alpha$
+planes, our technique models view-dependent effects by instead parameterizing
+each pixel as a linear combination of basis functions learned from a neural
+network. Moreover, we propose a hybrid implicit-explicit modeling strategy that
+improves upon fine detail and produces state-of-the-art results. Our method is
+evaluated on benchmark forward-facing datasets as well as our newly-introduced
+dataset designed to test the limit of view-dependent modeling with
+significantly more challenging effects such as rainbow reflections on a CD. Our
+method achieves the best overall scores across all major metrics on these
+datasets with more than 1000$\times$ faster rendering time than the state of
+the art. For real-time demos, visit https://nex-mpi.github.io/
+
+### ID: 2104.00460 (original: 209 words; your rewrite must be 188-230 words)
+With the purpose of defending against lateral movement in today's borderless
+networks, Zero Trust Architecture (ZTA) adoption is gaining momentum. With a
+full scale ZTA implementation, it is unlikely that adversaries will be able to
+spread through the network starting from a compromised endpoint. However, the
+already authenticated and authorised session of a compromised endpoint can be
+leveraged to perform limited, though malicious, activities ultimately rendering
+the endpoints the Achilles heel of ZTA. To effectively detect such attacks,
+distributed collaborative intrusion detection systems with an attack
+scenario-based approach have been developed. Nonetheless, Advanced Persistent
+Threats (APTs) have demonstrated their ability to bypass this approach with a
+high success ratio. As a result, adversaries can pass undetected or potentially
+alter the detection logging mechanisms to achieve a stealthy presence.
+Recently, blockchain technology has demonstrated solid use cases in the cyber
+security domain. In this paper, motivated by the convergence of ZTA and
+blockchain-based intrusion detection and prevention, we examine how ZTA can be
+augmented onto endpoints. Namely, we perform a state-of-the-art review of ZTA
+models, real-world architectures with a focus on endpoints, and
+blockchain-based intrusion detection systems. We discuss the potential of
+blockchain's immutability fortifying the detection process and identify open
+challenges as well as potential solutions and future directions.
+
+### ID: 2107.04376 (original: 265 words; your rewrite must be 238-292 words)
+Complete set of modes and the Hadamard function are constructed for a scalar
+field inside and outside a sphere in (D+1)-dimensional de Sitter spacetime
+foliated by negative constant curvature spaces. We assume that the field obeys
+Robin boundary condition on the sphere. The contributions in the Hadamard
+function induced by the sphere are explicitly separated and the vacuum
+expectation values (VEVs) of the field squared and energy-momentum tensor are
+investigated for the hyperbolic vacuum. In the flat spacetime limit the latter
+is reduced to the conformal vacuum in the Milne universe and is different from
+the maximally symmetric Bunch-Davies vacuum state. The vacuum energy-momentum
+tensor has a nonzero off-diagonal component that describes the energy flux in
+the radial direction. The latter is a purely sphere-induced effect and is
+absent in the boundary-free geometry. Depending on the constant in Robin
+boundary condition and also on the radial coordinate, the energy flux can be
+directed either from the sphere or towards the sphere. At early stages of the
+cosmological expansion the effects of the spacetime curvature on the
+sphere-induced VEVs are weak and the leading terms in the corresponding
+expansions coincide with those for a sphere in the Milne universe. The
+influence of the gravitational field is essential at late stages of the
+expansion. Depending on the field mass and the curvature coupling parameter,
+the decay of the sphere-induced VEVs, as functions of the time coordinate, is
+monotonic or damping oscillatory. At large distances from the sphere the
+fall-off of the sphere-induced VEVs, as functions of the geodesic distance, is
+exponential for both massless and massive fields.
+
+### ID: 2105.13551 (original: 123 words; your rewrite must be 110-136 words)
+We propose a new sensing method based on the measurement of the second-order
+autocorrelation of the output of micro- and nanolasers with intensity feedback.
+The sensing function is implemented through the feedback-induced threshold
+shift, whose photon statistics is controlled by the feedback level in a
+characteristic way for different laser sizes. The specific response offers
+performances which can be adapted to different kinds of sensors. We propose the
+implementation of two schemes capable of providing a quantitative sensing
+signal and covering a broad range of feedback levels: one is utilizing the
+evolution of g$^{(2)}$(0), the other one is the ratio between central and side
+peaks in g$^{(2)}(\tau)$. Laser-threshold-based sensing could, thanks to its
+potential sensitivity, gain relevance in biomolecular diagnostics and security
+monitoring.
+
+### ID: 2101.01183 (original: 249 words; your rewrite must be 224-274 words)
+The period versus mass diagrams (i.e., rotational sequences) of open clusters
+provide crucial constraints for angular momentum evolution studies. However,
+their memberships are often heavily contaminated by field stars, which could
+potentially bias the interpretations. In this paper, we use data from Gaia DR2
+to re-assess the memberships of seven open clusters with ground- and
+space-based rotational data, and present an updated view of stellar rotation as
+a function of mass and age. We use the Gaia astrometry to identify the cluster
+members in phase-space, and the photometry to derive revised ages and place the
+stars on a consistent mass scale. Applying our membership analysis to the
+rotational sequences reveals that: 1) the contamination in clusters observed
+from the ground can reach up to $\sim 35\%$; 2) the overall fraction of
+rotational outliers decreases substantially when the field contaminants are
+removed, but some outliers persist; 3) there is a sharp upper edge in the
+rotation periods at young ages; 4) at young ages, stars in the 1.0-0.6 Msun
+range inhabit a global maximum of rotation periods, potentially providing an
+optimal window for habitable planets. Additionally, we see clear evidence for a
+strongly mass-dependent spin-down process. In the regime where rapid rotators
+are leaving the saturated domain, the rotational distributions broaden (in
+contradiction with popular models), which we interpret as evidence that the
+torque must be lower for rapid rotators than for intermediate ones. The cleaned
+rotational sequences from ground-based observations can be as constraining as
+those obtained from space.
+
+### ID: 2105.10322 (original: 285 words; your rewrite must be 256-314 words)
+For the first time a dedicated investigation of the target size of a
+nanodosimeter device has been carried out in order to investigate to what
+extent measured ionisation cluster size distributions can serve as benchmark
+data for modelling approaches, with particular focus on the target size in
+terms of liquid H2O. To this end, measurements with alpha particles from a
+241Am source were carried out using three different target gases, H2O, C3H8 and
+C4H8O. For each of the three target gases, three different drift-time windows
+were applied to realise three different target sizes. A method has been
+developed to determine the dimensions of the simulated nanometric target volume
+in liquid H2O for cylindrical and spherical shape, as often used in approaches
+to model radiation effects to DNA. Simulations with nanometric targets of
+dimensions determined with this method agree very well with the corresponding
+measurements. Scaling of the spatial distribution of the extraction efficiency
+for different target gases and drift-time windows, which corresponds to the
+nanodosimeter's target volume, in terms of liquid H2O using
+($\rho\lambda_{ion}$)-ratios has also been investigated and proved to yield an
+estimate of the target volume in liquid H2O. Thus, it can be concluded that
+ionisation cluster size distributions measured with a nanodosimeter device are
+suited as benchmark data for approaches that model radiation induced damage to
+DNA in nanometric volumes of liquid H2O in simple geometries such as cylinders
+or spheres, provided that the nanodosimeter's target volume is characterised
+accordingly. By proper selection of drift-time window length as well as target
+gas and density a wide range of target volume dimensions in terms of liquid H2O
+can be realised with the PTB Ion Counter nanodosimeter according to specific
+requirements of modelling approaches.
+
+### ID: 2102.04911 (original: 125 words; your rewrite must be 112-138 words)
+Analyzing and interpreting the exact behavior of new delay-based congestion
+control protocols with complex non-linear control loops is exceptionally
+difficult in highly variable networks such as cellular networks. This paper
+proposes a Model-Driven Interpretability (MDI) congestion control framework,
+which derives a model version of a delay-based protocol by simplifying a
+congestion control protocol's response into a guided random walk over a
+two-dimensional Markov model. We demonstrate the case for the MDI framework by
+using MDI to analyze and interpret the behavior of two delay-based protocols
+over cellular channels: Verus and Copa. Our results show a successful
+approximation of throughput and delay characteristics of the protocols' model
+versions across variable network conditions. The learned model of a protocol
+provides key insights into an algorithm's convergence properties.
+
+### ID: 2101.06194 (original: 110 words; your rewrite must be 99-122 words)
+Establishing ohmic contact to van der Waals semiconductors such as MoS2 is
+crucial to unlocking their full potential in next-generation electronic
+devices. Encapsulation of few layer MoS2 with hBN preserves the material's
+electronic properties but makes electrical contacts more challenging. Progress
+toward high quality edge contact to encapsulated MoS2 has been recently
+reported. Here, we evaluate a contact methodology using sputtered MoRe, a Type
+II superconductor with a relatively high critical field and temperature
+commonly used to induce superconductivity in graphene. We find that the contact
+transparency is poor and that the devices do not support a measurable
+supercurrent down to 3 Kelvin, which has ramifications for future fabrication
+recipes.
+
+### ID: 2106.12321 (original: 177 words; your rewrite must be 159-195 words)
+In this work we discuss the resistance of atomic pattern algorithms for
+elliptic curve point multiplication against simple side channel analysis
+attacks using our own implementation as an example. The idea of the atomicity
+principle is to make kP implementations resistant against simple side channel
+analysis attacks. One of the assumptions, on which the atomicity principle is
+based, is the indistinguishability of register operations, i.e. two
+write-to-register operations cannot be distinguished if their old and new data
+values are the same. But before the data can be stored to a register/block,
+this register/block has to be addressed for storing the data. Different
+registers/blocks have different addresses. In praxis, this different and key
+dependent addressing can be used to reveal the key, even by running simple SCA
+attacks. The key dependent addressing of registers/blocks allows to reveal the
+key and is an inherent feature of the binary kP algorithms. This means that the
+assumption, that addressing of different registers/blocks is an
+indistinguishable operation, may no longer be applied when realizing kP
+implementations, at least not for hardware implementations.
+
+### ID: 2102.02659 (original: 244 words; your rewrite must be 219-269 words)
+Cryptocurrencies redefined how money can be stored and transferred among
+users. However, independent of the amount being sent, public blockchain-based
+cryptocurrencies suffer from high transaction waiting times and fees. These
+drawbacks hinder the wide use of cryptocurrencies by masses. To address these
+challenges, payment channel network concept is touted as the most viable
+solution to be used for micro-payments. The idea is exchanging the ownership of
+money by keeping the state of the accounts locally. The users inform the
+blockchain rarely, which decreases the load on the blockchain. Specifically,
+payment channel networks can provide transaction approvals in seconds by
+charging a nominal fee proportional to the payment amount. Such attraction on
+payment channel networks inspired many recent studies which focus on how to
+design them and allocate channels such that the transactions will be secure and
+efficient. However, as payment channel networks are emerging and reaching large
+number of users, privacy issues are becoming more relevant that raise concerns
+about exposing not only individual habits but also businesses' revenues. In
+this paper, we first propose a categorization of the existing payment networks
+formed on top of blockchain-backed cryptocurrencies. After discussing several
+emerging attacks on user/business privacy in these payment channel networks, we
+qualitatively evaluate them based on a number of privacy metrics that relate to
+our case. Based on the discussions on the strengths and weaknesses of the
+approaches, we offer possible directions for research for the future of privacy
+based payment channel networks.
+
+### ID: 2104.07382 (original: 137 words; your rewrite must be 123-151 words)
+In this paper, we study the Gibbs measures for periodic generalized
+Korteweg-de Vries equations (gKdV) with quartic or higher nonlinearities. In
+order to bypass the analytical ill-posedness of the equation in the Sobolev
+support of the Gibbs measures, we establish deterministic well-posedness of the
+gauged gKdV equations within the framework of the Fourier-Lebesgue spaces. Our
+argument relies on bilinear and trilinear Strichartz estimates adapted to the
+Fourier-Lebesgue setting. Then, following Bourgain's invariant measure
+argument, we construct almost sure global-in-time dynamics and show invariance
+of the Gibbs measures for the gauged equations. These results can be brought
+back to the ungauged side by inverting the gauge transformation and exploiting
+the invariance of the Gibbs measures under spatial translations. We thus
+complete the program initiated by Bourgain (1994) on the invariance of the
+Gibbs measures for periodic gKdV equations.
+
+### ID: 2105.15085 (original: 102 words; your rewrite must be 91-113 words)
+The Mordell--Lang conjecture for abelian varieties states that the
+intersection of an algebraic subvariety $X$ with a subgroup of finite rank is
+contained in a finite union of cosets contained in $X$. In this article, we
+prove a uniform version of this conjecture, meaning that that the number of
+cosets necessary does not depend on the ambient abelian variety. To achieve
+this, we prove a general gap principle on algebraic points that extends the gap
+principle for curves embedded into their Jacobians, previously obtained by
+Dimitrov--Gao--Habegger and K\"{u}hne. Our new gap principle also implies the
+full uniform Bogomolov conjecture in abelian varieties.
+
+### ID: 2107.09423 (original: 207 words; your rewrite must be 186-228 words)
+A value of a CSP instance is typically defined as a fraction of constraints
+that can be simultaneously met. We propose an alternative definition of a value
+of an instance and show that, for purely combinatorial reasons, a value of an
+unsolvable instance is bounded away from one; we call this fact a gap theorem.
+  We show that the gap theorem implies NP-hardness of a gap version of the
+Layered Label Cover Problem. The same result can be derived from the PCP
+Theorem, but a full, self-contained proof of our reduction is quite short and
+the result can still provide PCP-free NP-hardness proofs for numerous problems.
+The simplicity of our reasoning also suggests that weaker versions of
+Unique-Games-type conjectures, e.g., the d-to-1 conjecture, might be accessible
+and serve as an intermediate step for proving these conjectures in their full
+strength.
+  As the second, main application we provide a sufficient condition under which
+a fixed template Promise Constraint Satisfaction Problem (PCSP) reduces to
+another PCSP. The correctness of the reduction hinges on the gap theorem, but
+the reduction itself is very simple. As a consequence, we obtain that every CSP
+can be canonically reduced to most of the known NP-hard PCSPs, such as the
+approximate hypergraph coloring problem.
+
+### ID: 2106.10830 (original: 175 words; your rewrite must be 157-193 words)
+This paper deals with classical solutions to the parabolic-parabolic system
+\begin{align*} \begin{cases}
+  u_t=\Delta (\gamma (v) u )
+  &\mathrm{in}\ \Omega\times(0,\infty), \\[1mm]
+  v_t=\Delta v - v + u
+  &\mathrm{in}\ \Omega\times(0,\infty), \\[1mm] \displaystyle \frac{\partial
+u}{\partial \nu} = \frac{\partial v}{\partial \nu} = 0
+  &\mathrm{on}\ \partial\Omega \times (0,\infty), \\[1mm]
+  u(\cdot,0)=u_0, \ v(\cdot,0)=v_0 &\mathrm{in}\ \Omega, \end{cases}
+\end{align*} where $\Omega$ is a smooth bounded domain in $\mathbf{R}^n$($n
+\geq 3$), $\gamma (v)=v^{-k}$ ($k>0$) and the initial data $(u_0,v_0)$ is
+positive and regular. This system has striking features similar to those of the
+logarithmic Keller--Segel system. It is established that classical solutions of
+the system exist globally in time and remain uniformly bounded in time if $k
+\in (0,n/(n-2))$, independently the magnitude of mass. This constant $n/(n-2)$
+is conjectured as the optimal range guaranteeing global existence and
+boundedness in the corresponding logarithmic Keller--Segel system. We will
+derive sufficient estimates for solutions through some single evolution
+equation that some auxiliary function satisfies. The cornerstone of the
+analysis is the refined comparison estimate for solutions, which enables us to
+control the nonlinearity of the auxiliary equation.
+
+### ID: 2103.05725 (original: 211 words; your rewrite must be 189-233 words)
+What topological spaces can be partitioned into copies of the Cantor space
+$2^\omega$? An obvious necessary condition is that a space can be partitioned
+into copies of $2^\omega$ only if it can be covered with copies of $2^\omega$.
+We prove three theorems concerning when this necessary condition is also
+sufficient.
+  If $X$ is a metrizable space and $|X| \leq \mathfrak{c}^{+\omega}$ (the least
+limit cardinal $>\!\mathfrak{c}$), then $X$ can be partitioned into copies of
+$2^\omega$ if and only if $X$ can be covered with copies of $2^\omega$. To show
+this cardinality bound is sharp, we construct a metrizable space of size
+$\mathfrak{c}^{+(\omega+1)}$ that can be covered with copies of $2^\omega$, but
+not partitioned into copies of $2^\omega$.
+  Similarly, if $X$ is first countable and $|X| \leq \mathfrak{c}$, then $X$
+can be partitioned into copies of $2^\omega$ if and only if $X$ can be covered
+with copies of $2^\omega$. On the other hand, there is a first countable space
+of size $\mathfrak{c}^+$ that can be covered with copies of $2^\omega$, but not
+partitioned into copies of $2^\omega$.
+  Finally, we show that a completely metrizable space can be partitioned into
+copies of $2^\omega$ if and only if it can be covered with copies of $2^\omega$
+if and only if it has no isolated points.
+
+### ID: 2105.13624 (original: 250 words; your rewrite must be 225-275 words)
+Structured jets are recently invoked to explain the complex emission of gamma
+ray bursts, such as GW 170817. Based on the accretion simulations, the jets are
+expected to have a structure that is more complex than a simple top-hat. Also,
+the structure of launching regions of blazar jets should influence their large
+scale evolution. This is recently revealed by the interactions of jet
+components in TXS 0506+056, where the jet is observed at a viewing angle close
+to zero. Observational studies have also shown an anti-correlation between the
+jet variability, measured e.g. by its minimum variability time scale, and the
+Lorentz factor, that spans several orders of magnitude and covers both blazars
+and GRBs samples. Motivated by those observational properties of black hole
+sources, we investigate the accretion inflow and outflow properties, by means
+of numerical GR MHD simulations. We perform axisymmetric calculations of the
+structure and evolution of central engine, composed of magnetized torus around
+Kerr black hole that is launching a non-uniform jet. We probe the jet
+energetics at different points along the line of sight, and we measure the jet
+time variability as localized in these specific regions. We quantify our
+results by computing the minimum variability timescales and power density
+spectra. We reproduce the MTS-$\Gamma$ correlation and we attribute it to the
+black hole spin as the main driving parameter of the engine. We also find that
+the PDS slope is not strongly affected by the black hole spin, while it differs
+for various viewing angles.
+
+### ID: 2107.11975 (original: 157 words; your rewrite must be 141-173 words)
+Few-shot learning aims to train a classifier that can generalize well when
+just a small number of labeled examples per class are given. We introduce a
+transductive maximum margin classifier for few-shot learning (FS-TMMC). The
+basic idea of the classical maximum margin classifier is to solve an optimal
+prediction function so that the training data can be correctly classified by
+the resulting classifer with the largest geometric margin. In few-shot
+learning, it is challenging to find such classifiers with good generalization
+ability due to the insufficiency of training data in the support set. FS-TMMC
+leverages the unlabeled query examples to adjust the separating hyperplane of
+the maximum margin classifier such that the prediction function is optimal on
+both the support and query sets. Furthermore, we use an efficient and effective
+quasi-Newton algorithm, the L-BFGS method for optimization. Experimental
+results on three standard few-shot learning benchmarks including miniImagenet,
+tieredImagenet and CUB show that our method achieves state-of-the-art
+performance.

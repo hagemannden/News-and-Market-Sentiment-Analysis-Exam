@@ -1,0 +1,344 @@
+You will rewrite 20 scientific abstracts, one by one.
+For each abstract, apply this instruction:
+
+"Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract."
+
+IMPORTANT LENGTH REQUIREMENT:
+This is a rewrite, NOT a summary. Do not shorten, condense or omit
+information. Each abstract header states the original word count and
+the allowed word-count range for your rewrite (90-110% of the
+original). Your rewrite MUST fall inside that range. If your first
+draft is too short, expand the phrasing - explain the same content in
+fuller sentences - without adding new claims, results or references.
+Keep every number, result and technical term from the original.
+
+Return the 20 rewrites in the same order, each preceded by its ID
+line exactly as given, and no other text.
+
+
+### ID: 2104.08306 (original: 258 words; your rewrite must be 232-284 words)
+Planets and their host stars carry a long-term memory of their origin in
+their chemical compositions. Thus, identifying planets formed in different
+environments improves our understating of planetary formation. Although
+restricted to detecting exoplanets within the solar vicinity, we might be able
+to detect planetary systems that formed in small external galaxies and later
+merged with the Milky Way. In fact, Gaia data have unequivocally shown that the
+Galaxy underwent several significant minor mergers during its first billion
+years of formation. The stellar debris of one of these mergers, Gaia-Enceladus
+(GE), is thought to have built up most of the stellar halo in the solar
+neighborhood. In this Letter, we investigate the origin of known planet-host
+stars combining data from the NASA Exoplanet Archive with Gaia EDR3 and
+large-scale spectroscopic surveys. We adopt a kinematic criterion and identify
+42 stars associated with the Milky Way's thick disk and one halo star. The only
+halo star identified, BD+20 2457, known to harbor two exoplanets, moves on a
+retrograde and highly eccentric orbit. Its chemical abundance pattern situates
+the star at the border between the thick disk, the old halo, and accreted
+populations. Given its orbital parameters and chemical properties, we suggest
+that BD+20 2457 is likely formed in the protodisk of the Galaxy, but we do not
+exclude the possibility of the star belonging to the debris of GE. Finally, we
+estimate a minimum age and mass limit for the star, which has implications for
+its planetary system and will be tested with future Transiting Exoplanet Survey
+Satellite observations.
+
+### ID: 2105.00994 (original: 210 words; your rewrite must be 189-232 words)
+Introducing meeting points to ride-pooling (RP) services has been shown to
+increase the satisfaction level of both riders and service providers.
+Passengers may choose to walk to a meeting point for a cost reduction. Drivers
+may also get matched with more riders without making additional stops. There
+are economic benefits of using ride-pooling with meeting points (RPMP) compared
+to the traditional RP services. Many RPMP models have been proposed to better
+understand their benefits. However, most prior works study RPMP either with a
+restricted set of parameters or at a small scale due to the expensive
+computation involved. In this paper, we propose STaRS+, a scalable RPMP
+framework that is based on a comprehensive integer linear programming model.
+The high scalability of STaRS+ is achieved by utilizing a heuristic
+optimization strategy along with a novel shortest-path caching scheme. We
+applied our model to the NYC metro area to evaluate the scalability of the
+framework and demonstrate the importance of city-scale simulations. Our results
+show that city-scale simulations can reveal valuable insights for city planners
+that are not always visible at smaller scales. To the best of our knowledge,
+STaRS+ is the first study on the RPMP that can solve large-scale instances on
+the order of the entire NYC metro area.
+
+### ID: 2104.07630 (original: 149 words; your rewrite must be 134-164 words)
+In most student dorms in developing countries, a large number of people live
+in single-function dorm units. The division of the dormitory is too fixed,
+resulting in the dormitory often lacking functional spaces such as
+entertainment, sports, meetings, etc. At the same time, a large number of
+people are likely to cause aggregation at a fixed time, which is not conducive
+to maintaining social distance under pandemic conditions such as COVID-19. This
+brings a lot of inconvenience to students' life studies and management staff.
+In this paper, we present a smart dormitory system named Otaku using the
+Internet of Things technology to integrate facilities related to student
+dormitory life. By splitting the dormitory into several different categories
+according to their functionality by using smart door lock design, the system
+can achieve a more effective and flexible resource allocation, which not only
+helps the school management but also benefits students.
+
+### ID: 2105.04349 (original: 121 words; your rewrite must be 108-134 words)
+Deformable templates are essential to large-scale medical image registration,
+segmentation, and population analysis. Current conventional and deep
+network-based methods for template construction use only regularized
+registration objectives and often yield templates with blurry and/or
+anatomically implausible appearance, confounding downstream biomedical
+interpretation. We reformulate deformable registration and conditional template
+estimation as an adversarial game wherein we encourage realism in the moved
+templates with a generative adversarial registration framework conditioned on
+flexible image covariates. The resulting templates exhibit significant gain in
+specificity to attributes such as age and disease, better fit underlying
+group-wise spatiotemporal trends, and achieve improved sharpness and
+centrality. These improvements enable more accurate population modeling with
+diverse covariates for standardized downstream analyses and easier anatomical
+delineation for structures of interest.
+
+### ID: 2106.02001 (original: 126 words; your rewrite must be 113-139 words)
+We study the Hall conductivity of a two-dimensional electron gas under an
+inhomogeneous magnetic field $B(x)$. First, we prove using the quantum kinetic
+theory that an odd magnetic field can lead to a purely nonlinear Hall response.
+Second, considering a real-space magnetic dipole consisting of a sign-changing
+magnetic field and based on numerical semiclassical dynamics, we unveil a
+parametric resonance involving the cyclotron ratio and a characteristic width
+of $B(x)$, which can greatly enhance the Hall response. Different from previous
+mechanisms that rely on the bulk Berry curvature dipole, here, the effect
+largely stems from boundary states associated with the real-space magnetic
+dipole. Our findings pave a new way to engineer current rectification and
+higher harmonic generation in two-dimensional materials having or not crystal
+inversion symmetry.
+
+### ID: 2104.02987 (original: 184 words; your rewrite must be 165-203 words)
+With the increasing popularity of cloud based machine learning (ML)
+techniques there comes a need for privacy and integrity guarantees for ML data.
+In addition, the significant scalability challenges faced by DRAM coupled with
+the high access-times of secondary storage represent a huge performance
+bottleneck for ML systems. While solutions exist to tackle the security aspect,
+performance remains an issue. Persistent memory (PM) is resilient to power loss
+(unlike DRAM), provides fast and fine-granular access to memory (unlike disk
+storage) and has latency and bandwidth close to DRAM (in the order of ns and
+GB/s, respectively). We present PLINIUS, a ML framework using Intel SGX
+enclaves for secure training of ML models and PM for fault tolerance
+guarantees. P LINIUS uses a novel mirroring mechanism to create and maintain
+(i) encrypted mirror copies of ML models on PM, and (ii) encrypted training
+data in byte-addressable PM, for near-instantaneous data recovery after a
+system failure. Compared to disk-based checkpointing systems,PLINIUS is 3.2x
+and 3.7x faster respectively for saving and restoring models on real PM
+hardware, achieving robust and secure ML model training in SGX enclaves.
+
+### ID: 2104.12988 (original: 182 words; your rewrite must be 163-201 words)
+In this paper, we study the topological properties of complex polynomial
+Hamiltonian differential systems of degree $n$ having an isochronous center.
+Firstly, we prove that if the critical level curve possessing an isochronous
+center contains only a single singular point, and the period $1$-form does not
+have poles with zero residue at infinity on level curves sufficiently close to
+the critical curve, then the vanishing cycle associated to this center is
+trivial in the 1-dimensional homology group of the projective closure of a
+generic level curve. Our result provides a positive answer to a question asked
+by L. Gavrilov under relatively simple conditions and can be applied to achieve
+an equivalent description of the Jacobian conjecture on $\mathbb{C}^2$.
+Secondly, we obtain a very simple but useful necessary condition for
+isochronicity of Hamiltonian systems, which is that the $(n+1)$-degree part of
+the Hamiltonian function must have a factor with multiplicity no less than
+$(n+1)/2$. Thirdly, we show a relation between Gavrilov's question and the
+conjecture proposed by X. Jarque and J. Villadelprat on the non-isochronicity
+of real Hamiltonian systems of even degree $n$.
+
+### ID: 2105.13231 (original: 101 words; your rewrite must be 90-112 words)
+We introduce AndroidEnv, an open-source platform for Reinforcement Learning
+(RL) research built on top of the Android ecosystem. AndroidEnv allows RL
+agents to interact with a wide variety of apps and services commonly used by
+humans through a universal touchscreen interface. Since agents train on a
+realistic simulation of an Android device, they have the potential to be
+deployed on real devices. In this report, we give an overview of the
+environment, highlighting the significant features it provides for research,
+and we present an empirical evaluation of some popular reinforcement learning
+agents on a set of tasks built on this platform.
+
+### ID: 2101.02232 (original: 111 words; your rewrite must be 99-123 words)
+Detecting and predicting the behavior of pedestrians is extremely crucial for
+self-driving vehicles to plan and interact with them safely. Although there
+have been several research works in this area, it is important to have fast and
+memory efficient models such that it can operate in embedded hardware in these
+autonomous machines. In this work, we propose a novel architecture using
+spatial-temporal multi-tasking to do camera based pedestrian detection and
+intention prediction. Our approach significantly reduces the latency by being
+able to detect and predict all pedestrians' intention in a single shot manner
+while also being able to attain better accuracy by sharing features with
+relevant object level information and interactions.
+
+### ID: 2107.11900 (original: 111 words; your rewrite must be 99-123 words)
+We present a method to assign, for any radius $r$ greater than about 12.44,
+one of seven colors to each point in $\mathbb{R}^3$ lying at distance $r$ from
+the origin, such that no two points at unit distance from each other are
+assigned the same color. The existence of such a construction contrasts with
+the recent demonstration that, for any positive value $\varepsilon$, if no two
+points assigned the same color lie at any distance in $[1,1+\varepsilon]$ (and
+with certain other restrictions that are also satisfied with our coloring),
+then eight colors are needed for any finite $r\ge18$, even though seven colors
+suffice in the plane when $\varepsilon \leq\frac{\sqrt{7}}{2} - 1$.
+
+### ID: 2105.04382 (original: 143 words; your rewrite must be 128-158 words)
+Microbially induced calcite precipitation (MICP) is a technology for sealing
+leakage paths to ensure the safe storage of CO$_2$ in geological formations. In
+this work we introduce a numerical simulator of MICP for field-scale studies.
+This simulator is implemented in the open porous media (OPM) framework. We
+compare the numerical results to simulations using an upgraded implementation
+of the mathematical model in the MATLAB reservoir simulation toolbox (MRST).
+Finally, we consider a 3D system consisting of two aquifers separated by
+caprock with a leakage path across the width of the reservoir. We study a
+strategy where microbial solution is injected only at the beginning of the
+treatment and subsequently either growth solution or cementation solution is
+injected for biofilm development or calcite precipitation. By applying this
+strategy, the numerical results show that the MICP technology could be used to
+seal these leakage paths.
+
+### ID: 2106.11902 (original: 200 words; your rewrite must be 180-221 words)
+With the advancement of deep neural networks and computer vision-based Human
+Activity Recognition, employment of Point-Cloud Data technologies (LiDAR,
+mmWave) has seen a lot interests due to its privacy preserving nature. Given
+the high promise of accurate PCD technologies, we develop, PALMAR, a
+multiple-inhabitant activity recognition system by employing efficient signal
+processing and novel machine learning techniques to track individual person
+towards developing an adaptive multi-inhabitant tracking and HAR system. More
+specifically, we propose (i) a voxelized feature representation-based real-time
+PCD fine-tuning method, (ii) efficient clustering (DBSCAN and BIRCH), Adaptive
+Order Hidden Markov Model based multi-person tracking and crossover ambiguity
+reduction techniques and (iii) novel adaptive deep learning-based domain
+adaptation technique to improve the accuracy of HAR in presence of data
+scarcity and diversity (device, location and population diversity). We
+experimentally evaluate our framework and systems using (i) a real-time PCD
+collected by three devices (3D LiDAR and 79 GHz mmWave) from 6 participants,
+(ii) one publicly available 3D LiDAR activity data (28 participants) and (iii)
+an embedded hardware prototype system which provided promising HAR performances
+in multi-inhabitants (96%) scenario with a 63% improvement of multi-person
+tracking than state-of-art framework without losing significant system
+performances in the edge computing device.
+
+### ID: 2106.03669 (original: 183 words; your rewrite must be 164-202 words)
+There is a growing interest in cactus cultivation because of numerous cacti
+uses from houseplants to food and medicinal applications. Various diseases
+impact the growth of cacti. To develop an automated model for the analysis of
+cactus disease and to be able to quickly treat and prevent damage to the
+cactus. The Faster R-CNN and YOLO algorithm technique were used to analyze
+cactus diseases automatically distributed into six groups: 1) anthracnose, 2)
+canker, 3) lack of care, 4) aphid, 5) rusts and 6) normal group. Based on the
+experimental results the YOLOv5 algorithm was found to be more effective at
+detecting and identifying cactus disease than the Faster R-CNN algorithm. Data
+training and testing with YOLOv5S model resulted in a precision of 89.7% and an
+accuracy (recall) of 98.5%, which is effective enough for further use in a
+number of applications in cactus cultivation. Overall the YOLOv5 algorithm had
+a test time per image of only 26 milliseconds. Therefore, the YOLOv5 algorithm
+was found to suitable for mobile applications and this model could be further
+developed into a program for analyzing cactus disease.
+
+### ID: 2106.06146 (original: 115 words; your rewrite must be 103-127 words)
+At the domain wall between two regions with the opposite Chern number, there
+should be the one-dimensional chiral states, which are called as the kink
+states. The kink states are robust for the lattice deformations. We design a
+multi-terminal device with the kink states to study the local Andreev
+reflection and the crossed Andreev reflection. The coefficient of the crossed
+Andreev reflection can reach 1 in the four-terminal device. Besides adjusting
+the phase difference between superconductors, the local Andreev reflection and
+the crossed Andreev reflection can be controlled by changing the on-site energy
+and the stagger energy in the four-terminal device. Our results give some new
+ideas to design the quantum device in the future.
+
+### ID: 2106.04399 (original: 281 words; your rewrite must be 252-310 words)
+This paper is about the problem of learning a stochastic policy for
+generating an object (like a molecular graph) from a sequence of actions, such
+that the probability of generating an object is proportional to a given
+positive reward for that object. Whereas standard return maximization tends to
+converge to a single return-maximizing sequence, there are cases where we would
+like to sample a diverse set of high-return solutions. These arise, for
+example, in black-box function optimization when few rounds are possible, each
+with large batches of queries, where the batches should be diverse, e.g., in
+the design of new molecules. One can also see this as a problem of
+approximately converting an energy function to a generative distribution. While
+MCMC methods can achieve that, they are expensive and generally only perform
+local exploration. Instead, training a generative policy amortizes the cost of
+search during training and yields to fast generation. Using insights from
+Temporal Difference learning, we propose GFlowNet, based on a view of the
+generative process as a flow network, making it possible to handle the tricky
+case where different trajectories can yield the same final state, e.g., there
+are many ways to sequentially add atoms to generate some molecular graph. We
+cast the set of trajectories as a flow and convert the flow consistency
+equations into a learning objective, akin to the casting of the Bellman
+equations into Temporal Difference methods. We prove that any global minimum of
+the proposed objectives yields a policy which samples from the desired
+distribution, and demonstrate the improved performance and diversity of
+GFlowNet on a simple domain where there are many modes to the reward function,
+and on a molecule synthesis task.
+
+### ID: 2103.08559 (original: 156 words; your rewrite must be 140-172 words)
+Grid turbulence is investigated using cross-correlation digital Particle
+Image Velocimetry (PIV) over a range of Taylor Reynolds Number (Re{\lambda})
+from 5 to 44. Instantaneous velocity is measured directly and vorticity and
+velocity gradients are obtained indirectly. Measurements are taken at various
+downstream locations from the generating grid. Probability distribution
+functions (PDFs) are calculated for the fluctuating component of the velocity,
+the spatial velocity gradients and vorticity. The PDF of the velocity
+fluctuations has a Gaussian distribution while velocity gradients and vorticity
+are found to have non-Gaussian PDF distributions. The structure of the flow is
+investigated by calculating spatial autocorrelations for all measured and
+derived data. The spatial velocity autocorrelations differ from previous
+experimental measurements of grid turbulence, most of which have been
+determined from single-point measurements. This difference is believed to be
+due to differences in the way in which the measurements are made, and
+particularly to differences in the spatial size of the experimental domain.
+
+### ID: 2107.09182 (original: 110 words; your rewrite must be 99-122 words)
+Many AutoML problems involve optimizing discrete objects under a black-box
+reward. Neural-guided search provides a flexible means of searching these
+combinatorial spaces using an autoregressive recurrent neural network. A major
+benefit of this approach is that builds up objects sequentially--this provides
+an opportunity to incorporate domain knowledge into the search by directly
+modifying the logits emitted during sampling. In this work, we formalize a
+framework for incorporating such in situ priors and constraints into
+neural-guided search, and provide sufficient conditions for enforcing
+constraints. We integrate several priors and constraints from existing works
+into this framework, propose several new ones, and demonstrate their efficacy
+in informing the task of symbolic regression.
+
+### ID: 2103.15541 (original: 150 words; your rewrite must be 135-165 words)
+Liquid-liquid phase separation (LLPS) is an emerging and universal mechanism
+for intracellular biomolecule organization, particularly, via the formation of
+membraneless organelles (MOs). Intrinsically disordered proteins (IDPs) are the
+main constituents of MOs, wherein multivalent interactions and low-complexity
+domains (LCDs) drive LLPS. Using short oligopeptide derived from LCDs as
+'stickers' and dextran backbones as 'spacers', we designed polymer-oligopeptide
+hybrids to mimic the multivalent FUS protein as represented by the
+'stickers-and-spacers' model. We demonstrated that hybrids underwent LLPS and
+self-assembled into micron-sized (mostly 1-10 micron, resembling LLPS in vitro
+and in living cells) compartments displaying liquid-like properties.
+Furthermore, the droplets formed were capable of recruiting proteins and RNAs,
+whilst providing a favorable environment for enhanced biochemical reaction,
+thereby mimicking the function of natural MOs. We envision this simple yet
+versatile model system will help elucidate the molecular interactions
+implicated in MO formation and pave ways to a new type of biomimetic materials.
+
+### ID: 2107.10301 (original: 146 words; your rewrite must be 131-161 words)
+We demonstrate that in photonic gap antennas composed of an epsilon-near-zero
+(ENZ) layer embedded within a high-index dielectric, hybrid modes emerge from
+the strong coupling between the ENZ thin film and the photonic modes of the
+dielectric antenna. These hybrid modes show giant electric field enhancements,
+large enhancements of the far-field spontaneous emission rate and a
+unidirectional radiation response. We analyze both parent and hybrid modes
+using quasinormal mode theory and find that the hybridization can be well
+understood using a coupled oscillator model. Under plane wave illumination,
+hybrid ENZ antennas can concentrate light with an electric field amplitude
+$\sim$100 times higher than that of the incident wave, which places them on par
+with the best plasmonic antennas. In addition, the far-field spontaneous
+emission rate of a dipole embedded at the antenna hotspot reaches up to
+$\sim$2300 that in free space, with nearly perfect unidirectional emission.
+
+### ID: 2105.09345 (original: 123 words; your rewrite must be 110-136 words)
+The description of interactions in strongly-correlated topological phases of
+matter remains a challenge. Here, we develop a stochastic functional approach
+for interacting topological insulators including both charge and spin channels.
+We find that the Mott transition of the Kane-Mele-Hubbard model may be
+described by the variational principle with one equation. We present different
+views of this equation from the electron Green's function, the free-energy and
+the Hellmann-Feynman theorem. The band gap remains finite at the transition and
+the Mott phase is characterized by antiferromagnetism in the $x-y$ plane. The
+interacting topological phase is described through a $\mathbb{Z}_2$ number
+related to helical edge modes. Our results then show that improving stochastic
+approaches can give further insight on the understanding of interacting phases
+of matter.

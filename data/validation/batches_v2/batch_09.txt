@@ -1,0 +1,353 @@
+You will rewrite 20 scientific abstracts, one by one.
+For each abstract, apply this instruction:
+
+"Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract."
+
+IMPORTANT LENGTH REQUIREMENT:
+This is a rewrite, NOT a summary. Do not shorten, condense or omit
+information. Each abstract header states the original word count and
+the allowed word-count range for your rewrite (90-110% of the
+original). Your rewrite MUST fall inside that range. If your first
+draft is too short, expand the phrasing - explain the same content in
+fuller sentences - without adding new claims, results or references.
+Keep every number, result and technical term from the original.
+
+Return the 20 rewrites in the same order, each preceded by its ID
+line exactly as given, and no other text.
+
+
+### ID: 2107.05594 (original: 104 words; your rewrite must be 93-115 words)
+We analyze the dynamics of one-dimensional quantum gases with strongly
+attractive contact interactions. We specify a class of initial states for which
+attractive forces effectively act as strongly repulsive ones during the time
+evolution. Our findings extend the theoretical results on the
+super-Tonks-Girardeau gas to a highly nonequilibrium dynamics. The novel
+mechanism is illustrated on the prototypical problem of the domain stability in
+a two-component Fermi gas. We also discuss nonlocal interactions and analyze
+universality of the presented results. Moreover, we use our conclusions to
+argue for the existence of metastable quantum droplets in the regime of
+strongly attractive contact and attractive dipolar interactions.
+
+### ID: 2107.14287 (original: 146 words; your rewrite must be 131-161 words)
+While single image shadow detection has been improving rapidly in recent
+years, video shadow detection remains a challenging task due to data scarcity
+and the difficulty in modelling temporal consistency. The current video shadow
+detection method achieves this goal via co-attention, which mostly exploits
+information that is temporally coherent but is not robust in detecting moving
+shadows and small shadow regions. In this paper, we propose a simple but
+powerful method to better aggregate information temporally. We use an optical
+flow based warping module to align and then combine features between frames. We
+apply this warping module across multiple deep-network layers to retrieve
+information from neighboring frames including both local details and high-level
+semantic information. We train and test our framework on the ViSha dataset.
+Experimental results show that our model outperforms the state-of-the-art video
+shadow detection method by 28%, reducing BER from 16.7 to 12.0.
+
+### ID: 2103.01668 (original: 219 words; your rewrite must be 197-241 words)
+Fractures are normally present in the underground and are, for some physical
+processes, of paramount importance. Their accurate description is fundamental
+to obtain reliable numerical outcomes useful, e.g., for energy management.
+Depending on the physical and geometrical properties of the fractures, fluid
+flow can behave differently, going from a slow Darcian regime to more
+complicated Brinkman or even Forchheimer regimes for high velocity. The main
+problem is to determine where in the fractures one regime is more adequate than
+others. In order to determine these low-speed and high-speed regions, this work
+proposes an adaptive strategy which is based on selecting the appropriate
+constitutive law linking velocity and pressure according to a threshold
+criterion on the magnitude of the fluid velocity itself. Both theoretical and
+numerical aspects are considered and investigated, showing the potentiality of
+the proposed approach. From the analytical viewpoint, we show existence of weak
+solutions to such model under reasonable hypotheses on the constitutive laws.
+To this end, we use a variational approach identifying solutions with
+minimizers of an underlying energy functional. From the numerical viewpoint, we
+propose a one-dimensional algorithm which tracks the interface between the low-
+and high-speed regions. By running numerical experiments using this algorithm,
+we illustrate some interesting behaviors of our adaptive model on a single
+fracture and small networks of intersecting fractures.
+
+### ID: 2104.00798 (original: 180 words; your rewrite must be 162-199 words)
+Scene flow depicts the dynamics of a 3D scene, which is critical for various
+applications such as autonomous driving, robot navigation, AR/VR, etc.
+Conventionally, scene flow is estimated from dense/regular RGB video frames.
+With the development of depth-sensing technologies, precise 3D measurements are
+available via point clouds which have sparked new research in 3D scene flow.
+Nevertheless, it remains challenging to extract scene flow from point clouds
+due to the sparsity and irregularity in typical point cloud sampling patterns.
+One major issue related to irregular sampling is identified as the randomness
+during point set abstraction/feature extraction -- an elementary process in
+many flow estimation scenarios. A novel Spatial Abstraction with Attention
+(SA^2) layer is accordingly proposed to alleviate the unstable abstraction
+problem. Moreover, a Temporal Abstraction with Attention (TA^2) layer is
+proposed to rectify attention in temporal domain, leading to benefits with
+motions scaled in a larger range. Extensive analysis and experiments verified
+the motivation and significant performance gains of our method, dubbed as Flow
+Estimation via Spatial-Temporal Attention (FESTA), when compared to several
+state-of-the-art benchmarks of scene flow estimation.
+
+### ID: 2105.04787 (original: 100 words; your rewrite must be 90-111 words)
+We prove that curves in a non-primitive, base point free, ample linear system
+on a K3 surface have maximal variation. The result is deduced from general
+restriction theorems applied to the tangent bundle. We also show how to use
+specialisation to spectral curves to deduce information about the variation of
+curves contained in a K3 surface more directly. The situation for primitive
+linear systems is not clear at the moment. However, the maximal variation holds
+in genus two and can, in many cases, be deduced from a recent result of van
+Geemen and Voisin confirming a conjecture due to Matsushita.
+
+### ID: 2106.05192 (original: 101 words; your rewrite must be 90-112 words)
+Lepton flavour violation (LFV) naturally occurs in many new physics models,
+specifically in those explaining the $B$ anomalies. While LFV has already been
+studied for mesonic decays, it is important to consider also baryonic decays
+mediated by the same quark transition. In this paper, we study LFV in the
+baryonic $\Lambda_b \to \Lambda \ell_1 \ell_2$ using for the first time a full
+basis of New Physics operators. We present expected bounds on the branching
+ratio in a model-independent framework and using two specific new physics
+models. Finally, we point out the interplay and orthogonality between the
+baryonic and mesonic LFV searches.
+
+### ID: 2104.12406 (original: 107 words; your rewrite must be 96-118 words)
+In this paper, we investigate nonlinear stability of planar steady Euler
+flows related to least energy solutions of the Lane-Emden equation in a smooth
+bounded domain. We prove the orbital stability of these flows in terms of both
+the $L^s$ norm of the vorticity for any $s\in(1,+\infty)$ and the energy norm.
+As a consequence, nonlinear stability is obtained when the least energy
+solution is unique, which actually holds for a large class of domains and
+exponents. The proofs are based on a new variational characterization of least
+energy solutions in terms of the vorticity, a compactness argument, and proper
+use of conserved quantities of the Euler equation.
+
+### ID: 2107.09141 (original: 251 words; your rewrite must be 225-277 words)
+We examine the distribution of radio emission from ~42,000 quasars from the
+Sloan Digital Sky Survey, as measured in the LOFAR Two-Metre Sky Survey
+(LoTSS). We present a model of the radio luminosity distribution of the quasars
+that assumes that every quasar displays a superposition of two sources of radio
+emission: active galactic nuclei (jets) and star-formation. Our two-component
+model provides an excellent match to the observed radio flux density
+distributions across a wide range of redshifts and quasar optical luminosities;
+this suggests that the jet-launching mechanism operates in all quasars but with
+different powering efficiency. The wide distribution of jet powers allows for a
+smooth transition between the 'radio-quiet' and 'radio-loud' quasar regimes,
+without need for any explicit bimodality. The best-fit model parameters
+indicate that the star-formation rate of quasar host galaxies correlates
+strongly with quasar luminosity and also increases with redshift at least out
+to z~2. For a model where star-formation rate scales as $SFR \propto
+L_{bol}^\alpha (1+z)^\beta$, we find $\alpha = 0.47 \pm 0.01$ and $\beta = 1.61
+\pm 0.05$, in agreement with far-infrared studies. Quasars contribute ~0.15 per
+cent of the cosmic star-formation rate density at z=0.5, rising to 0.4 per cent
+by z=2. The typical radio jet power is seen to increase with both increasing
+optical luminosity and black hole mass independently, but does not vary with
+redshift, suggesting intrinsic properties govern the production of the radio
+jets. We discuss the implications of these results for the triggering of quasar
+activity and the launching of jets.
+
+### ID: 2103.14521 (original: 247 words; your rewrite must be 222-272 words)
+Flickering is a universal phenomenon in accreting astronomical systems which
+still defies detailed physical understanding. It is particularly evident in
+cataclysmic variables (CVs). Attempting to define boundary conditions for
+models, the strength of the flickering is measured in several thousand light
+curves of more than 100 CVs. The flickering amplitude is parameterized by the
+FWHM of a Gaussian fit to the magnitude distribution of data points in a light
+curve. This quantity requires several corrections before a comparison between
+different sources can be made. While no correlations of the flickering strength
+with simple parameters such as component masses, orbital inclination or period
+were detected, a dependence on the absolute magnitude of the primary component
+and on the CV subtype is found. In particular, flickering in VY Scl tpye
+novalike variables is systematically stronger than in UX UMa type novalikes.
+The broadband spectrum of the flickering light source can be fit by simple
+models but shows excess in the $U$ band. When the data permitted to investigate
+the flickering strength as a function of orbital phase in eclipsing CVs, such a
+dependence was found, but it is different for different systems. Surprisingly,
+there are also indications for variations of the flickering strength with the
+superhump phase in novalike variables with permanent superhumps. In dwarf
+novae, the flickering amplitude is high during quiescence, drops quickly at an
+intermediate magnitude when the system enters into (or returns from) an
+outburst and, on average, remains constant above a given brightness threshold.
+
+### ID: 2106.08588 (original: 100 words; your rewrite must be 90-111 words)
+Kane fermions are characterized by a linear Dirac cone intersecting with a
+flat band, resembling a pseudo-spin-1 Dirac semimetal. Similar to relativistic
+Dirac fermions, Kane fermions satisfy a linear energy-momentum relation and can
+be classified as being pseudo-relativistic. Though not protected by symmetry or
+by topology, Kane fermions can emerge by suitable band engineering, for
+example, in mercury-telluride compounds. Here we study the Berry curvature of
+Kane fermions that emerges in the presence of time-reversal symmetry breaking
+weak Zeeman fields. We discuss the related anomalous transport coefficients and
+discuss the anisotropy in these responses that can be probed in experiments.
+
+### ID: 2106.16128 (original: 167 words; your rewrite must be 150-184 words)
+Face anti-spoofing approaches based on domain generalization (DG) have drawn
+growing attention due to their robustness for unseen scenarios. Previous
+methods treat each sample from multiple domains indiscriminately during the
+training process, and endeavor to extract a common feature space to improve the
+generalization. However, due to complex and biased data distribution, directly
+treating them equally will corrupt the generalization ability. To settle the
+issue, we propose a novel Dual Reweighting Domain Generalization (DRDG)
+framework which iteratively reweights the relative importance between samples
+to further improve the generalization. Concretely, Sample Reweighting Module is
+first proposed to identify samples with relatively large domain bias, and
+reduce their impact on the overall optimization. Afterwards, Feature
+Reweighting Module is introduced to focus on these samples and extract more
+domain-irrelevant features via a self-distilling mechanism. Combined with the
+domain discriminator, the iteration of the two modules promotes the extraction
+of generalized features. Extensive experiments and visualizations are presented
+to demonstrate the effectiveness and interpretability of our method against the
+state-of-the-art competitors.
+
+### ID: 2104.08641 (original: 150 words; your rewrite must be 135-165 words)
+Designing agents that are able to achieve different play-styles while
+maintaining a competitive level of play is a difficult task, especially for
+games for which the research community has not found super-human performance
+yet, like strategy games. These require the AI to deal with large action
+spaces, long-term planning and partial observability, among other well-known
+factors that make decision-making a hard problem. On top of this, achieving
+distinct play-styles using a general algorithm without reducing playing
+strength is not trivial. In this paper, we propose Portfolio Monte Carlo Tree
+Search with Progressive Unpruning for playing a turn-based strategy game
+(Tribes) and show how it can be parameterized so a quality-diversity algorithm
+(MAP-Elites) is used to achieve different play-styles while keeping a
+competitive level of play. Our results show that this algorithm is capable of
+achieving these goals even for an extensive collection of game levels beyond
+those used for training.
+
+### ID: 2105.02871 (original: 191 words; your rewrite must be 171-211 words)
+Weight systems on chord diagrams play a central role in knot theory and
+Chern-Simons theory; and more recently in stringy quantum gravity. We highlight
+that the noncommutative algebra of horizontal chord diagrams is canonically a
+star-algebra, and ask which weight systems are positive with respect to this
+structure; hence we ask: Which weight systems are quantum states, if horizontal
+chord diagrams are quantum observables? We observe that the fundamental
+gl(n)-weight systems on horizontal chord diagrams with N strands may be
+identified with the Cayley distance kernel at inverse temperature beta=ln(n) on
+the symmetric group on N elements. In contrast to related kernels like the
+Mallows kernel, the positivity of the Cayley distance kernel had remained open.
+We characterize its phases of indefinite, semi-definite and definite
+positivity, in dependence of the inverse temperature beta; and we prove that
+the Cayley distance kernel is positive (semi-)definite at beta=ln(n) for all
+n=1,2,3,... In particular, this proves that all fundamental gl(n)-weight
+systems are quantum states, and hence so are all their convex combinations. We
+close with briefly recalling how, under our "Hypothesis H", this result impacts
+on the identification of bound states of multiple M5-branes.
+
+### ID: 2103.00555 (original: 207 words; your rewrite must be 186-228 words)
+We consider the problem of service hosting where an application provider can
+dynamically rent edge computing resources and serve user requests from the edge
+to deliver a better quality of service. A key novelty of this work is that we
+allow the service to be hosted partially at the edge which enables a fraction
+of the user query to be served by the edge. We model the total cost for
+(partially) hosting a service at the edge as a combination of the latency in
+serving requests, the bandwidth consumption, and the time-varying cost for
+renting edge resources. We propose an online policy called
+$\alpha$-RetroRenting ($\alpha$-RR) which dynamically determines the fraction
+of the service to be hosted at the edge in any time-slot, based on the history
+of the request arrivals and the rent cost sequence. As our main result, we
+derive an upper bound on $\alpha$-RR's competitive ratio with respect to the
+offline optimal policy that knows the entire request arrival and rent cost
+sequence in advance. We conduct extensive numerical evaluations to compare the
+performance of $\alpha$-RR with various benchmarks for synthetic and
+trace-based request arrival and rent cost processes, and find several parameter
+regimes where $\alpha$-RR's ability to store the service partially greatly
+improves cost-efficiency.
+
+### ID: 2105.12771 (original: 115 words; your rewrite must be 103-127 words)
+An important question about black holes is to what extent a typical pure
+state differs from the ensemble average. We show that this question can be
+answered within semi-classical gravity. We focus on the quantum deviation,
+which measures the fluctuations in the expectation value of an operator in an
+ensemble of pure states. For a large class of ensembles and observables, these
+fluctuations are calculated by a correlation function in the eternal black hole
+background, which can be reliably calculated within semi-classical gravity.
+This implements the idea of [arXiv:2002.02971] that wormholes can arise from
+averages over states rather than theories. As an application, we calculate the
+size of the long-time correlation function $\langle A(t) A(0)\rangle$.
+
+### ID: 2104.05601 (original: 103 words; your rewrite must be 92-114 words)
+This paper introduces proximal path cycles, which lead to the main results in
+this paper, namely, extensions of the Mitsuishi-Yamaguchi Good Coverning
+Theorem with different forms of Tanaka good cover of an Alexandrov space
+equipped with a proximity relation as well as extension of the Jordan curve
+theorem. In this work, a {\bf path cycle} is a sequence of maps
+$h_1,\dots,h_i,\dots,h_{n-1}\mbox{mod}\ n$ in which $h_i:[0,1]\to X$ and
+$h_i(1) = h_{i+1}(0)$ provide the structure of a path-connected cycle that has
+no end path. An application of these results is also given for the persistence
+of proximal video frame shapes that appear in path cycles.
+
+### ID: 2103.08282 (original: 268 words; your rewrite must be 241-295 words)
+We report on the detection of a giant radio halo in the cluster Abell 3404 as
+well as confirmation of the radio halo observed in Abell 141 (with linear
+extents $\sim 770$ kpc and $\sim 850$ kpc, respectively). We use the Murchison
+Widefield Array (MWA) in conjunction with the Australian Square Kilometre Array
+Pathfinder (ASKAP) and the Australia Telescope Compact Array (ATCA) to
+characterise the emission and intervening radio sources from $\sim100$-$1000$
+MHz; power law models are fit to the spectral energy distributions with
+spectral indices $\alpha_{88}^{1110} = -1.66 \pm 0.07$ and $\alpha_{88}^{944} =
+-1.06 \pm 0.09$ for the radio halos in Abell 3404 and Abell 141, respectively.
+We find strong correlation between radio and X-ray surface brightness for
+Abell~3404 but little correlation for Abell~141. We note each cluster has an
+atypical morphology for a radio-halo--hosting cluster, with Abell 141 having
+been previously reported to be in a pre-merging state, and Abell 3404 is
+largely relaxed with only minor evidence for a disturbed morphology. We find
+that the radio halo power is consistent with the current radio halo sample and
+$P_\nu$-$M$ scaling relations, but note that the radio halo in Abell 3404 is an
+ultra-steep-spectrum radio halo (USSRH) and, as with other USSRHs lies slightly
+below the best-fit $P_{1.4}$-$M$ relation. We find that an updated scaling
+relation is consistent with previous results and shifting the frequency to 150
+MHz does not significantly alter the best-fit relations with a sample of 86
+radio halos. We suggest that the USSRH halo in Abell 3404 represents the faint
+class of radio halos that will be found in clusters undergoing weak mergers.
+
+### ID: 2105.14507 (original: 240 words; your rewrite must be 216-264 words)
+Quantum communication networks are emerging as a promising technology that
+could constitute a key building block in future communication networks in the
+6G era and beyond. These networks have an inherent feature of parallelism that
+allows them to boost the capacity and enhance the security of communication
+systems. Recent advances led to the deployment of small- and large-scale
+quantum communication networks with real quantum hardware. In quantum networks,
+entanglement is a key resource that allows for data transmission between
+different nodes. However, to reap the benefits of entanglement and enable
+efficient quantum communication, the number of generated entangled pairs must
+be optimized. Indeed, if the entanglement generation rates are not optimized,
+then some of these valuable resources will be discarded and lost. In this
+paper, the problem of optimizing the entanglement generation rates and their
+distribution over a quantum memory is studied. In particular, a quantum network
+in which users have heterogeneous distances and applications is considered.
+This problem is posed as a mixed integer nonlinear programming optimization
+problem whose goal is to efficiently utilize the available quantum memory by
+distributing the quantum entangled pairs in a way that maximizes the user
+satisfaction. An interior point optimization method is used to solve the
+optimization problem and extensive simulations are conducted to evaluate the
+effectiveness of the proposed system. Simulation results show the key design
+considerations for efficient quantum networks, and the effect of different
+network parameters on the network performance.
+
+### ID: 2102.05337 (original: 140 words; your rewrite must be 126-154 words)
+This paper is the continuation of the previous one \cite{Cui2021}, where we
+re-proved the area-minimization of cones over Grassmannians of $n$-planes
+$G(n,m;\mathbb{F})(\mathbb{F}=\mathbb{R},\mathbb{C},\mathbb{H})$, Cayley plane
+$\mathbb{O}P^2$ from the point view of Hermitian orthogonal projectors, and
+gave area-minimizing cones associated to oriented real Grassmannians
+$\widetilde{G}(n,m;\mathbb{R})$.
+  In this paper, we make a further step on showing that the cones, of dimension
+no less than $\mathbf{8}$, over minimal products of $G(n,m;\mathbb{F})$ are
+area-minimizing. Moreover, those cones are very similar to the classical cones
+over products of spheres, and for the critical situation -- the cones of
+dimension $\mathbf{7}$ \cite{lawlor1991sufficient}, we gain more
+area-minimizing cones by carefully computing the Jacobian
+$inf_{v}det(I-tH^{v}_{ij})$. Certain minimizing cones among them had been found
+from the perspective of $R$-spaces\cite{Ohno2021area}, or isoparametric
+theory\cite{tang2020minimizing}, and others are completely new.
+  We also prove that the cones over minimal product of
+$\widetilde{G}(n,m;\mathbb{R})$ are area-minimizing.
+
+### ID: 2105.01274 (original: 138 words; your rewrite must be 124-152 words)
+In this paper, we present an unsupervised learning approach to identify the
+user points of interest (POI) by exploiting WiFi measurements from smartphone
+application data. Due to the lack of GPS positioning accuracy in indoor,
+sheltered, and high rise building environments, we rely on widely available
+WiFi access points (AP) in contemporary urban areas to accurately identify POI
+and mobility patterns, by comparing the similarity in the WiFi measurements. We
+propose a system architecture to scan the surrounding WiFi AP, and perform
+unsupervised learning to demonstrate that it is possible to identify three
+major insights, namely the indoor POI within a building, neighbourhood
+activity, and micro-mobility of the users. Our results show that it is possible
+to identify the aforementioned insights, with the fusion of WiFi and GPS, which
+are not possible to identify by only using GPS.

@@ -1,0 +1,346 @@
+You will rewrite 20 scientific abstracts, one by one.
+For each abstract, apply this instruction:
+
+"Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract."
+
+IMPORTANT LENGTH REQUIREMENT:
+This is a rewrite, NOT a summary. Do not shorten, condense or omit
+information. Each abstract header states the original word count and
+the allowed word-count range for your rewrite (90-110% of the
+original). Your rewrite MUST fall inside that range. If your first
+draft is too short, expand the phrasing - explain the same content in
+fuller sentences - without adding new claims, results or references.
+Keep every number, result and technical term from the original.
+
+Return the 20 rewrites in the same order, each preceded by its ID
+line exactly as given, and no other text.
+
+
+### ID: 2102.12262 (original: 132 words; your rewrite must be 118-146 words)
+Mahalanobis distance between treatment group and control group covariate
+means is often adopted as a balance criterion when implementing a
+rerandomization strategy. However, this criterion may not work well for
+high-dimensional cases because it balances all orthogonalized covariates
+equally. Here, we propose leveraging principal component analysis (PCA) to
+identify proper subspaces in which Mahalanobis distance should be calculated.
+Not only can PCA effectively reduce the dimensionality for high-dimensional
+cases while capturing most of the information in the covariates, but it also
+provides computational simplicity by focusing on the top orthogonal components.
+We show that our PCA rerandomization scheme has desirable theoretical
+properties on balancing covariates and thereby on improving the estimation of
+average treatment effects. We also show that this conclusion is supported by
+numerical studies using both simulated and real examples.
+
+### ID: 2103.05046 (original: 165 words; your rewrite must be 148-182 words)
+Neural networks are being increasingly applied to control and decision-making
+for learning-enabled cyber-physical systems (LE-CPSs). They have shown
+promising performance without requiring the development of complex physical
+models; however, their adoption is significantly hindered by the concerns on
+their safety, robustness, and efficiency. In this work, we propose COCKTAIL, a
+novel design framework that automatically learns a neural network-based
+controller from multiple existing control methods (experts) that could be
+either model-based or neural network-based. In particular, COCKTAIL first
+performs reinforcement learning to learn an optimal system-level adaptive
+mixing strategy that incorporates the underlying experts with
+dynamically-assigned weights and then conducts a teacher-student distillation
+with probabilistic adversarial training and regularization to synthesize a
+student neural network controller with improved control robustness (measured by
+a safe control rate metric with respect to adversarial attacks or measurement
+noises), control energy efficiency, and verifiability (measured by the
+computation time for verification). Experiments on three non-linear systems
+demonstrate significant advantages of our approach on these properties over
+various baseline methods.
+
+### ID: 2103.14493 (original: 205 words; your rewrite must be 184-226 words)
+Neural networks training on edge terminals is essential for edge AI
+computing, which needs to be adaptive to evolving environment. Quantised models
+can efficiently run on edge devices, but existing training methods for these
+compact models are designed to run on powerful servers with abundant memory and
+energy budget. For example, quantisation-aware training (QAT) method involves
+two copies of model parameters, which is usually beyond the capacity of on-chip
+memory in edge devices. Data movement between off-chip and on-chip memory is
+energy demanding as well. The resource requirements are trivial for powerful
+servers, but critical for edge devices. To mitigate these issues, We propose
+Resource Constrained Training (RCT). RCT only keeps a quantised model
+throughout the training, so that the memory requirements for model parameters
+in training is reduced. It adjusts per-layer bitwidth dynamically in order to
+save energy when a model can learn effectively with lower precision. We carry
+out experiments with representative models and tasks in image application and
+natural language processing. Experiments show that RCT saves more than 86\%
+energy for General Matrix Multiply (GEMM) and saves more than 46\% memory for
+model parameters, with limited accuracy loss. Comparing with QAT-based method,
+RCT saves about half of energy on moving model parameters.
+
+### ID: 2106.04510 (original: 121 words; your rewrite must be 108-134 words)
+Epileptic seizure prediction has gained considerable interest in the
+computational Epilepsy research community. This paper presents a Machine
+Learning based method for epileptic seizure prediction which outperforms
+state-of-the art methods. We compute a probability for a given epoch, of being
+pre-ictal against interictal using the Random Forest classifier and introduce
+new concepts to enhance the robustness of the algorithm to false alarms. We
+assessed our method on 20 patients of the benchmark scalp EEG CHB-MIT dataset
+for a seizure prediction horizon (SPH) of 5 minutes and a seizure occurrence
+period (SOP) of 30 minutes. Our approach achieves a sensitivity of 82.07 % and
+a low false positive rate (FPR) of 0.0799 /h. We also tested our approach on
+intracranial EEG recordings.
+
+### ID: 2105.14570 (original: 164 words; your rewrite must be 147-181 words)
+A Schwarz function on an open domain $\Omega$ is a holomorphic function
+satisfying $S(\zeta)=\overline{\zeta}$ on $\Gamma$, which is part of the
+boundary of $\Omega$. Sakai in 1991 gave a complete characterization of the
+boundary of a domain admitting a Schwarz function. In fact, if $\Omega$ is
+simply connected and $\Gamma=\partial \Omega\cap D(\zeta,r)$, then $\Gamma$ has
+to be regular real analytic. This paper is an attempt to describe $\Gamma$ when
+the boundary condition is slightly relaxed. In particular, three different
+scenarios over a simply connected domain $\Omega$ are treated: when
+$f_1(\zeta)=\overline{\zeta}f_2(\zeta)$ on $\Gamma$ with $f_1,f_2$ holomorphic
+and continuous up to the boundary, when $\mathcal{U}/\mathcal{V}$ equals
+certain real analytic function on $\Gamma$ with $\mathcal{U},\mathcal{V}$
+positive and harmonic on $\Omega$ and vanishing on $\Gamma$, and when
+$S(\zeta)=\Phi(\zeta,\overline{\zeta})$ on $\Gamma$ with $\Phi$ a holomorphic
+function of two variables. It turns out that the boundary piece $\Gamma$ can
+be, respectively, anything from $C^\infty$ to merely $C^1$, regular except
+finitely many points, or regular except for a measure zero set.
+
+### ID: 2105.12093 (original: 157 words; your rewrite must be 141-173 words)
+The minimum height of vertex and edge partition trees are well-studied graph
+parameters known as, for instance, vertex and edge ranking number. While they
+are NP-hard to determine in general, linear-time algorithms exist for trees.
+Motivated by a correspondence with Dasgupta's objective for hierarchical
+clustering we consider the total rather than maximum depth of vertices as an
+alternative objective for minimization. For vertex partition trees this leads
+to a new parameter with a natural interpretation as a measure of robustness
+against vertex removal.
+  As tools for the study of this family of parameters we show that they have
+similar recursive expressions and prove a binary tree rotation lemma. The new
+parameter is related to trivially perfect graph completion and therefore
+intractable like the other three are known to be. We give polynomial-time
+algorithms for both total-depth variants on caterpillars and on trees with a
+bounded number of leaf neighbors. For general trees, we obtain a
+2-approximation algorithm.
+
+### ID: 2105.08426 (original: 194 words; your rewrite must be 174-214 words)
+The X-ray transient MAXI J1631-479 went into outburst on 2018 December 21 and
+remained active for about seven months. Owing to various constraints it was
+monitored by NICER only during the decay phase of the outburst for about four
+months. The NICER observations were primarily in the soft state with a brief
+excursion to the hard intermediate state. While the soft state spectrum was
+dominated by thermal disk emission, the hard intermediate state spectrum had
+maximum contribution from the thermal Comptonization. Almost all
+intermediate-state power spectra had a Type-C low frequency quasi-periodic
+oscillation (within 4 - 10 Hz), often accompanied by a harmonic component. The
+frequency of these oscillations increased and the fractional rms decreased with
+inner-disk temperature suggesting a geometric origin. One observation in the
+middle of the outburst during the hard intermediate state had two
+non-harmonically related peaks. While one of them was definitely a Type-C QPO,
+the identification of the other one is uncertain. The rms spectra during the
+intermediate state had a hard shape from above 1 keV. Below 1 keV the shape
+could not be constrained in most cases, while only a few observations showed a
+rise in amplitude.
+
+### ID: 2107.12440 (original: 220 words; your rewrite must be 198-243 words)
+Regarded as one of the most fundamental concepts of classical mechanics and
+thermodynamics, work has received well-grounded definitions within the quantum
+framework since the 1970s, having being successfully applied to many contexts.
+Recent developments on the concept have taken place in the emergent field of
+quantum thermodynamics, where work is frequently characterized as a stochastic
+variable. Notwithstanding this remarkable progress, it is still debatable
+whether some sensible notion of work can be posed for a strictly quantum
+instance involving a few-particle system prepared in a pure state and abandoned
+to its closed autonomous dynamics. By treating work as a quantum mechanical
+observable with a well defined classical limit, here we show that this scenario
+can be satisfactorily materialized. We prove, by explicit examples, that one
+can indeed assign eigensystems to work operators. This paves the way for
+frameworks involving quantum superposition and nonlocal steering of work. We
+also show that two-point measurement protocols can be inappropriate to describe
+work (and other two-time physical quantities), especially in the semiclassical
+regime. However subtle it may be, our quantum mechanical notion of work is
+experimentally testable and requires an updating of our intuition regarding the
+concept of two-time elements of reality. In this context, we derive a
+work-energy uncertainty relation, and we illustrate how energy conservation
+emerges as an element of physical reality.
+
+### ID: 2107.14238 (original: 128 words; your rewrite must be 115-141 words)
+We propose and in some cases prove a precise relation between 3-manifold
+invariants associated with quantum groups at roots of unity and at generic $q$.
+Both types of invariants are labeled by extra data which plays an important
+role in the proposed relation. Bridging the two sides - which until recently
+were developed independently, using very different methods - opens many new
+avenues. In one direction, it allows to study (and perhaps even to formulate)
+$q$-series invariants labeled by spin$^c$ structures in terms of non-semisimple
+invariants. In the opposite direction, it offers new insights and perspectives
+on various elements of non-semisimple TQFT's, bringing the latter into one
+unifying framework with other invariants of knots and 3-manifolds that recently
+found realization in quantum field theory and in string theory.
+
+### ID: 2106.07878 (original: 135 words; your rewrite must be 121-149 words)
+Let $G$ be a graph. For a subset $X$ of $V(G)$, the switching $\sigma$ of $G$
+is the signed graph $G^{\sigma}$ obtained from $G$ by reversing the signs of
+all edges between $X$ and $V(G)\setminus X$. Let $A(G^{\sigma})$ be the
+adjacency matrix of $G^{\sigma}$. An eigenvalue of $A(G^{\sigma})$ is called a
+main eigenvalue if it has an eigenvector the sum of whose entries is not equal
+to zero. Let $S_{n,k}$ be the graph obtained from the complete graph $K_{n-r}$
+by attaching $r$ pendent edges at some vertex of $K_{n-r}$. In this paper we
+prove that there exists a switching $\sigma$ such that all eigenvalues of
+$G^{\sigma}$ are main when $G$ is a complete multipartite graph, or $G$ is a
+harmonic tree, or $G$ is $S_{n,k}$. These results partly confirm a conjecture
+of Akbari et al.
+
+### ID: 2106.14118 (original: 144 words; your rewrite must be 129-159 words)
+State of the art architectures for untrimmed video Temporal Action
+Localization (TAL) have only considered RGB and Flow modalities, leaving the
+information-rich audio modality totally unexploited. Audio fusion has been
+explored for the related but arguably easier problem of trimmed (clip-level)
+action recognition. However, TAL poses a unique set of challenges. In this
+paper, we propose simple but effective fusion-based approaches for TAL. To the
+best of our knowledge, our work is the first to jointly consider audio and
+video modalities for supervised TAL. We experimentally show that our schemes
+consistently improve performance for state of the art video-only TAL
+approaches. Specifically, they help achieve new state of the art performance on
+large-scale benchmark datasets - ActivityNet-1.3 (54.34<EMAIL_ADDRESS>and THUMOS14
+(57.18 mAP@0.5). Our experiments include ablations involving multiple fusion
+schemes, modality combinations and TAL architectures. Our code, models and
+associated data are available at https://github.com/skelemoa/tal-hmo.
+
+### ID: 2103.03921 (original: 151 words; your rewrite must be 135-167 words)
+Lithium metal batteries are seen as a critical piece towards electrifying
+aviation. During charging, plating of lithium metal, a critical failure
+mechanism, has been studied and mitigation strategies have been proposed. For
+electric aircraft, high discharge power requirements necessitate stripping of
+lithium metal in an uniform way and recent studies have identified the
+evolution of surface voids and pits as a potential failure mechanism. In this
+work, using density functional theory calculations and thermodynamic analysis,
+we investigate the discharge process on lithium metal surfaces. In particular,
+we calculate the tendency for vacancy congregation on lithium metal surfaces,
+which constitutes the first step in the formation of voids and pits. We find
+that among the low Miller index surfaces, the (111) surface is the least likely
+to exhibit pitting issues. Our analysis suggests that faceting control during
+electrodeposition could be a key pathway towards simultaneously enabling both
+fast charge and fast discharge.
+
+### ID: 2101.09892 (original: 147 words; your rewrite must be 132-162 words)
+Although zero-shot learning (ZSL) has an inferential capability of
+recognizing new classes that have never been seen before, it always faces two
+fundamental challenges of the cross modality and crossdomain challenges. In
+order to alleviate these problems, we develop a generative network-based ZSL
+approach equipped with the proposed Cross Knowledge Learning (CKL) scheme and
+Taxonomy Regularization (TR). In our approach, the semantic features are taken
+as inputs, and the output is the synthesized visual features generated from the
+corresponding semantic features. CKL enables more relevant semantic features to
+be trained for semantic-to-visual feature embedding in ZSL, while Taxonomy
+Regularization (TR) significantly improves the intersections with unseen images
+with more generalized visual features generated from generative network.
+Extensive experiments on several benchmark datasets (i.e., AwA1, AwA2, CUB, NAB
+and aPY) show that our approach is superior to these state-of-the-art methods
+in terms of ZSL image classification and retrieval.
+
+### ID: 2107.07259 (original: 117 words; your rewrite must be 105-129 words)
+We present a single-image data-driven method to automatically relight images
+with full-body humans in them. Our framework is based on a realistic scene
+decomposition leveraging precomputed radiance transfer (PRT) and spherical
+harmonics (SH) lighting. In contrast to previous work, we lift the assumptions
+on Lambertian materials and explicitly model diffuse and specular reflectance
+in our data. Moreover, we introduce an additional light-dependent residual term
+that accounts for errors in the PRT-based image reconstruction. We propose a
+new deep learning architecture, tailored to the decomposition performed in PRT,
+that is trained using a combination of L1, logarithmic, and rendering losses.
+Our model outperforms the state of the art for full-body human relighting both
+with synthetic images and photographs.
+
+### ID: 2104.12385 (original: 101 words; your rewrite must be 90-112 words)
+We present Syft 0.5, a general-purpose framework that combines a core group
+of privacy-enhancing technologies that facilitate a universal set of structured
+transparency systems. This framework is demonstrated through the design and
+implementation of a novel privacy-preserving inference information flow where
+we pass homomorphically encrypted activation signals through a split neural
+network for inference. We show that splitting the model further up the
+computation chain significantly reduces the computation time of inference and
+the payload size of activation signals at the cost of model secrecy. We
+evaluate our proposed flow with respect to its provision of the core structural
+transparency principles.
+
+### ID: 2107.04975 (original: 166 words; your rewrite must be 149-183 words)
+We present a rotation curve (RC) of the inner Galaxy of the 1st quadrant at
+$10\deg \le l \le 50\deg ~ (R=1.3-6.2~{\rm kpc})$ with the highest spatial (2
+pc) and velocity (1.3 km/s) resolutions. We used the ${^{12}}$CO(J=1-0)-line
+survey data observed with the Nobeyama 45-m telescope at an effective angular
+resolution of $20"$ (originally $15")$, and applied the tangent-velocity method
+to the longitude-velocity diagrams by employing the Gaussian deconvolution of
+the individual CO-line profiles. A number of RC bumps, or local variation of
+rotation velocity, with velocity amplitudes $\pm \sim 9$ km/s and radial scale
+length $\sim 0.5-1$ kpc are superposed on the mean rotation velocity. The
+prominent velocity bump and corresponding density variation around $R\sim 4$
+kpc in the tangential direction of the Scutum arm (4-kpc molecular arm) is
+naturally explained by an ordinary galactic shock wave in a spiral arm with
+small pitch angle, not necessarily requiring a bar-induced strong shock. Tables
+of RC are available at the PASJ supplementary data site and
+http://www.ioa.s.u-tokyo.ac.jp/~sofue/h-rot.htm.
+
+### ID: 2106.15846 (original: 216 words; your rewrite must be 194-238 words)
+To provide consistent emotional interaction with users, dialog systems should
+be capable to automatically select appropriate emotions for responses like
+humans. However, most existing works focus on rendering specified emotions in
+responses or empathetically respond to the emotion of users, yet the individual
+difference in emotion expression is overlooked. This may lead to inconsistent
+emotional expressions and disinterest users. To tackle this issue, we propose
+to equip the dialog system with personality and enable it to automatically
+select emotions in responses by simulating the emotion transition of humans in
+conversation. In detail, the emotion of the dialog system is transitioned from
+its preceding emotion in context. The transition is triggered by the preceding
+dialog context and affected by the specified personality trait. To achieve
+this, we first model the emotion transition in the dialog system as the
+variation between the preceding emotion and the response emotion in the
+Valence-Arousal-Dominance (VAD) emotion space. Then, we design neural networks
+to encode the preceding dialog context and the specified personality traits to
+compose the variation. Finally, the emotion for response is selected from the
+sum of the preceding emotion and the variation. We construct a dialog dataset
+with emotion and personality labels and conduct emotion prediction tasks for
+evaluation. Experimental results validate the effectiveness of the
+personality-affected emotion transition.
+
+### ID: 2106.05895 (original: 181 words; your rewrite must be 162-200 words)
+We present a new higher-order accurate finite difference explicit jump
+Immersed Interface Method (HEJIIM) for solving two-dimensional elliptic
+problems with singular source and discontinuous coefficients in the irregular
+region on a compact Cartesian mesh. We propose a new strategy for discretizing
+the solution at irregular points on a nine point compact stencil such that the
+higher-order compactness is maintained throughout the whole computational
+domain. The scheme is employed to solve four problems embedded with circular
+and star shaped interfaces in a rectangular region having analytical solutions
+and varied discontinuities across the interface in source and the coefficient
+terms. We also simulate a plethora of fluid flow problems past bluff bodies in
+complex flow situations, which are governed by the Navier-Stokes equations;
+they include problems involving multiple bodies immersed in the flow as well.
+In the process, we show the superiority of the proposed strategy over the EJIIM
+and other existing IIM methods by establishing the rate of convergence and grid
+independence of the computed solutions. In all the cases our computed results
+extremely close to the available numerical and experimental results.
+
+### ID: 2103.12254 (original: 137 words; your rewrite must be 123-151 words)
+Since the first experimental observation of optical Airy beams, various
+applications ranging from particle and cell micromanipulation to laser
+micromachining have exploited their non-diffracting and accelerating
+properties. The later discovery that Airy beams can self-heal after being
+blocked by an obstacle further proved their robustness to propagate under
+scattering and disordered environment. Here, we report the generation of Airy
+beams on an integrated silicon photonic chip and demonstrate that the on-chip
+1D Airy beams preserve the same properties as the 2D beams. The 1D meta-optics
+used to create the Airy beam has the size of only 3 by 16 microns, at least
+three orders of magnitude smaller than the conventional optic. The on-chip
+self-healing beams demonstrated here could potentially enable diffraction-free
+light routing for on-chip optical networks and high-precision micromanipulation
+of bio-molecules on an integrated photonic chip.
+
+### ID: 2107.14151 (original: 121 words; your rewrite must be 108-134 words)
+We introduce a new class of non-linear function-on-function regression models
+for functional data using neural networks. We propose a framework using a
+hidden layer consisting of continuous neurons, called a continuous hidden
+layer, for functional response modeling and give two model fitting strategies,
+Functional Direct Neural Network (FDNN) and Functional Basis Neural Network
+(FBNN). Both are designed explicitly to exploit the structure inherent in
+functional data and capture the complex relations existing between the
+functional predictors and the functional response. We fit these models by
+deriving functional gradients and implement regularization techniques for more
+parsimonious results. We demonstrate the power and flexibility of our proposed
+method in handling complex functional models through extensive simulation
+studies as well as real data examples.

@@ -1,0 +1,381 @@
+You will rewrite 20 scientific abstracts, one by one.
+For each abstract, apply this instruction:
+
+"Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract."
+
+IMPORTANT LENGTH REQUIREMENT:
+This is a rewrite, NOT a summary. Do not shorten, condense or omit
+information. Each abstract header states the original word count and
+the allowed word-count range for your rewrite (90-110% of the
+original). Your rewrite MUST fall inside that range. If your first
+draft is too short, expand the phrasing - explain the same content in
+fuller sentences - without adding new claims, results or references.
+Keep every number, result and technical term from the original.
+
+Return the 20 rewrites in the same order, each preceded by its ID
+line exactly as given, and no other text.
+
+
+### ID: 2107.12770 (original: 198 words; your rewrite must be 178-218 words)
+Setting sale prices correctly is of great importance for firms, and the study
+and forecast of prices time series is therefore a relevant topic not only from
+a data science perspective but also from an economic and applicative one. In
+this paper we examine different techniques to forecast sale prices applied by
+an Italian food wholesaler, as a step towards the automation of pricing tasks
+usually taken care by human workforce. We consider ARIMA models and compare
+them to Prophet, a scalable forecasting tool by Facebook based on a generalized
+additive model, and to deep learning models exploiting Long Short--Term Memory
+(LSTM) and Convolutional Neural Networks (CNNs). ARIMA models are frequently
+used in econometric analyses, providing a good benchmark for the problem under
+study. Our results indicate that ARIMA models and LSTM neural networks perform
+similarly for the forecasting task under consideration, while the combination
+of CNNs and LSTMs attains the best overall accuracy, but requires more time to
+be tuned. On the contrary, Prophet is quick and easy to use, but considerably
+less accurate.t overall accuracy, but requires more time to be tuned. On the
+contrary, Prophet is quick and easy to use, but considerably less accurate.
+
+### ID: 2104.11392 (original: 194 words; your rewrite must be 174-214 words)
+To compute the spatially distributed dielectric constant from the
+backscattering data, we study a coefficient inverse problem for a 1D hyperbolic
+equation. To solve the inverse problem, we establish a new version of Carleman
+estimate and then employ this estimate to construct a cost functional which is
+strictly convex on a convex bounded set with an arbitrary diameter in a Hilbert
+space. The strict convexity property is rigorously proved. This result is
+called the convexification theorem and is considered as the central analytical
+result of this paper. Minimizing this convex functional by the gradient descent
+method, we obtain the desired numerical solution to the coefficient inverse
+problems. We prove that the gradient descent method generates a sequence
+converging to the minimizer and we also establish a theorem confirming that the
+minimizer converges to the true solution as the noise in the measured data and
+the regularization parameter tend to zero. Unlike the methods that are based on
+optimization, our convexification method converges globally in the sense that
+it delivers a good approximation of the exact solution without requiring any
+initial guess. Results of numerical studies of both computationally simulated
+and experimental data are presented.
+
+### ID: 2102.03892 (original: 156 words; your rewrite must be 140-172 words)
+Variable screening methods have been shown to be effective in dimension
+reduction under the ultra-high dimensional setting. Most existing screening
+methods are designed to rank the predictors according to their individual
+contributions to the response. As a result, variables that are marginally
+independent but jointly dependent with the response could be missed. In this
+work, we propose a new framework for variable screening, Random Subspace
+Ensemble (RaSE), which works by evaluating the quality of random subspaces that
+may cover multiple predictors. This new screening framework can be naturally
+combined with any subspace evaluation criterion, which leads to an array of
+screening methods. The framework is capable to identify signals with no
+marginal effect or with high-order interaction effects. It is shown to enjoy
+the sure screening property and rank consistency. We also develop an iterative
+version of RaSE screening with theoretical support. Extensive simulation
+studies and real-data analysis show the effectiveness of the new screening
+framework.
+
+### ID: 2102.10429 (original: 161 words; your rewrite must be 144-178 words)
+We introduce a stochastic version of Taylor's expansion and Mean Value
+Theorem, originally proved by Aliprantis and Border (1999), and extend them to
+a multivariate case. For a univariate case, the theorem asserts that "suppose a
+real-valued function $f$ has a continuous derivative $f'$ on a closed interval
+$I$ and $X$ is a random variable on a probability space $(\Omega, \mathcal{F},
+P)$. Fix $a \in I$, there exists a \textit{random variable} $\xi$ such that
+$\xi(\omega) \in I$ for every $\omega \in \Omega$ and $f(X(\omega)) = f(a) +
+f'(\xi(\omega))(X(\omega) - a)$." The proof is not trivial. By applying these
+results in statistics, one may simplify some details in the proofs of the Delta
+method or the asymptotic properties for a maximum likelihood estimator. In
+particular, when mentioning "there exists $\theta ^ *$ between $\hat{\theta}$
+(a maximum likelihood estimator) and $\theta_0$ (the true value)", a stochastic
+version of Mean Value Theorem guarantees $\theta ^ *$ is a random variable (or
+a random vector).
+
+### ID: 2101.01161 (original: 167 words; your rewrite must be 150-184 words)
+"Necks" are features of lipid membranes characterized by an uniquley large
+curvature, functioning as bridges between different compartments. These
+features are ubiquitous in the life-cycle of the cell and instrumental in
+processes such as division, extracellular vesicles uptake and cargo transport
+between organelles, but also in life-threatening conditions, as in the
+endocytosis of viruses and phages. Yet, the very existence of lipid necks
+challenges our understanding of membranes biophysics: their curvature, often
+orders of magnitude larger than elsewhere, is energetically prohibitive, even
+with the arsenal of molecular machineries and signalling pathways that cells
+have at their disposal. Using a geometric triality, namely a correspondence
+between three different classes of geometric objects, here we demonstrate that
+lipid necks are in fact metastable, thus can exist for finite, but potentially
+long times even in the absence of stabilizing mechanisms. This framework allows
+us to explicitly calculate the forces a corpuscle must overcome in order to
+penetrate cellular membranes, thus paving the way for a predictive theory of
+endo/exo-cytic processes.
+
+### ID: 2106.13392 (original: 170 words; your rewrite must be 153-188 words)
+Slow light in topological valley photonic crystal structures offers new
+possibilities to enhance light-matter interaction. We report a topological
+cavity based on slow light topological edge mode for broadband Purcell
+enhancement. The topological edge modes with large group indices over 100 can
+be realized with a bearded interface between two topologically distinct valley
+photonic crystals, featuring the greatly enhanced Purcell factor because of the
+increased local density of states. In the slow light regime, the topological
+cavity supports much more cavity modes with higher quality factor than that in
+the fast light regime, which is both demonstrated theoretically and
+experimentally. We demonstrate the cavity enables the broadband Purcell
+enhancement together with substantial Purcell factor, benefiting from dense
+cavity modes with high quality factor in a wide spectral range. It has great
+benefit to the realization of high-efficiency quantum-dot-based single-photon
+sources and entangled-photon sources with less restriction on spectral match.
+Such topological cavity could serve as a significant building block toward the
+development of photonic integrated circuits with embedded quantum emitters.
+
+### ID: 2104.00408 (original: 292 words; your rewrite must be 262-322 words)
+In this paper, we will study the existence of finite time singularity to
+harmonic heat flow and their formation patterns. After works of
+Coron-Ghidaglia, Ding and Chen-Ding, one knows blow-up solutions under
+smallness of initial energy for m>=3. soon later, 2 dimensional blowup
+solutions were found by Chang-Ding-Ye. The first part of this paper is devoted
+to construction of new examples of finite time blow-up solutions without
+smallness conditions for 3<=m<7. In fact, when considering rotational symmetric
+harmonic heat flow from B_1\subset R^m to S^m\subset R^{m+1}, we will prove
+that the maximal solution blows up in finite time if b>\vartheta_m, and exists
+for all time if 0<b<\pi/2. This result can be regarded as a generalization of
+results of Chang-Ding-Ye nad Chang-Ding to higher dimensional case, which
+relies on a completely different argument. The second part of the paper study
+the rate of blow-up solutions. When M is a bounded domain in R^2 and consider
+Dirichlet boundary condition on \partial M, Hamilton has obtained that the
+blowup rate must be faster than (T-t)^{-1}. Under a similar setting, it was
+later improved a litttle by Topping to (T-t)^{-1}|log(T-t)|. In this paper, we
+will extend the results to all Riemmanian surfaces M and improve the rate of
+Topping to (T-t)^{-1}a(|log(T-t)|) for any positive nondecreasing function
+a(\tau) satisfying $\int^\infty_1\frac{d\tau}{a(\tau)}=+\infty$, which is
+comparable to a recent result of Raphael-Schweyer for rotational symmetric
+solutions. Turning to the higher dimensional case 3<=m<7, we will demonstrate a
+completely different phenomenon by showing that all rotational symmetric
+blow-up solutions can not be type II, which is different to the case m>=7 by
+Bizon-Wasserman. Finally, we also present result of finite time type I blowup
+for heat flow from S^m to S^m\subset R^{m+1}, when 3<=m<7 and degree is no less
+than 2.
+
+### ID: 2106.03388 (original: 210 words; your rewrite must be 189-232 words)
+Neurofibromatosis type 1 (NF1) is an autosomal dominant tumor predisposition
+syndrome that involves the central and peripheral nervous systems. Accurate
+detection and segmentation of neurofibromas are essential for assessing tumor
+burden and longitudinal tumor size changes. Automatic convolutional neural
+networks (CNNs) are sensitive and vulnerable as tumors' variable anatomical
+location and heterogeneous appearance on MRI. In this study, we propose deep
+interactive networks (DINs) to address the above limitations. User interactions
+guide the model to recognize complicated tumors and quickly adapt to
+heterogeneous tumors. We introduce a simple but effective Exponential Distance
+Transform (ExpDT) that converts user interactions into guide maps regarded as
+the spatial and appearance prior. Comparing with popular Euclidean and geodesic
+distances, ExpDT is more robust to various image sizes, which reserves the
+distribution of interactive inputs. Furthermore, to enhance the tumor-related
+features, we design a deep interactive module to propagate the guides into
+deeper layers. We train and evaluate DINs on three MRI data sets from NF1
+patients. The experiment results yield significant improvements of 44% and 14%
+in DSC comparing with automated and other interactive methods, respectively. We
+also experimentally demonstrate the efficiency of DINs in reducing user burden
+when comparing with conventional interactive methods. The source code of our
+method is available at \url{https://github.com/Jarvis73/DINs}.
+
+### ID: 2101.09684 (original: 138 words; your rewrite must be 124-152 words)
+Let $\mathcal{I}_{d,g,R}$ be the union of irreducible components of the
+Hilbert scheme whose general points parametrize smooth, irreducible, curves of
+degree $d$, genus $g$, which are non--degenerate in the projective space
+$\mathbb{P}^R$. Under some numerical assumptions on $d$, $g$ and $R$, we
+construct irreducible components of $\mathcal{I}_{d,g,R}$ other than the
+so-called {\em distinguished component}, dominating the moduli space
+$\mathcal{M}_g$ of smooth genus--$g$ curves, which are generically smooth and
+turn out to be of dimension higher than the expected one. The general point of
+any such a component corresponds to a curve $X \subset \mathbb{P}^R$ which is a
+suitable ramified $m$--cover of an irrational curve $Y \subset
+\mathbb{P}^{R-1}$, $m \geqslant 2$, lying in a surface cone over $Y$. The paper
+extends some of the results in previous papers of Y. Choi, H. Iliev, S. Kim
+(cf. [12,13] in Bibliography).
+
+### ID: 2104.14627 (original: 267 words; your rewrite must be 240-294 words)
+We have carried out an extensive X-ray spectral study of the bare Seyfert-1
+galaxy MCG--02--58--22 to ascertain the nature of the X-ray reprocessing media,
+using observations from Suzaku (2009) and simultaneous observations from
+XMM-Newton and NuSTAR (2016) . The most significant results of our
+investigation are: 1. The primary X-ray emission from the corona is constant in
+these observations, both in terms of the power law slope ($\Gamma=1.80$) and
+luminosity ($L_{2-10 \rm keV}= 2.55\times 10^{44} $ erg/s). 2. The soft excess
+flux decreased by a factor of two in 2016, the Compton hump weakened/vanished
+in 2016, and the narrow FeK$\alpha$ emission line became marginally broad
+($\sigma=0.35\pm0.08$ keV) and its flux doubled in 2016. 3. From physical model
+fits we find that the normalization of the narrow component of the FeK$\alpha$
+line does not change in the two epochs, although the Compton hump vanishes in
+the same time span. Since the primary X-ray continuum does not change, we
+presume that any changes in the reprocessed emission must arise due to changes
+in the reprocessing media. Our primary conclusions are: A. The vanishing of the
+Compton hump in 2016 can probably be explained by a dynamic clumpy torus which
+is infalling/outflowing, or by a polar torus wind. B. The torus in this AGN
+possibly has two structures: an equatorial toroidal disk (producing the narrow
+FeK$\alpha$ emission) and a polar component (producing the variable Compton
+hump), C. The reduction of the soft-excess flux by half and increase in the
+FeK$\alpha$ flux by a factor of two in the same period cannot be adequately
+explained by ionized disk reflection model alone.
+
+### ID: 2106.04511 (original: 145 words; your rewrite must be 130-160 words)
+In this work, we demonstrate how existing classifiers for identifying toxic
+comments online fail to generalize to the diverse concerns of Internet users.
+We survey 17,280 participants to understand how user expectations for what
+constitutes toxic content differ across demographics, beliefs, and personal
+experiences. We find that groups historically at-risk of harassment - such as
+people who identify as LGBTQ+ or young adults - are more likely to to flag a
+random comment drawn from Reddit, Twitter, or 4chan as toxic, as are people who
+have personally experienced harassment in the past. Based on our findings, we
+show how current one-size-fits-all toxicity classification algorithms, like the
+Perspective API from Jigsaw, can improve in accuracy by 86% on average through
+personalized model tuning. Ultimately, we highlight current pitfalls and new
+design directions that can improve the equity and efficacy of toxic content
+classifiers for all users.
+
+### ID: 2105.06942 (original: 257 words; your rewrite must be 231-283 words)
+Recent data protection regulations (such as GDPR and CCPA) grant consumers
+various rights, including the right to access, modify or delete any personal
+information collected about them (and retained) by a service provider. To
+exercise these rights, one must submit a verifiable consumer request proving
+that the collected data indeed pertains to them. This action is straightforward
+for consumers with active accounts with a service provider at the time of data
+collection, since they can use standard (e.g., password-based) means of
+authentication to validate their requests. However, a major conundrum arises
+from the need to support consumers without accounts to exercise their rights.
+To this end, some service providers began requiring such accountless consumers
+to reveal and prove their identities (e.g., using government-issued documents,
+utility bills, or credit card numbers) as part of issuing a verifiable consumer
+request. While understandable as a short-term cure, this approach is cumbersome
+and expensive for service providers as well as privacy-invasive for consumers.
+Consequently, there is a strong need to provide better means of authenticating
+requests from accountless consumers. To achieve this, we propose VICEROY, a
+privacy-preserving and scalable framework for producing proofs of data
+ownership, which form a basis for verifiable consumer requests. Building upon
+existing web techniques and features, VICEROY allows accountless consumers to
+interact with service providers, and later prove that they are the same person
+in a privacy-preserving manner, while requiring minimal changes for both
+parties. We design and implement VICEROY with emphasis on security/privacy,
+deployability and usability. We also thoroughly assess its practicality via
+extensive experiments.
+
+### ID: 2103.01892 (original: 139 words; your rewrite must be 125-153 words)
+A pair-density wave state has been suggested to exist in underdoped cuprate
+superconductors, with some supporting experimental evidence emerging over the
+past few years from scanning tunneling spectroscopy. Several studies have also
+linked the observed quantum oscillations in these systems to a reconstruction
+of the Fermi surface by a pair-density wave. Here, we show, using semiclassical
+analysis and numerical calculations, that a Fermi pocket created by first-order
+scattering from a pair-density wave cannot induce such oscillations. In
+contrast, pockets resulting from second-order scattering can cause
+oscillations. We consider the effects of a finite pair-density wave correlation
+length on the signal, and demonstrate that it is only weakly sensitive to
+disorder in the form of $\pi$-phase slips. Finally, we discuss our results in
+the context of the cuprates and show that a bidirectional pair-density wave may
+produce observed oscillation frequencies.
+
+### ID: 2105.08166 (original: 180 words; your rewrite must be 162-199 words)
+We use a sample of $78,340$ star-forming galaxies at $z\simeq 0.04-0.1$ from
+the SDSS DR8 survey to calculate the average nebular dust attenuation curve and
+its variation with the physical properties of galaxies. Using the first four
+low-order Balmer emission lines (H$\alpha$, H$\beta$, H$\gamma$, H$\delta$)
+detected in the composite spectrum of all galaxies in the sample, we derive a
+nebular attenuation curve in the range of $0.41\,\mu$m to $0.66\,\mu$m that has
+a similar shape and normalization to that of the Galactic extinction curve
+(Milky Way curve), the SMC curve and the nebular attenuation curve derived
+recently for typical star-forming galaxies at $z\sim2$. We divide the galaxies
+into bins of stellar mass, gas-phase metallicity, and specific star-formation
+rate, and derive the nebular attenuation curve in each of these bins. This
+analysis indicates that there is very little variation in the shape of the
+nebular dust attenuation curve with the properties used to bin the galaxies,
+and suggests a near universal shape of the nebular dust attenuation curve at
+least among the galaxies and the range of properties considered in our sample.
+
+### ID: 2107.01430 (original: 149 words; your rewrite must be 134-164 words)
+A tridiagonal pair is an ordered pair of diagonalizable linear maps on a
+nonzero finite-dimensional vector space, that each act on the eigenspaces of
+the other in a block-tridiagonal fashion. We consider a tridiagonal pair $(A,
+A^*)$ of $q$-Serre type; for such a pair the maps $A$ and $A^*$ satisfy the
+$q$-Serre relations. There is a linear map $K$ in the literature that is used
+to describe how $A$ and $A^*$ are related. We investigate a pair of linear maps
+$B=A$ and $B^* = tA^* + (1-t)K$, where $t$ is any scalar. Our goal is to find a
+necessary and sufficient condition on $t$ for the pair $(B, B^*)$ to be a
+tridiagonal pair. We show that $(B, B^*)$ is a tridiagonal pair if and only if
+$t \neq 0$ and $P \bigl( t(q-q^{-1})^{-2} \bigr)\not=0$, where $P$ is a certain
+polynomial attached to $(A, A^*)$ called the Drinfel'd polynomial.
+
+### ID: 2105.10014 (original: 115 words; your rewrite must be 103-127 words)
+In recent years, we have witnessed increasingly high performance in the field
+of autonomous end-to-end driving. In particular, more and more research is
+being done on driving in urban environments, where the car has to follow high
+level commands to navigate. However, few evaluations are made on the ability of
+these agents to react in an unexpected situation. Specifically, no evaluations
+are conducted on the robustness of driving agents in the event of a bad
+high-level command. We propose here an evaluation method, namely a benchmark
+that allows to assess the robustness of an agent, and to appreciate its
+understanding of the environment through its ability to keep a safe behavior,
+regardless of the instruction.
+
+### ID: 2104.08460 (original: 144 words; your rewrite must be 129-159 words)
+To maintain blockchain-based services with ensuring its security, it is an
+important issue how to decide a mining reward so that the number of miners
+participating in the mining increases. We propose a dynamical model of
+decision-making for miners using an evolutionary game approach and analyze the
+stability of equilibrium points of the proposed model. The proposed model is
+described by the 1st-order differential equation. So, it is simple but its
+theoretical analysis gives an insight into the characteristics of the
+decision-making. Through the analysis of the equilibrium points, we show the
+transcritical bifurcations and hysteresis phenomena of the equilibrium points.
+We also design a controller that determines the mining reward based on the
+number of participating miners to stabilize the state that all miners
+participate in the mining. Numerical simulation shows that there is a trade-off
+in the choice of the design parameters.
+
+### ID: 2107.11788 (original: 161 words; your rewrite must be 144-178 words)
+In this paper, we have investigated the charged kaons decay at the lowest
+order in the presence of a circularly polarized laser field. To be more
+precise, we have examined the leptonic decay of both positive (matter) and
+negative (antimatter) kaon which weakly decay via the exchange of $W$ boson.
+Indeed, we have derived the expression of the leptonic decay width, the
+leptonic branching ratio, the leptonic ratio and the charged kaon lifetime by
+using the decay matrix approach. In addition, by using numerical computation,
+we have presented and discussed how the laser field influences these physical
+quantities. Moreover, we have analyzed the effect of the laser field on the
+parameter associated with the CPT symmetry. Then, we have concluded that, in
+the presence of an electromagnetic field and based on this CPT symmetry
+parameter, it is possible to control the dominance of matter over antimatter or
+vice-versa by applying an external field to either violate or conserve the CPT
+symmetry.
+
+### ID: 2106.07717 (original: 121 words; your rewrite must be 108-134 words)
+We propose a residual randomization procedure designed for robust Lasso-based
+inference in the high-dimensional setting. Compared to earlier work that
+focuses on sub-Gaussian errors, the proposed procedure is designed to work
+robustly in settings that also include heavy-tailed covariates and errors.
+Moreover, our procedure can be valid under clustered errors, which is important
+in practice, but has been largely overlooked by earlier work. Through extensive
+simulations, we illustrate our method's wider range of applicability as
+suggested by theory. In particular, we show that our method outperforms
+state-of-art methods in challenging, yet more realistic, settings where the
+distribution of covariates is heavy-tailed or the sample size is small, while
+it remains competitive in standard, "well behaved" settings previously studied
+in the literature.
+
+### ID: 2105.06431 (original: 276 words; your rewrite must be 248-304 words)
+There has been a growing interest in ultra-high purity, low-background
+NaI(Tl) crystals for dark matter direct searches. Past research indicates that
+zone refining is an efficient and scalable way to purify NaI. In particular, K
+and Rb -- two elements with radioisotopes that can cause scintillation
+backgrounds -- can be efficiently removed by zone refining. However, zone
+refining has never been demonstrated for ultra-high purity NaI which became
+commercially available recently. In this article, we show that many common
+metallic impurities can be efficiently removed via zone refining. A numerical
+model for predicting the final impurity distribution was developed and used to
+fit the ICP-MS measurement data to determine the segregation coefficient and
+the initial concentration. Under this scheme, the segregation coefficient for K
+is estimated to be 0.57, indicating that zone refining is still effective in
+removing K from ultra-high purity NaI. As zone refining tends to move the
+impurities to one end, elements with concentrations too low to be measured
+directly in the unprocessed powder can potentially be detected in the end due
+to the enrichment. We also present an analysis technique to estimate the
+initial concentrations of impurities with partial data, which effectively
+enhances the sensitivity of the spectrometer. Using this technique, the initial
+concentration of $^{85}$Rb is estimated to be between 5 ppt and 14 ppt at 90%
+CL, at least 14 times lower than the detection limit of ICP-MS and 7 times
+lower than the current most stringent limit set by the DAMA collaboration by
+direct counting of radioactive $^{87}$Rb. These results imply that zone
+refining is a key technique in developing next-generation, NaI-based crystal
+scintillators for dark matter direct detection.
