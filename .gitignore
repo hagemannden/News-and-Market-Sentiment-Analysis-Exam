@@ -1,0 +1,19 @@
+# Rawdata and other large files
+data/raw/
+*.parquet
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets and local settings
+.env
+*.key
+
+# OS generated files
+.DS_Store
+Thumbs.db
