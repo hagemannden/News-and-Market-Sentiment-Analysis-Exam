@@ -1,0 +1,7 @@
+category,n_texts,share
+both_correct,50,0.25
+naive_bayes_only_correct,51,0.255
+zero_shot_only_correct,49,0.245
+both_wrong,50,0.25
+same_prediction,100,0.5
+different_prediction,100,0.5

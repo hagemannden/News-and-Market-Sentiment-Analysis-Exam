@@ -1,0 +1,2 @@
+model,base_model,n_train_pairs,n_test_pairs,n_test_texts,epochs,batch_size,max_length,learning_rate,seed,accuracy,precision,recall,f1,false_positive_rate,tp,fp,tn,fn,accuracy_ci_low,accuracy_ci_high,paired_rewrite_probability_higher_share
+distilbert_fine_tuned,distilbert/distilbert-base-uncased,200,100,200,2,8,256,3e-05,42,0.785,1.0,0.57,0.7261146496815287,0.0,57,0,100,43,0.735,0.83,0.71
