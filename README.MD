@@ -6,7 +6,7 @@ This project studies signs of AI-assisted writing in arXiv abstracts from
 2019–2024. It measures changes in excess vocabulary, manually labels candidate
 style markers, and compares their prevalence with a pre-ChatGPT trend. A
 separate validation set compares human-written abstracts with AI rewrites using
-Naive Bayes, zero-shot embeddings, and optionally DistilBERT.
+Naive Bayes, zero-shot embeddings, and DistilBERT.
 
 The marker analysis estimates a lower bound, not the total share of abstracts
 written or edited with AI.
@@ -83,7 +83,7 @@ Run commands from the repository root.
 
    Checks with missing inputs are skipped.
 
-## Optional validation analysis
+## Validation analysis
 
 1. Draw a validation sample:
 
@@ -91,22 +91,29 @@ Run commands from the repository root.
    python scripts/02_sample_validation.py
    ```
 
-2. Prepare rewrite batches using either the original or length-controlled
-   version:
+2. The first rewrite run used Gemini. Generate the batch prompts with:
 
    ```bash
    python scripts/03_make_rewrite_batches.py
-   # or
+   ```
+
+   Save Gemini's raw replies in `data/validation/rewrites_raw/`.
+
+3. The workflow later switched to Muse for a second, length-controlled rewrite
+   run. Generate its batch prompts with:
+
+   ```bash
    python scripts/03b_make_rewrite_batches_v2.py
    ```
 
-   Submit each batch to the chosen language model and save its raw reply as
-   `batch_XX.txt` in the matching `data/validation/rewrites_raw*` directory.
-   The v2 batch generator refuses to overwrite existing batch files.
+   Submit the batches to Muse and save its raw replies separately in
+   `data/validation/rewrites_raw_muse/`. The v2 batch generator refuses to
+   overwrite existing batch files.
 
-3. Parse the replies into validation pairs. The parser defaults to
-   `data/validation/rewrites_raw_muse`; use `--raw-dir` for another reply
-   directory. Review its output for missing or duplicate IDs.
+4. Parse the replies into validation pairs. The parser defaults to Muse's
+   `data/validation/rewrites_raw_muse/` replies; use `--raw-dir` to parse the
+   earlier Gemini replies instead. Review its output for missing or duplicate
+   IDs.
 
    ```bash
    python scripts/04_parse_rewrites.py
@@ -114,13 +121,13 @@ Run commands from the repository root.
    python scripts/04_parse_rewrites.py --raw-dir data/validation/rewrites_raw
    ```
 
-   Optionally check the length of one batch:
+   Check the length of a batch if needed:
 
    ```bash
    python scripts/04b_check_rewrite_lengths.py data/validation/rewrites_raw_muse/batch_01.txt
    ```
 
-4. Run the validation models:
+5. Run the validation models:
 
    ```bash
    python scripts/09_naive_bayes.py
@@ -128,14 +135,14 @@ Run commands from the repository root.
    python scripts/11b_prompt_sensitivity_and_comparison.py
    ```
 
-   `11b` uses the predictions and metrics from scripts 09 and 11. To run the
-   optional supervised transformer comparison, use:
+   `11b` uses the predictions and metrics from scripts 09 and 11. The
+   supervised DistilBERT comparison is also part of the validation workflow:
 
    ```bash
    python scripts/15_distilbert.py
    ```
 
-   The first model run downloads its pretrained weights.
+   The first run downloads the DistilBERT weights.
 
 ## Outputs
 

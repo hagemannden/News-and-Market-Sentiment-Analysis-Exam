@@ -1,7 +1,7 @@
 """
 15_distilbert.py
 
-Optional supervised DistilBERT comparison on the same paired split as the Naive
+Supervised DistilBERT comparison on the same paired split as the Naive
 Bayes and zero-shot models. Reports classification metrics and how often a
 rewrite gets a higher rewrite probability than its paired original.
 

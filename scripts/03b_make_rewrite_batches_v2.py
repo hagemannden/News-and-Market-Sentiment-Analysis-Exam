@@ -1,7 +1,7 @@
 """
 03b_make_rewrite_batches_v2.py
 
-Create length-controlled Muse rewrite batches from the validation originals.
+Create length-controlled Gemini rewrite batches from the validation originals.
 Each rewrite must stay within 90-110% of its original length. Existing batches
 are not overwritten; files are saved under data/validation/batches_v2/.
 

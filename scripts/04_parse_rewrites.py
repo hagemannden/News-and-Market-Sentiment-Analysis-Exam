@@ -1,7 +1,7 @@
 """
 04_parse_rewrites.py
 
-Parse Gemini replies, match rewrites to originals by arXiv ID, and check pair
+Parse raw rewrites replies, match rewrites to originals by arXiv ID, and check pair
 counts and lengths. Save the validated pairs to data/validation/validation_pairs.csv;
 raw input files are unchanged.
 

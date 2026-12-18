@@ -177,7 +177,7 @@ def main():
     ax.set_xticks(sorted(result["year"].unique()))
     ax.set_xlabel("January-July")
     ax.set_ylabel("Abstracts with at least one\nstyle marker (%)")
-    ax.set_title("Style-marker prevalence by field (main set, p <= 0.20)")
+    ax.set_title("Marker share by field (main set, p <= 0.20)")
     ax.legend()
     fig.tight_layout()
     fig.savefig(FIGURES / "field_marker_share.png", dpi=200)
