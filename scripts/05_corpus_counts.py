@@ -1,30 +1,13 @@
-"""05_corpus_counts.py
+"""
+05_corpus_counts.py
 
-Stream the arXiv abstracts dataset ONCE and do two jobs:
+Stream arXiv abstracts to count word frequencies for 2016-2024 and sample 10,000
+January-July field abstracts per year for 2021-2024.
 
-1. Corpus layer: count words for January-July of each year
-   2016-2024 (main analysis 2019-2024; 2016-2018 only for
-   placebo calibration). Same seven months every year because
-   the dataset ends 8 August 2024.
-   Per word and year we store:
-     doc_count   = abstracts containing the word at least once
-                   (binary occurrence, as in Kobak et al.)
-     total_count = total occurrences (for the Zipf check)
-   Tokenisation: lowercase, letter sequences a-z only, so
-   numbers and formulas are excluded.
+Outputs: results/tables/corpus_summary.csv, results/tables/word_counts.csv.gz,
+and data/field/field_sample.csv.
 
-2. Field layer: draw the field sample in the same pass —
-   reservoir sample of 10,000 abstracts per year, January-July
-   2021-2024, seed 42. Categories are fetched afterwards by
-   06_fetch_categories.py.
-
-Outputs:
-  results/tables/corpus_summary.csv
-  results/tables/word_counts.csv.gz
-  data/field/field_sample.csv   (id, created, text)
-
-Run from the project root:
-    python scripts/05_corpus_counts.py
+Run from the project root: python scripts/05_corpus_counts.py
 """
 
 import csv

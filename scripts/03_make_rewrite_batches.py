@@ -1,16 +1,10 @@
-"""03_make_rewrite_batches.py
+"""
+03_make_rewrite_batches.py
 
-Split data/validation/validation_originals.csv into 15 batch files of 20
-abstracts each, ready to paste into Gemini one batch at a time.
+Split validation originals into 15 batches of 20 for Gemini rewriting. Save raw
+replies as data/validation/rewrites_raw/batch_XX.txt.
 
-Each batch file contains a fixed instruction frame plus Sara's locked
-rewrite prompt, followed by the abstracts, each preceded by its ID.
-Paste the whole file content into Gemini, then save Gemini's raw reply,
-unedited, as data/validation/rewrites_raw/batch_XX.txt with the same
-number.
-
-Run from the project root, after 02_sample_validation.py:
-    python scripts/03_make_rewrite_batches.py
+Run after 02_sample_validation.py from the project root.
 """
 
 import csv
@@ -20,7 +14,12 @@ IN = Path("data/validation/validation_originals.csv")
 OUT_DIR = Path("data/validation/batches")
 BATCH_SIZE = 20
 
-FRAME = """You will rewrite {n} scientific abstracts, one by one. For each abstract, apply this instruction: Rewrite the following scientific abstract in clear academic English. Keep all technical content, results, numbers and technical terms. Make sure to keep about the same length. Do not add new claims or references. Return only the rewritten abstract.
+FRAME = """You will rewrite {n} scientific abstracts, one by one. 
+For each abstract, apply this instruction: 
+Rewrite the following scientific abstract in clear academic English. 
+Keep all technical content, results, numbers and technical terms. 
+Make sure to keep about the same length. 
+Do not add new claims or references. Return only the rewritten abstract.
 
 Return the rewrites in the same order, each preceded by its ID on its own line in the format ### ID: <id>. Do not add any other text.
 """

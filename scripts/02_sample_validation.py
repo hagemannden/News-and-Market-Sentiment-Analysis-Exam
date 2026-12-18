@@ -1,20 +1,11 @@
-"""02_sample_validation.py
+"""
+02_sample_validation.py
 
-Draw the validation originals: a random sample of 300 abstracts submitted
-January-July 2021 (before ChatGPT, so certainly human-written), restricted
-to 100-300 words so they resemble typical abstracts.
+Draw a reproducible reservoir sample of 300 January-July 2021 abstracts
+(100-300 words) for validation. Save the originals to
+data/validation/validation_originals.csv; treat this as raw data.
 
-Uses reservoir sampling over a streamed pass through the dataset, so every
-eligible abstract has the same chance of being selected and the full
-dataset is never stored locally. Fixed seed (42) makes the sample
-reproducible.
-
-Saves id, created, n_words and text to
-data/validation/validation_originals.csv. This file is raw data for the
-validation layer: do not edit it by hand.
-
-Run from the project root:
-    python scripts/02_sample_validation.py
+Run from the project root: python scripts/02_sample_validation.py
 """
 
 import csv

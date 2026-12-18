@@ -1,44 +1,10 @@
 """
 10_analyse_annotation.py
 
-Analyse the finished blind style/content annotation from script 08.
+Merge completed blind labels with the year key and summarise style-word shares
+by year. The script checks labels before opening the key.
 
-Run this ONLY after every word in annotation_blind.csv has a label.
-The script checks that first and stops without opening the key file
-if any label is missing or invalid, so running it too early cannot
-spoil the blindness.
-
-What it does:
-1. Reads results/tables/annotation_blind.csv (your labels).
-2. Only then reads results/tables/annotation_key.csv (year, p, q, delta, r).
-3. Merges them: a word that was in the top 40 in several years keeps
-   the same label in each of those years.
-4. Summarises per year 2019-2024:
-   - how many of the year's top-40 excess words are style / content /
-     uncertain
-   - style share among style+content words (uncertain excluded)
-   - style share among all 40 words
-   - sum of delta for style words vs. all words, and the style share
-     of that sum
-
-Important interpretation note:
-The sum of delta over style words is NOT the marker-set lower bound
-for LLM use. Words co-occur in the same abstracts, so adding their
-individual gaps double-counts. The lower bound needs the share of
-abstracts containing at least one style marker, which is a separate
-calculation on the corpus itself.
-
-Input:
-    results/tables/annotation_blind.csv   word, label, uncertain, note
-    results/tables/annotation_key.csv     word, year, p, q, delta, r
-
-Output:
-    results/tables/annotation_merged.csv
-    results/tables/annotation_summary_by_year.csv
-    results/figures/annotation_style_share_by_year.png
-
-Run from the repository root:
-    python scripts/10_analyse_annotation.py
+Run from the project root: python scripts/10_analyse_annotation.py
 """
 
 from pathlib import Path

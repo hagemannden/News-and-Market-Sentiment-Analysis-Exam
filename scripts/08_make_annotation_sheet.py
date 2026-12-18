@@ -1,33 +1,11 @@
 """
 08_make_annotation_sheet.py
 
-Build a BLIND style/content annotation sheet from the excess-vocabulary
-tables produced by 07_zipf_excess.py.
+Create a blinded annotation sheet by pooling and shuffling excess words from
+2019-2024. Save the sheet and its year key under results/tables/; keep the key
+closed until labelling is complete. Stop if either output already exists.
 
-Why blind and pooled across years?
-- Kobak et al. annotated excess words blind to year.
-- If only the 2024 words are labelled, knowing the year can push
-  borderline words towards "style". Pooling 2019-2024, shuffling, and
-  hiding year/delta makes the placebo comparison fair: the same rules
-  are applied to every year, and a word that appears in several years
-  gets one consistent label.
-
-Input (from script 07):
-    results/tables/excess_2019.csv ... excess_2024.csv
-    columns: word, p, q, delta, r, excess
-
-Output:
-    results/tables/annotation_blind.csv   <- fill in label/uncertain/note
-    results/tables/annotation_key.csv     <- do NOT open until labelling is done
-
-Labels to type in annotation_blind.csv:
-    style     = way of writing/framing; could occur in almost any topic
-    content   = names a topic, method, object, model, dataset, event
-    uncertain = genuinely borderline; excluded from the marker set,
-                but kept so the share of uncertain words can be reported
-
-Run from the repository root:
-    python scripts/08_make_annotation_sheet.py
+Run from the project root: python scripts/08_make_annotation_sheet.py
 """
 
 from pathlib import Path
@@ -42,6 +20,13 @@ TABLES = Path("results/tables")
 
 
 def main() -> None:
+    for output in (
+        TABLES / "annotation_blind.csv",
+        TABLES / "annotation_key.csv",
+    ):
+        if output.exists():
+            raise SystemExit(f"{output} already exists. Refusing to overwrite.")
+
     frames = []
     for year in YEARS:
         path = TABLES / f"excess_{year}.csv"

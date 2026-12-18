@@ -1,12 +1,9 @@
-"""06b_check_categories.py
+"""
+06b_check_categories.py
 
-Check the fetched categories: how many ids got a category, how
-many are missing, and how the field sample splits into field
-groups per year. This decides whether smaller fields such as
-biology (q-bio) have enough abstracts per year to compare.
+Summarise category coverage and field-sample counts by year to check group sizes.
 
-Run from the project root:
-    python scripts/06b_check_categories.py
+Run from the project root: python scripts/06b_check_categories.py
 """
 
 import csv

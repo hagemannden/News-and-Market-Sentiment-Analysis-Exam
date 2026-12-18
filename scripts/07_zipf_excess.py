@@ -1,36 +1,10 @@
-"""07_zipf_excess.py
+"""
+07_zipf_excess.py
 
-Corpus layer, step 2: Zipf slopes and excess vocabulary,
-computed from the counts made by 05_corpus_counts.py.
+Calculate yearly Zipf slopes and excess vocabulary for 2019-2024 from the counts
+made by 05_corpus_counts.py. Save summary tables and figures under results/.
 
-Zipf check: for each year, regress log10(total_count) on
-log10(rank). Reported for all word types and for the 10,000
-most frequent types, since the slope is sensitive to the tail.
-
-Excess vocabulary (Kobak et al. 2025), for each year
-Y = 2019..2024 (2019-2023 are placebo years, 2024 is the
-main year):
-  - words of at least 4 letters with p > 1e-4 in Y and Y-1,
-    where p = (doc_count + 1) / (n_abstracts + 1)
-  - counterfactual q = p(Y-2) + 2 * max(p(Y-2) - p(Y-3), 0)
-    (Y-1 is deliberately not used: it may already be affected)
-  - delta = p - q, r = p / q
-  - excess word if delta > 0.01 or
-        log10(r) > -(log10(2) / 4) * log10(p)
-    the frequency-dependent ratio threshold from Kobak Fig. 2,
-    verified against the authors' analysis code
-    (github.com/berenslab/llm-excess-vocab).
-
-Outputs:
-  results/tables/zipf_slopes.csv
-  results/figures/zipf_slopes.png
-  results/figures/excess_2024.png
-  results/figures/excess_placebo_comparison.png
-  results/tables/excess_summary.csv
-  results/tables/excess_YYYY.csv   all candidate words per year
-
-Run from the project root:
-    python scripts/07_zipf_excess.py
+Run from the project root: python scripts/07_zipf_excess.py
 """
 
 import matplotlib.pyplot as plt
@@ -156,7 +130,7 @@ def plot_excess_2024(table):
 
 
 def plot_excess_summary(summary):
-    """Compare placebo years 2019-2023 with the main year 2024."""
+    """Compare placebo years 2019-2022 with the main year 2024."""
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     colours = ["#dc2626" if year == 2024 else "#64748b"
                for year in summary["year"]]
@@ -188,7 +162,7 @@ def plot_excess_summary(summary):
                          textcoords="offset points", xytext=(0, 4),
                          ha="center", fontsize=8)
 
-    fig.suptitle("Placebo years 2019-2023 compared with 2024",
+    fig.suptitle("Excess vocabulary by year, January-July",
                  fontsize=13, fontweight="bold")
     fig.tight_layout()
     out = FIG_DIR / "excess_placebo_comparison.png"

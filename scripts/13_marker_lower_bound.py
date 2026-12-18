@@ -1,69 +1,11 @@
-"""13_marker_lower_bound.py
+"""
+13_marker_lower_bound.py
 
-Marker-set lower bound, following Kobak et al.: combine the style
-markers into one set G and compute
+Estimate the excess share of abstracts containing at least one style marker,
+overall and by field, against the pre-ChatGPT trend. This is a lower bound, not
+an estimate of total LLM use.
 
-    Delta_G = P_G - Q_G
-
-P_G = share of January-July 2024 abstracts containing at least one
-      marker word.
-Q_G = counterfactual expected share in 2024, extrapolated from
-      2021 and 2022 with exactly the same rule as for single words:
-          Q_G = P_2022 + 2 * max(P_2022 - P_2021, 0)
-      2023 is deliberately not used for Q, because January-July
-      2023 may already be affected by ChatGPT.
-
-Plain-words reading: if P_G is, say, 62% and Q_G is 51%, then
-11 percentage points more abstracts contain a style marker than the
-pre-ChatGPT trend predicts. Under the assumption that this excess
-is caused by LLM-assisted writing, at least about 11% of abstracts
-went through an LLM. It is a lower bound because LLM-polished
-abstracts without any marker word are not counted. It is NOT an
-estimate of total LLM use, and it says nothing about any single
-abstract.
-
-Why the field sample and not word_counts.csv.gz?
-The word-count table cannot answer "at least one marker", because
-several markers can occur in the same abstract and the table does
-not record the overlap. Adding the single-word deltas would
-double-count. So this script uses data/field/field_sample.csv:
-the random sample of 10,000 abstracts per year, January-July
-2021-2024. Delta_G is computed overall and separately for
-computer science, mathematics and physics (primary category only,
-as in script 12), so the field layer reports a lower bound per
-field as planned. P_G is therefore
-a sample estimate, and the script adds a 95% bootstrap interval
-for Delta_G that resamples abstracts within 2021, 2022 and 2024.
-The interval covers sampling uncertainty only, not uncertainty
-about the counterfactual trend itself.
-
-Marker sets (all from Sara's own blind annotation, script 10;
-2024 rows labelled "style" among the top-40 excess words).
-The primary set is fixed here, before the script is run on real
-data, for a saturation reason: very common words, typically
-function words occurring in a large share of all abstracts, push
-P_G close to 100% in every year and compress the gap against the
-ceiling. Kobak et al. likewise built their sets from rarer words
-(p < 0.02) and a small hand-picked common set, not from all style
-words at once.
-  main       style markers with p <= 0.20 in 2024 (primary result)
-  all_style  all 2024 style markers, common ones included
-             (sensitivity: expect a smaller, ceiling-compressed gap)
-  strict     main set further restricted to delta >= 0.02 (same
-             threshold as the placebo robustness check and
-             script 12)
-
-The script also prints the single largest style-word delta from
-annotation_merged.csv. On its own that delta is already a
-(corpus-exact) lower bound; the combined set should give a larger
-one, as in Kobak et al.
-
-Outputs:
-  results/tables/marker_lower_bound.csv
-  results/figures/marker_lower_bound.png
-
-Run from the project root, after script 10:
-    python scripts/13_marker_lower_bound.py
+Run after script 10 from the project root: python scripts/13_marker_lower_bound.py
 """
 
 import re

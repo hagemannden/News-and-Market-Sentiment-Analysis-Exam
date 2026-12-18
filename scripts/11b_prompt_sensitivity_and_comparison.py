@@ -1,37 +1,10 @@
-"""11b_prompt_sensitivity_and_comparison.py
+"""
+11b_prompt_sensitivity_and_comparison.py
 
-Validation layer, step 3: prompt sensitivity and error comparison.
+Compare additional zero-shot prompts and analyse agreement and errors between
+Naive Bayes and zero-shot predictions on the same test pairs.
 
-This script completes two planned checks after 09_naive_bayes.py and
-11_zero_shot.py:
-
-1. Prompt sensitivity: script 11 already tested the locked MAIN
-   prompts and one VARIANT. This script adds two further label-prompt
-   formulations, SHORT and STYLE, on exactly the same 100 test pairs.
-   The main prompts remain the headline zero-shot result. Because the
-   main and variant results have already been seen, SHORT and STYLE
-   are reported as additional sensitivity checks, not as candidates
-   to replace the main result if they score higher.
-
-2. Naive Bayes vs. zero-shot: using the saved predictions from
-   scripts 09 and 11, report where the two methods agree/disagree,
-   where each is correct, and whether errors differ for originals vs.
-   rewrites and by abstract length.
-
-Inputs:
-  data/validation/validation_pairs.csv
-  results/tables/naive_bayes_predictions.csv
-  results/tables/zero_shot_predictions.csv
-  results/tables/zero_shot_metrics.csv
-
-Outputs:
-  results/tables/prompt_sensitivity.csv
-  results/tables/nb_zero_shot_comparison.csv
-  results/tables/nb_zero_shot_errors_by_length.csv
-  results/tables/nb_zero_shot_merged_predictions.csv
-
-Run from the project root:
-    python scripts/11b_prompt_sensitivity_and_comparison.py
+Run from the project root: python scripts/11b_prompt_sensitivity_and_comparison.py
 """
 
 from pathlib import Path

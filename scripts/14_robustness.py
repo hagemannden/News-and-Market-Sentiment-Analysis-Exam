@@ -1,78 +1,11 @@
-"""14_robustness.py
+"""
+14_robustness.py
 
-Robustness: do the conclusions survive small changes to the choices
-made along the way? This script changes one choice at a time and
-checks whether the story moves. It does NOT replace any headline
-result: scripts 07, 10, 12 and 13 stay the main analysis, and every
-number here is a sensitivity check to report next to them.
+Check sensitivity to excess-word thresholds, annotation depth, marker sets,
+counterfactuals, and classifier false positives. Checks with missing inputs are
+skipped; headline results are unchanged.
 
-Four checks, matching the three robustness points in the plan
-(threshold sensitivity, alternative period, false-positive
-correction), with the annotation check added under thresholds:
-
-1. Excess-vocabulary thresholds (script 07 tables)
-   How many words per year have delta above 0.01, 0.02 and 0.03?
-   If 2024 stands out at every threshold while the placebo years
-   2019-2022 do not, the 2024 break is not an artefact of the
-   delta > 0.01 cut-off. January-July 2023 is shown too, but it is
-   an early-adoption year, not a clean placebo.
-
-2. Annotation depth (script 10 table)
-   Style share among each year's top-20 excess words, next to the
-   top-40 share already reported. If the style share jumps in
-   2023-2024 at both depths, the result does not depend on exactly
-   40 words per year being annotated.
-
-3. Marker sets and alternative counterfactuals (scripts 12-13)
-   Delta_G recomputed for rule-defined variants of the marker set:
-     main        2024 style words with p <= 0.20 (headline, as 13)
-     p_le_0_10   only rarer style words, p <= 0.10
-     top_10      the 10 main markers with largest delta
-     top_20      the 20 main markers with largest delta
-     all_style   all 2024 style words, common ones included
-   The sets are defined by rules, not hand-picked after seeing
-   which words work. For each set, two counterfactuals Q for 2024:
-     Q_trend   p_2022 + 2 * max(p_2022 - p_2021, 0)  (headline)
-     Q_flat    p_2022, i.e. no trend extension at all
-   Q_flat is the alternative-period check: it asks how much of
-   Delta comes from extending the 2021-2022 trend. This matters
-   most for mathematics, whose rising pre-trend made Q_trend high.
-   The main set also gets a 2023 version (one year of trend
-   extension), treating January-July 2023 as early adoption.
-   95% intervals resample the binary marker indicator per year;
-   resampling 0/1 values with share p gives Binomial(n, p) counts,
-   so the interval is drawn that way directly. As in script 13,
-   the interval covers sampling uncertainty only.
-
-4. False-positive correction of a classifier share
-   If a classifier calls a share s of abstracts "LLM-assisted",
-   the corrected share (Rogan-Gladen) is
-       pi = (s - FPR) / (sensitivity - FPR)
-   using sensitivity (= recall) and false-positive rate from the
-   validation test (scripts 09 and 11). The correction is only
-   usable when sensitivity is clearly above the FPR. Here the
-   denominator is near zero (Naive Bayes) or negative (zero-shot),
-   so tiny changes in s swing pi wildly or outside [0, 1]. The
-   script tabulates pi over hypothetical observed shares s to
-   show this concretely. That is the robustness conclusion:
-   neither classifier can estimate the LLM-assisted share, which
-   is why the paper estimates a lower bound from markers instead.
-   No classifier was run on the 2024 corpus, so s is hypothetical
-   and labelled as such.
-
-Outputs (results/tables/):
-  robustness_excess_thresholds.csv
-  robustness_annotation_topk.csv
-  robustness_marker_sets.csv
-  robustness_alternative_q.csv
-  robustness_fp_correction.csv
-Output figure:
-  results/figures/robustness_marker_sets.png
-
-Run from the project root, after scripts 07, 09, 10, 11 and 13:
-    python scripts/14_robustness.py
-Sections whose input tables are missing are skipped with a
-message, so the rest still runs.
+Run from the project root: python scripts/14_robustness.py
 """
 
 import re

@@ -1,11 +1,10 @@
-"""04b_check_rewrite_lengths.py
+"""
+04b_check_rewrite_lengths.py
 
-Quick length check for one raw rewrite file, e.g. the v2 test batch.
-Parses "ID: <arxiv-id>" markers wherever they occur, matches to the
-originals, and prints the length ratio per abstract plus summary.
+Compare rewrite lengths with their originals for one raw batch and print ratios
+and a summary.
 
-Usage from the project root:
-    python scripts/04b_check_rewrite_lengths.py data/validation/rewrites_raw_v2/batch_01.txt
+Usage: python scripts/04b_check_rewrite_lengths.py <batch-file>
 """
 
 import csv

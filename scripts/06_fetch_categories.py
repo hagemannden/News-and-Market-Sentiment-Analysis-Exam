@@ -1,17 +1,10 @@
-"""06_fetch_categories.py
+"""
+06_fetch_categories.py
 
-Fetch the primary arXiv category for every abstract in the field
-sample (data/field/field_sample.csv, made by 05_corpus_counts.py)
-from the arXiv API, in batches of 100 ids with a 3-second pause
-between calls, as the API terms request.
+Fetch primary arXiv categories for data/field/field_sample.csv and save them to
+data/field/categories.csv. Existing IDs are skipped, so the script can resume.
 
-Results are appended batch by batch to data/field/categories.csv
-(id, primary_category), so the script can be interrupted and
-rerun: ids already in the file are skipped.
-
-Run from the project root, ideally in a separate terminal:
-    python scripts/06_fetch_categories.py
-40,000 ids = 400 calls = about 20 minutes of pauses.
+Run after 05_corpus_counts.py from the project root.
 """
 
 import csv

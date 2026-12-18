@@ -1,61 +1,10 @@
-"""12_field_analysis.py
+"""
+12_field_analysis.py
 
-Field layer: do the LLM style markers show up equally in computer
-science, mathematics and physics?
+Compare 2021-2024 style-marker rates in computer science, mathematics, and
+physics abstracts, including sensitivity checks.
 
-Idea, in plain words: script 10 gives Sara's own blind annotation
-of the excess words. The words she labelled "style" among the 2024
-top-40 excess words form the marker set. This script then asks, in
-the field sample (10,000 abstracts per year, January-July
-2021-2024, primary category from the arXiv API):
-
-  In each field and year, what share of abstracts contains at
-  least one style marker?
-
-2021 and January-July 2022 are pre-ChatGPT baselines: the markers
-also occur naturally in human writing, so the share will not be
-zero there. The interesting number is the CHANGE from 2022 to 2024
-within each field, and whether the change is larger in one field
-than the others. The share itself is NOT an estimate of how many
-abstracts were LLM-assisted.
-
-Design (locked before looking at results):
-  - Fields: computer science (cs.*), mathematics (math.*), physics
-    (physics.*, astro-ph, cond-mat, hep-*, quant-ph, gr-qc, nucl-*),
-    primary category only, exactly as in 06b_check_categories.py.
-    Other fields stay out of this comparison.
-  - Marker set: the SAME main set as script 13, fixed before this
-    script is run on real data: style words from the 2024 rows of
-    results/tables/annotation_merged.csv (script 10) with p <= 0.20.
-    Very common function words (e.g. this/their/into) are excluded
-    from the primary set because they push the share with at least
-    one marker close to 100% in every field and year (saturation),
-    which would flatten exactly the field differences this layer is
-    meant to compare. Run script 10 first; this script stops with a
-    clear message if the file is missing.
-  - Tokenisation as everywhere else: lowercase a-z words, binary
-    occurrence (a marker counts once per abstract).
-  - Per field-year: n abstracts, share with at least one marker,
-    95% Wilson confidence interval for that share, mean number of
-    distinct markers per abstract, and mean abstract length in
-    tokens (length is a possible confounder: longer abstracts have
-    more chances to contain a marker).
-  - Sensitivities: the same share using (a) all 2024 style words,
-    common ones included (expect a higher, ceiling-compressed
-    share), and (b) the stricter main set with delta >= 0.02 (the
-    threshold already used in the placebo robustness check and in
-    script 13). If the field pattern survives both, it is not
-    driven by borderline or by very common markers.
-  - Composition: abstracts per field-year are printed too, because
-    the field mix of arXiv itself changes (computer science grows),
-    which is the alternative explanation this layer checks.
-
-Outputs:
-  results/tables/field_marker_share.csv
-  results/figures/field_marker_share.png
-
-Run from the project root, after script 10:
-    python scripts/12_field_analysis.py
+Run after script 10 from the project root: python scripts/12_field_analysis.py
 """
 
 import re

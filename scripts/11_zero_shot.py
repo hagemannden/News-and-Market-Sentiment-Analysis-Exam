@@ -1,66 +1,11 @@
-"""11_zero_shot.py
+"""
+11_zero_shot.py
 
-Validation layer, step 2: zero-shot classification with embeddings.
+Evaluate zero-shot MiniLM embeddings on the same held-out pairs as the Naive
+Bayes baseline. Report main and variant prompt results.
 
-Question: can a pretrained embedding model, with NO training on
-Sara's abstracts, tell an original January-July 2021 arXiv abstract
-(label 0) from its LLM rewrite (label 1)? This is the direct
-comparison to the Naive Bayes baseline in 09_naive_bayes.py, which
-scored at chance level (accuracy 0.505).
-
-Design (locked before looking at results):
-  - Input: data/validation/validation_pairs.csv (300 pairs).
-  - EXACTLY the same test pairs as Naive Bayes: same split by pair,
-    seed 42, first 200 pairs in the shuffled order are the Naive
-    Bayes training pairs, the remaining 100 pairs are the test set.
-    Zero-shot uses no training data; the 200 pairs are simply not
-    used, so both methods are judged on identical texts.
-  - Model: sentence-transformers/all-MiniLM-L6-v2, as in the DS821
-    course material. Each abstract and each label prompt is embedded
-    (mean pooling, L2-normalised), and the abstract is assigned the
-    label whose prompt has the higher cosine similarity.
-  - The label prompts are part of the method, so they are fixed
-    here, before any results are seen:
-
-      MAIN prompts (the headline result):
-        0: "This scientific abstract was written by a human
-            researcher without help from an AI language model."
-        1: "This scientific abstract was rewritten or polished by
-            an AI language model."
-
-      VARIANT prompts (robustness check only):
-        0: "An original scientific abstract written by its authors."
-        1: "A scientific abstract rewritten by a large language
-            model."
-
-    Both are reported. The variant must NOT replace the main result
-    just because it scores higher; that would be tuning on the test
-    set. If the two disagree a lot, that itself is a finding about
-    prompt sensitivity.
-  - Metrics on the 200 test texts, same as Naive Bayes: accuracy
-    with a 95% bootstrap interval resampling test PAIRS, precision,
-    recall, F1, false-positive rate, confusion matrix.
-  - Extra paired check: within each pair, does the rewrite get a
-    higher "rewrite margin" (similarity to prompt 1 minus similarity
-    to prompt 0) than its own original? The share of pairs where it
-    does is a within-abstract comparison, free of topic differences
-    between abstracts.
-
-Known limitation to state in the report: all-MiniLM-L6-v2 reads at
-most 256 word pieces, so longer abstracts are truncated. This
-applies equally to originals and rewrites, but the classifier may
-effectively judge only the beginning of many abstracts.
-
-Needs one new package (downloads the model, ~90 MB, first run):
-    pip install sentence-transformers
-Add sentence-transformers to requirements.txt afterwards.
-
-Outputs:
-  results/tables/zero_shot_metrics.csv
-  results/tables/zero_shot_predictions.csv
-
-Run from the project root:
-    python scripts/11_zero_shot.py
+Requires sentence-transformers. Run from the project root:
+python scripts/11_zero_shot.py
 """
 
 from pathlib import Path

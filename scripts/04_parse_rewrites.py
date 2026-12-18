@@ -1,25 +1,11 @@
-"""04_parse_rewrites.py
+"""
+04_parse_rewrites.py
 
-Parse Gemini's raw replies in data/validation/rewrites_raw/batch_XX.txt
-and match them to data/validation/validation_originals.csv by arXiv ID.
+Parse Gemini replies, match rewrites to originals by arXiv ID, and check pair
+counts and lengths. Save the validated pairs to data/validation/validation_pairs.csv;
+raw input files are unchanged.
 
-Gemini wrote "ID: <id>" without the requested "###" prefix and without
-line breaks around IDs, so parsing splits on the pattern
-    ID: <arxiv-id>
-wherever it occurs in the text.
-
-Checks performed:
-  - exactly 300 rewrites found, no duplicate IDs
-  - every rewrite ID matches an original, and vice versa
-  - word-count comparison original vs rewrite (length ratio)
-
-Saves data/validation/validation_pairs.csv with columns:
-id, created, original_text, rewrite_text, n_words_original, n_words_rewrite
-
-The raw files are never modified.
-
-Run from the project root:
-    python scripts/04_parse_rewrites.py
+Run from the project root: python scripts/04_parse_rewrites.py
 """
 
 import argparse

@@ -1,22 +1,11 @@
-"""03b_make_rewrite_batches_v2.py
+"""
+03b_make_rewrite_batches_v2.py
 
-Second version of the rewrite batches, after the pilot showed that
-Gemini summarised instead of rewriting (median length ratio 0.51).
+Create length-controlled Muse rewrite batches from the validation originals.
+Each rewrite must stay within 90-110% of its original length. Existing batches
+are not overwritten; files are saved under data/validation/batches_v2/.
 
-Changes relative to version 1:
-  - each abstract header states the original word count and an
-    explicit allowed range (90-110% of the original)
-  - the instruction explicitly forbids summarising/shortening
-
-Sara's original prompt is kept verbatim inside the frame; the length
-requirement is added as a fixed rule around it.
-
-Reads data/validation/validation_originals.csv and writes
-data/validation/batches_v2/batch_01.txt ... batch_15.txt.
-Refuses to overwrite existing files.
-
-Run from the project root:
-    python scripts/03b_make_rewrite_batches_v2.py
+Run from the project root: python scripts/03b_make_rewrite_batches_v2.py
 """
 
 import csv

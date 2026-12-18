@@ -1,50 +1,11 @@
-"""09_naive_bayes.py
+"""
+09_naive_bayes.py
 
-Validation layer, step 1: Naive Bayes baseline.
+Train and test a Bernoulli Naive Bayes classifier on paired human originals and
+LLM rewrites. Report classification metrics, a length-only baseline, and the
+most informative words.
 
-Question: can a simple word-based classifier tell an original
-January-July 2021 arXiv abstract (label 0) from its LLM rewrite
-(label 1), when it has never seen that abstract before?
-
-Design (locked before looking at test results):
-  - Input: data/validation/validation_pairs.csv from
-    04_parse_rewrites.py (300 pairs: original_text, rewrite_text).
-  - Split by PAIR, seed 42: 200 pairs for training, 100 pairs
-    for testing. The original and rewrite of the same abstract
-    are always on the same side, so the classifier cannot
-    memorise an abstract's topic in training and recognise it
-    in testing.
-  - Bernoulli Naive Bayes on binary word occurrence (a word
-    counts once per abstract, as in the excess-vocabulary
-    layer). Lowercase a-z words of at least 2 letters; numbers
-    and formulas are excluded, as in 05_corpus_counts.py.
-    Stopwords are KEPT: style words are exactly the signal.
-    Vocabulary is built from the training texts only, words
-    occurring in at least 2 training texts.
-  - Laplace smoothing alpha = 1.
-  - A length-only baseline is reported next to it: predict
-    "rewrite" when the text is longer than a threshold chosen
-    on the training pairs. Because the final rewrites were
-    length-matched (median ratio 1.01), this should be near
-    chance; if Naive Bayes only matched it, length would be
-    the whole story.
-  - Metrics on the 200 test texts: accuracy, precision,
-    recall, F1, false-positive rate and the confusion matrix.
-    Accuracy also gets a 95% bootstrap interval that resamples
-    test PAIRS (not single texts), seed 42, 2000 resamples.
-  - The words with the largest log-odds difference between
-    classes are saved, so the report can show WHAT the
-    classifier uses (style words vs content words).
-
-Only numpy and pandas are used, so no new package is needed.
-
-Outputs:
-  results/tables/naive_bayes_metrics.csv
-  results/tables/naive_bayes_predictions.csv
-  results/tables/naive_bayes_top_words.csv
-
-Run from the project root:
-    python scripts/09_naive_bayes.py
+Run from the project root: python scripts/09_naive_bayes.py
 """
 
 import re

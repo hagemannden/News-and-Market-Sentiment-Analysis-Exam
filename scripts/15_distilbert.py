@@ -1,46 +1,12 @@
-"""15_distilbert.py
+"""
+15_distilbert.py
 
-Optional supervised transformer comparison for the DS821 project.
+Optional supervised DistilBERT comparison on the same paired split as the Naive
+Bayes and zero-shot models. Reports classification metrics and how often a
+rewrite gets a higher rewrite probability than its paired original.
 
-Question: can fine-tuned DistilBERT distinguish an original
-January-July 2021 arXiv abstract (label 0) from its LLM rewrite
-(label 1) better than Naive Bayes and zero-shot embeddings?
-
-Course link: fine-tuning distilbert/distilbert-base-uncased with
-AutoTokenizer, AutoModelForSequenceClassification and AdamW
-(lr=3e-5, 2 epochs) follows Coding Challenge 3 in Lecture 3.
-The maximum sequence length is raised from the course example's
-64 tokens to 256 because abstracts are longer than review
-sentences. Batch size is 8 to be safer on a laptop CPU.
-
-Design, locked before running:
-  - Input: data/validation/validation_pairs.csv (300 pairs).
-  - Same split by pair and seed as Naive Bayes and zero-shot:
-    200 training pairs (400 texts), 100 test pairs (200 texts).
-  - Both texts from a pair always stay in the same split.
-  - Model: distilbert/distilbert-base-uncased, num_labels=2.
-  - AdamW, learning rate 3e-5, 2 epochs, batch size 8,
-    max_length=256, seed 42.
-  - No tuning on the test set. If the result is poor, report it;
-    do not change epochs/learning rate to chase a better score.
-
-Metrics: accuracy with 95% pair-bootstrap interval, precision,
-recall, F1, false-positive rate, confusion matrix, and a paired
-check of whether each rewrite receives a higher predicted rewrite
-probability than its own original.
-
-Outputs:
-  results/tables/distilbert_metrics.csv
-  results/tables/distilbert_predictions.csv
-
-Install once if needed:
-    pip install torch transformers
-
-Run from the project root:
-    python scripts/15_distilbert.py
-
-The first run downloads the model. Training may take several
-minutes on CPU and is much faster on GPU if one is available.
+Requires torch and transformers. The first run downloads the model.
+Run from the project root: python scripts/15_distilbert.py
 """
 
 from pathlib import Path

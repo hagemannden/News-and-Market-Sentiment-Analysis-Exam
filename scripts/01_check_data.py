@@ -1,20 +1,10 @@
-"""01_check_data.py
+"""
+01_check_data.py
 
-First check of common-pile/arxiv_abstracts_filtered.
+Summarise the arXiv dataset's fields, dates, and yearly counts; flag invalid dates.
+Save monthly counts to results/tables/monthly_counts.csv.
 
-Streams the full dataset once (nothing is downloaded to disk as raw data)
-and reports:
-  - the fields in each row, with one example row
-  - total number of abstracts
-  - min/max of the `created` field
-  - number of abstracts per year-month
-  - rows with missing or implausible dates (before 2007 or after 2024)
-
-Saves the monthly counts to results/tables/monthly_counts.csv so the
-numbers can be reused in the paper's Data section.
-
-Run from the project root:
-    python scripts/01_check_data.py
+Run from the project root: python scripts/01_check_data.py
 """
 
 import csv
