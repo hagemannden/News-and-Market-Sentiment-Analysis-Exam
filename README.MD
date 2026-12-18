@@ -99,15 +99,22 @@ Run commands from the repository root.
 
    Save Gemini's raw replies in `data/validation/rewrites_raw/`.
 
-3. The Gemini pilot replies are stored in
-   data/validation/rewrites_raw_v2/. Neither Gemini pilot is used in the
+3. A stricter Gemini pilot used length-controlled batches. Generate those
+   batch prompts with:
+
+   ```bash
+   python scripts/03b_make_rewrite_batches_v2.py
+   ```
+
+   The Gemini pilot replies are stored in
+   `data/validation/rewrites_raw_v2/`. Neither Gemini pilot is used in the
    final validation pairs because the rewrites were systematically shorter
    than the originals.
 
    The final 300 rewrites were generated with Muse Spark 1.3 through Muse
    on 13 December 2026, using the locked rewrite prompt and
    sentence-by-sentence length control. Their raw replies are stored in
-   data/validation/rewrites_raw_muse/.
+   `data/validation/rewrites_raw_muse/.`
 
 4. Parse the replies into validation pairs. The parser defaults to Muse's
    `data/validation/rewrites_raw_muse/` replies; use `--raw-dir` to parse the
